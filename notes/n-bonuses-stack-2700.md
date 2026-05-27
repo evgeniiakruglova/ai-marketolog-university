@@ -1,6 +1,6 @@
 ---
 id: n-bonuses-stack-2700
-title: Бонусы сжаты до 2 на $2 700 — оптимизированная упаковка ценности
+title: Bonuses compressed to 2 totaling $2 700, optimized value packaging
 tags: [pricing, packaging, value-stacking]
 sources: [src-20260518-aimarketolog-site-current]
 confidence: H
@@ -9,21 +9,21 @@ supersedes: [n-bonuses-stack-4200]
 superseded_by: null
 ---
 
-# Бонусы сжаты до 2 на $2 700 — оптимизированная упаковка ценности
+# Bonuses compressed to 2 totaling $2 700, optimized value packaging
 
-Бонусы в пакете «Участник» сжаты с 6 элементов на $4 200 до **2 элементов на $2 700**:
-1. **26 AI-ассистентов** ($2 000)
-2. **9 записей стратсессий** (HR, психология, SAAS, стройка, TikTok) — $700
+Bonuses in the "Participant" package compressed from 6 items worth $4 200 to **2 items worth $2 700**:
+1. **26 AI assistants** ($2 000)
+2. **9 strategy session recordings** (HR, psychology, SAAS, construction, TikTok) $700
 
-Что отбросилось vs предыдущая сетка:
-- Урок по Open Claw $300 (перенесён в основную программу — модуль 8 теперь весь про Open Claw)
-- VPS + токены Anthropic $200 (исчез)
-- Записи 1-го потока 16 уроков + 9 стратсессий + Q&A $500 (исчез как отдельный бонус)
-- Обновления 12 мес $500 (исчез как явный бонус)
+What was dropped vs the previous grid:
+- Open Claw lesson $300 (moved to the main program: module 8 is now all about Open Claw)
+- VPS + Anthropic tokens $200 (gone)
+- Stream 1 recordings 16 lessons + 9 strategy sessions + Q&A $500 (gone as a separate bonus)
+- 12-month updates $500 (gone as an explicit bonus)
 
-**Сетка:** основная программа $2 000 + бонусы $2 700 = **$4 700 ценности при цене $647 = 7.3×**. Раньше было 9.6×. То есть Влад снизил декларируемый value/price ratio при том же ценнике пакета — упростил оффер вместо насыщения бонусами.
+**Grid:** main program $2 000 + bonuses $2 700 = **$4 700 in value at the $647 price = 7.3x**. Previously it was 9.6x. So Vlad lowered the declared value/price ratio at the same package price tag, simplifying the offer instead of stuffing with bonuses.
 
-Это типичная контр-эволюция: «много бонусов» создаёт **decision fatigue**; «2 крупных бонуса с явной ценностью» — психологически чище. Возможно, это реакция на feedback Потока II — что 6 бонусов выглядели как overstuffing и подрывали доверие.
+This is a typical counter-evolution: "many bonuses" creates **decision fatigue**; "2 big bonuses with explicit value" is psychologically cleaner. Possibly a reaction to Stream II feedback that 6 bonuses looked like overstuffing and undermined trust.
 
 ## Links
 

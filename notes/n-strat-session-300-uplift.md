@@ -1,6 +1,6 @@
 ---
 id: n-strat-session-300-uplift
-title: Стратсессия Влада как stand-alone услуга — $700, но продаётся ТОЛЬКО как $300 апсейл к курсу
+title: Vlad's strategy session as standalone service, $700, but sold ONLY as $300 upsell to the course
 tags: [pricing, packaging, upsell, strategic-decision]
 sources: [src-20260513-vlad-voice-product-pitch]
 confidence: H
@@ -9,20 +9,20 @@ supersedes: []
 superseded_by: null
 ---
 
-# Стратсессия Влада — $700 stand-alone, но продаётся ТОЛЬКО как $300 апсейл к курсу
+# Vlad's strategy session, $700 standalone, but sold ONLY as $300 upsell to the course
 
-Прямая цитата из голосового: «У меня есть отдельно страцессия, которую я делаю за 700 долларов. <...> Я сейчас отказываюсь от продаж страцессии, потому что мне неинтересно это делать просто так, мне это интересно делать в рамках обучения, чтобы формировалась как бы общая база знаний. И при доплате, получается, пакет страцессии стоит 800 долларов, вы доплачиваете разницу в 300 долларов и заходите еще с возможностью поучаствовать в страцессии…»
+Direct quote from the voice memo: "I have a strategy session separately that I do for 700 dollars. <...> I am currently giving up standalone strategy session sales, because it does not interest me to do it just like that, it interests me to do it inside the training, so a shared knowledge base forms. And as an upgrade, it turns out the strategy session package costs 800 dollars, you pay the 300 dollar difference and you also get a strategy session..."
 
-Это **стратегическое решение по продуктовой архитектуре**:
-- Stand-alone цена стратсессии = $700
-- В составе курса = $300 апсейл (с $647 → $947, на сайте округлено до $997)
-- **Влад сознательно отказывается** от продаж stand-alone стратсессии: данные с неё попадают в общую базу знаний курса, не остаются изолированными
+This is a **strategic decision on product architecture**:
+- Standalone price of the strategy session = $700
+- Inside the course = $300 upsell ($647 to $947, on the site rounded to $997)
+- **Vlad consciously gives up** standalone strategy session sales: data from them goes into the course's shared knowledge base, not isolated
 
-**Импликация:**
-- Базовая цена стратсессии = $700 (можно использовать как анкор «стратсессия от Влада ОТДЕЛЬНО стоит $700, а тут получаете за $300 доплаты»)
-- На лендинге пакет «Участник + Стратегия» $997 — это $647 + $350, что близко к $300 (округление вверх). На лендинге Спецбронь $25 уменьшает дельту.
-- **Голос Влада на лендинге об этом:** «У меня это было стоило 700 долларов, но я сейчас отказываюсь от продаж страцессии» — можно цитировать как авторитетный аргумент.
-- **Не возвращать stand-alone продажи стратсессии** в Потоке 3 — это противоречит явной декларации Влада.
+**Implication:**
+- Base price of the strategy session = $700 (can be used as the anchor "Vlad's strategy session SEPARATELY costs $700, here you get it for $300 surcharge")
+- On the landing the "Participant + Strategy" package is $997 = $647 + $350, close to $300 (rounded up). On the landing the Special Reservation $25 narrows the delta.
+- **Vlad's voice on the landing about this:** "It used to cost 700 dollars, but I am giving up standalone strategy session sales." Can be cited as authoritative argument.
+- **Do not bring back standalone strategy session sales** in Stream 3. Contradicts Vlad's explicit declaration.
 
 ## Links
 

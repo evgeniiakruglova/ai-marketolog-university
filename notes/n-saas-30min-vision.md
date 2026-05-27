@@ -1,6 +1,6 @@
 ---
 id: n-saas-30min-vision
-title: Революционное repackaging курса в SaaS — «введи нишу → за 30 минут все этапы» (в разработке)
+title: Revolutionary course repackaging into SaaS, "enter the niche, 30 minutes all stages" (in development)
 tags: [product, roadmap, saas, vision]
 sources: [src-20260407-graduation-meeting]
 confidence: H
@@ -9,24 +9,24 @@ supersedes: []
 superseded_by: null
 ---
 
-# Революционное repackaging курса в SaaS — «введи нишу → за 30 минут все этапы»
+# Revolutionary course repackaging into SaaS: "enter the niche, 30 minutes for all stages"
 
-На выпускной встрече 2026-04-07 Влад анонсировал **в разработке веб-приложение**: вводишь нишу → **30 минут** → Deep Research + ДНК Клиента + Лестница Ханта + контент-план + воронка. **Весь путь курса за 30 минут.** Эволюция продукта: скиллы → плагины → веб-приложения.
+At the graduation meeting 2026-04-07 Vlad announced **a web app in development**: you enter the niche, **30 minutes**, then Deep Research + Client DNA + Hunt Ladder + content plan + funnel. **The whole course path in 30 minutes.** Product evolution: skills, plugins, web apps.
 
-**Стратегическое значение:**
-- Это **прямая угроза для самого курса** (зачем учиться 8 недель, если за 30 минут?) — нужно решить позиционирование
-- Это **возможность для нового tier-уровня** продукта (например, SaaS-подписка $XX/мес как дополнение к курсу)
-- Это **отстройка** от Анжелы Петковой и других конкурентов (никто не делает такое repackaging)
-- Это **B2B-возможность** — продавать агентствам и маркетологам как инструмент
+**Strategic significance:**
+- This is a **direct threat to the course itself** (why study 8 weeks if 30 minutes works?), the positioning must be resolved
+- This is **an opportunity for a new tier** of the product (e.g. SaaS subscription $XX/mo as an addition to the course)
+- This is **differentiation** from Anjela Petkova and other competitors (no one does this repackaging)
+- This is a **B2B opportunity**: sell to agencies and marketers as a tool
 
-**Открытые вопросы:**
-- Цена? (намёк: было «$1500 за стратсессию пассивно» через AI-агента — может быть $50-100/мес SaaS?)
-- Когда релиз? (на 2026-04-07 — «в разработке»)
-- Как продукт/курс будут сосуществовать? (курс остаётся обучение методологии, SaaS — исполнение)
+**Open questions:**
+- Price? (hint: there was "$1500 per strategy session passively" through the AI agent; could be $50 to $100/mo SaaS?)
+- When release? (as of 2026-04-07: "in development")
+- How will product and course coexist? (Course stays methodology training, SaaS = execution.)
 
-**Импликация:**
-- Маркетологам-преемникам **держать roadmap в фокусе** — это потенциально главный продукт Влада на 12-24 мес
-- В лендинге Потока 2 **уже сейчас можно намекать** на будущий SaaS как часть value-stack обновлений 12 мес
+**Implication:**
+- For successor marketers: **keep the roadmap in focus**. Potentially Vlad's main product over 12 to 24 months.
+- On the Stream 2 landing **already today hint** at the future SaaS as part of the 12-month updates value stack
 
 ## Links
 

@@ -1,6 +1,6 @@
 ---
 id: n-2-actions-equal-money
-title: Философия Влада «2 действия = деньги» — Говорю (контент) + Продаю (личка), всё остальное масштаб
+title: Vlad's philosophy "2 actions = money", Speaking (content) + Selling (DMs), everything else is scaling
 tags: [philosophy, operations, focus, sales]
 sources: [src-20260306-team-meeting-protocol]
 confidence: H
@@ -9,37 +9,37 @@ supersedes: []
 superseded_by: null
 ---
 
-# Философия Влада «2 действия = деньги»
+# Vlad's philosophy "2 actions = money"
 
-С протокола команды 6 марта 2026:
+From the March 6, 2026 team protocol:
 
-> **2 ключевых действия, которые приносят деньги:**
-> 1. **Говорю** → Сторис / Reels / Telegram (контент)
-> 2. **Продаю** → В личке (переписка, обработка лидов)
+> **2 key actions that bring money:**
+> 1. **Speaking** → Stories / Reels / Telegram (content)
+> 2. **Selling** → in DMs (chat, lead handling)
 >
-> **Всё остальное — масштабирование и оптимизация** вокруг этих двух действий.
+> **Everything else is scaling and optimization** around these two actions.
 
-**Это операционная философия проекта**. На её основе формируется:
-- Структура команды (Данил → менеджмент контента, Сергей → продажи в личке)
-- Приоритеты Влада (контент + личка, не лендинги/SaaS до Sofia)
-- Распределение времени (фокус на 2 действия, остальное — авто или делегировать)
+**This is the project's operational philosophy.** It shapes:
+- Team structure (Danil → content management, Sergey → DM sales)
+- Vlad's priorities (content + DMs, not landings/SaaS until Sofia)
+- Time allocation (focus on 2 actions, the rest is auto or delegated)
 
-**Цитата Влада из протокола:** «Если мы прямо сейчас сегодня решаем задачу менеджмента контента и продаж — у нас будет кэшфлоу каждый день. Пятьсот–тысячу долларов в день.»
+**Vlad's quote from the protocol:** "If right now today we solve the content management and sales task, we will have daily cash flow. Five hundred to a thousand dollars a day."
 
-**Это работает на уровне:**
-- **Самого Влада** (личный operations)
-- **Команды** (распределение ролей)
-- **Учеников курса** (что им проповедовать)
+**It works at the level of:**
+- **Vlad himself** (personal operations)
+- **Team** (role allocation)
+- **Course students** (what to preach to them)
 
-**Связь с другими нотами:**
-- `n-tov-sales-mechanics-30min` — «продаю в личке» в действии
-- `n-ai-agent-sells-stratsessions-1500` — AI-агент берёт на себя «продаю в личке»
-- `n-funnel-7-stages-webinar` — «говорю» через сторис/рилс есть часть воронки
+**Connection with other notes:**
+- `n-tov-sales-mechanics-30min` "selling in DMs" in action
+- `n-ai-agent-sells-stratsessions-1500` the AI agent takes over "selling in DMs"
+- `n-funnel-7-stages-webinar` "speaking" through stories/reels is part of the funnel
 
-**Импликация для курса:**
-- В программе Потока 2/3 — отдельный блок «2 действия = деньги» как **фундаментальная операционная философия**
-- В лендинге — может быть **первый месседж** для предпринимателей (просто, понятно, действенно)
-- Для самих маркетологов-преемников: **обоснование, почему фокус Влада** именно на воронке + продаже в личке, а не на лендингах с дизайном
+**Implication for the course:**
+- In the Stream 2/3 program a separate block "2 actions = money" as **a fundamental operational philosophy**
+- On the landing this can be the **first message** for entrepreneurs (simple, clear, actionable)
+- For the successor marketers themselves: **justification for why Vlad's focus** is on the funnel + DM sales, not landings with design.
 
 ## Links
 

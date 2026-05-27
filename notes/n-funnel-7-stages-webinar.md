@@ -1,6 +1,6 @@
 ---
 id: n-funnel-7-stages-webinar
-title: Воронка вебинара состоит из 7 этапов, каждый продаёт следующий
+title: The webinar funnel has 7 stages, each one sells the next
 tags: [funnel, marketing, webinar]
 sources: [src-seed-funnel]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Воронка вебинара состоит из 7 этапов, каждый продаёт следующий
+# The webinar funnel has 7 stages, each one sells the next
 
-Этапы: (1) Лид-магнит — видео + инструкции 30 AI-сотрудников + демо-бот; (2) Продажа просмотра 77-минутного видео; (3) Раскрытие «это был 1 навык из 7»; (4) Показ команды AI-сотрудников; (5) Продажа прихода на live-веб + крючок (бесплатный сотрудник тем, кто в онлайне); (6) Превью контент-сотрудника (12 типов контента из 1 голосовой); (7) Масштаб 7 навыков и FOMO на тёмное. **Ключевой принцип:** каждое сообщение = интрига + хук + продажа следующего этапа. Линейный progression, а не один большой call-to-action.
+Stages: (1) Lead magnet, video + instructions for 30 AI employees + demo bot; (2) Selling the view of the 77-minute video; (3) Reveal "that was 1 skill out of 7"; (4) Showing the AI employee team; (5) Selling live webinar attendance + the hook (free employee for those who are online); (6) Content-employee preview (12 content types from 1 voice memo); (7) Scale of 7 skills + FOMO on the unknown. **Core principle:** every message = intrigue + hook + sale of the next stage. Linear progression, not one big call-to-action.
 
 ## Links
 

@@ -1,6 +1,6 @@
 ---
 id: n-modular-business-lego
-title: Модульная архитектура бизнеса = LEGO — атомарные модули с одним источником истины
+title: Modular business architecture = LEGO, atomic modules with a single source of truth
 tags: [methodology, architecture, business-model, content]
 sources: [src-20260513-team-zoom-architecture]
 confidence: M
@@ -9,26 +9,26 @@ supersedes: []
 superseded_by: null
 ---
 
-# Модульная архитектура бизнеса = LEGO
+# Modular business architecture = LEGO
 
-Концепция Сергея Евсюкова (с зум-созвона 2026-05-13):
+Sergey Evsyukov's concept (from the Zoom call 2026-05-13):
 
-> **Бизнес = набор модулей с чёткими обязанностями. Каждый модуль = LEGO-кирпич.**
-> Маркетинг, биллинг, продажи — каждый модуль **атомарен**, имеет **один источник истины**, общается с другими **контрактами**.
+> **Business = a set of modules with clear responsibilities. Each module = a LEGO brick.**
+> Marketing, billing, sales: each module is **atomic**, has **a single source of truth**, talks to others through **contracts**.
 
-**Это инженерный подход** к бизнес-архитектуре, заимствованный из software engineering (микросервисы, domain-driven design). Применён к организации команды и процессов.
+**This is an engineering approach** to business architecture, borrowed from software engineering (microservices, domain-driven design). Applied to team and process organization.
 
-**Готовые форматы публикации** (по оценке команды viral MID-HIGH):
-- Карусель-инструкция: 7 принципов модульной архитектуры
-- Длинный пост: «Команда — это не семья. Это Lego» (есть в плане контента, см. notion-поиск)
-- Статья: подробный разбор для бизнес-аудитории
+**Ready publication formats** (per team estimate, viral MID-HIGH):
+- Carousel instruction: 7 principles of modular architecture
+- Long post: "The team is not a family. It is Lego" (in the content plan, see notion search)
+- Article: detailed breakdown for the business audience
 
-**Это НЕ методология самого курса AI-Маркетолог** — это **отдельная философия команды**, которая просачивается в контент. Confidence M потому, что в самом курсе (1 и 2 поток) этой темы нет явно — она появляется на уровне внутренних созвонов команды и пост-выпускного контента.
+**This is NOT a methodology of the AI-Marketolog course itself.** It is a **separate team philosophy** that seeps into the content. Confidence M because in the course itself (Streams 1 and 2) this topic is not explicit. It surfaces at the level of internal team calls and post-graduation content.
 
-**Импликация:**
-- Использовать в контент-плане Потока 3 как **новый методологический угол**
-- Не путать с «27 AI-сотрудников» (это микропродукт), здесь — про **архитектуру всего бизнеса**
-- Для маркетологов: целевая аудитория этого контента — **предприниматели**, не маркетологи и не эксперты-одиночки
+**Implication:**
+- Use in the Stream 3 content plan as a **new methodological angle**
+- Do not confuse with "27 AI employees" (that is a micro-product), here it is about **the architecture of the whole business**
+- For marketers: the target audience of this content is **entrepreneurs**, not marketers and not solo experts
 
 ## Links
 

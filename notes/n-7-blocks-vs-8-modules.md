@@ -1,6 +1,6 @@
 ---
 id: n-7-blocks-vs-8-modules
-title: Несоответствие в позиционировании структуры программы — 7 блоков (голосовое + TG) vs 8 модулей (сайт)
+title: Program structure positioning mismatch, 7 blocks (voice + TG) vs 8 modules (site)
 tags: [product, structure, inconsistency]
 sources: [src-20260513-vlad-voice-product-pitch, src-20260513-vlad-tg-sales-message, src-20260513-aimarketolog-site-new]
 confidence: H
@@ -9,18 +9,18 @@ supersedes: []
 superseded_by: null
 ---
 
-# Несоответствие структуры программы — 7 блоков vs 8 модулей
+# Program structure mismatch, 7 blocks vs 8 modules
 
-В разных коммуникациях AI-Маркетолог имеет **разную структуру**:
+In different AI-Marketolog communications the **structure differs**:
 
-- **Лендинг** (src-20260513-aimarketolog-site-new): «8 недель × 8 модулей × 8 продуктов» — структура «Неделя 1-8» с явными выходами
-- **Telegram-пост** (src-20260513-vlad-tg-sales-message): «7 навыков, которые ты освоишь» (1-Инфраструктура, 2-Deep Research, 3-Упаковка, 4-Вайб-кодинг, 5-Контент-завод, 6-Визуал, 7-Автоматизация)
-- **Голосовое 14 мин** (src-20260513-vlad-voice-product-pitch): «У нас будет 7 больших блоков»
-- **Telegram-пост** в той же фразе: «$647 — доступ к 9 модулям + live workshop…» — третья цифра, видимо опечатка
+- **Landing** (src-20260513-aimarketolog-site-new): "8 weeks × 8 modules × 8 products", structure "Week 1 to 8" with explicit outputs
+- **Telegram post** (src-20260513-vlad-tg-sales-message): "7 skills you will master" (1-Infrastructure, 2-Deep Research, 3-Packaging, 4-Vibe Coding, 5-Content Factory, 6-Visuals, 7-Automation)
+- **Voice memo 14 min** (src-20260513-vlad-voice-product-pitch): "We will have 7 big blocks"
+- **Telegram post** in the same phrase: "$647 = access to 9 modules + live workshop...", a third number, apparently a typo
 
-**Причина:** на лендинге блок «Инфраструктура AI» разнесён на отдельную неделю, а в голосовом/TG это **первый pre-block** (вводная неделя). 8 модулей лендинга = 7 содержательных блоков + 1 вводный «Инфраструктура AI». Содержательно одно и то же, но **для маркетологов-преемников это путаница** — нужно унифицировать в одном языке.
+**Reason:** on the landing the "AI Infrastructure" block is split into a separate week, while in voice/TG it is the **first pre-block** (intro week). 8 landing modules = 7 substantive blocks + 1 intro "AI Infrastructure". Substantively the same thing, but **for successor marketers this is confusion**. Needs unification into one language.
 
-**Импликация:** выбрать **одну** структуру для всех коммуникаций. Кандидат «8 недель → 8 модулей → 7 навыков + 1 фундамент» (показывает и недели, и навыки). См. contr-002.
+**Implication:** pick **one** structure for all communications. Candidate "8 weeks, 8 modules, 7 skills + 1 foundation" (shows both weeks and skills). See contr-002.
 
 ## Links
 

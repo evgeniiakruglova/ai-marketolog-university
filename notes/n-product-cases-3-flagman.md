@@ -1,6 +1,6 @@
 ---
 id: n-product-cases-3-flagman
-title: 3 флагман-кейса продуктов из голосового — дофаминомика (квиз+рилсы), AI агент автообзвона, гиперперсонализированные медитации
+title: 3 flagship product cases from the voice memo, Dopamine Economy (quiz + reels), AI cold-call agent, hyper-personalized meditations
 tags: [cases, marketing, vibe-coding]
 sources: [src-20260513-vlad-voice-product-pitch]
 confidence: H
@@ -9,14 +9,14 @@ supersedes: []
 superseded_by: null
 ---
 
-# 3 флагман-кейса продуктов из голосового — дофаминомика, AI агент автообзвона, гиперперсонализированные медитации
+# 3 flagship product cases from the voice memo: Dopamine Economy, AI cold-call agent, hyper-personalized meditations
 
-Из голосового Влада, прямая цитата кейсов:
-1. **Дофаминомика** — приложение с персонализированным квизом, считает дофамин под каждого человека. Парень (Jedi Monkey, см. seed) использует это в рилсах → набирает подписчиков (2 288 пользователей с $0 рекламы).
-2. **AI агент автообзвона** — демонстрирует обзвон клиентов по базе (вероятно, кейс Катерины Дегтярь из seed).
-3. **Гиперперсонализированные медитации** — приложение с AI-генерированными медитациями под индивидуальный запрос.
+From Vlad's voice memo, direct quote of the cases:
+1. **Dopamine Economy** an app with a personalized quiz that calculates dopamine for each person. A guy (Jedi Monkey, see seed) uses it in reels and grows subscribers (2 288 users with $0 in ads).
+2. **AI cold-call agent** demonstrates calling clients from a base (likely Katerina Degtyar's case from seed).
+3. **Hyper-personalized meditations** an app with AI-generated meditations tailored to individual requests.
 
-Это **3 рабочих доказательства методологии вайб-кодинга** + интеграции AI с микро-продуктом. Влад использует их как **флагман-доказательства** в продающих коммуникациях. Для маркетологов-преемников: **держите эти 3 кейса в активном продающем арсенале**, переиспользуйте в рилсах, постах, на лендинге.
+These are **3 working proofs of the vibe coding methodology** + AI integration into a micro-product. Vlad uses them as **flagship proofs** in sales communications. For successor marketers: **keep these 3 cases in active sales arsenal**, reuse in reels, posts, on the landing.
 
 ## Links
 

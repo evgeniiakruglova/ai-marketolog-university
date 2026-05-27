@@ -1,6 +1,6 @@
 ---
 id: n-pricing-update-2026-05-18
-title: Ценовая сетка Потока II — $397 / $647 (SOLD OUT) / $1499 / $2999 + Спецбронь $25
+title: Stream II price grid, $397 / $647 (SOLD OUT) / $1499 / $2999 + Special Reservation $25
 tags: [pricing, packaging, urgency, ratcheting]
 sources: [src-20260518-aimarketolog-site-current]
 confidence: H
@@ -9,20 +9,20 @@ supersedes: [n-pricing-update-2026-05]
 superseded_by: null
 ---
 
-# Ценовая сетка Потока II — $397 / $647 (SOLD OUT) / $1499 / $2999 + Спецбронь $25
+# Stream II price grid: $397 / $647 (SOLD OUT) / $1499 / $2999 + Special Reservation $25
 
-Актуальная сетка на 2026-05-18:
-- **«Наблюдатель» $397** (раньше «Куколд», поднялся с $297 → $397)
-- **«Участник» $647 ⭐** — **SOLD OUT для Потока II** (раньше был «70% берут»)
-- **«Стратсессия» $1 499** (раньше «Участник + Стратегия» $997, +50%, 9 мест из 13)
-- **«Фокус-группа» $2 999** (раньше $2 500, +20%, 4 места из 6)
-- **Спецбронь $25** (без изменений)
+Current grid as of 2026-05-18:
+- **"Observer" $397** (formerly "Kukold", up from $297 to $397)
+- **"Participant" $647 star** **SOLD OUT for Stream II** (was previously "70% buy")
+- **"Strategy Session" $1 499** (formerly "Participant + Strategy" $997, +50%, 9 seats out of 13)
+- **"Focus Group" $2 999** (formerly $2 500, +20%, 4 seats out of 6)
+- **Special Reservation $25** (unchanged)
 
-Рассрочка Mono — теперь $44/мес × 9 (раньше $33/мес).
+Mono installments: now $44/mo × 9 (was $33/mo).
 
-**Паттерн ratcheting pricing:** Влад поднимает цены каждые ~5 дней. С 13 по 18 мая 3 из 4 пакетов выросли на 25-50%. На самом лендинге scarcity-блок честно говорит «цена растёт через 5 дней» — но на практике уже выросла.
+**Ratcheting pricing pattern:** Vlad raises prices every about 5 days. From May 13 to May 18, 3 of 4 packages rose by 25 to 50%. On the landing the scarcity block honestly says "price rises in 5 days", and in practice it has already risen.
 
-**Главное стратегическое изменение:** пакет «Участник» $647 (флагман, 70% выбора) помечен SOLD OUT для Потока II. Это либо: (а) реально все места ушли, (б) механика искусственного дефицита для продвижения более дорогих пакетов. Лимиты Стратсессии и Фокус-группы тоже снижены (13→9 мест и 6→4). Сужение воронки в сторону более дорогих пакетов перед стартом потока — типичный приём «pre-launch tightening».
+**Main strategic change:** the "Participant" $647 package (flagship, 70% choice) is marked SOLD OUT for Stream II. Either (a) all seats really went, or (b) an artificial scarcity mechanic to push more expensive packages. Strategy Session and Focus Group limits were also reduced (13 to 9 seats and 6 to 4). Funnel narrowing toward more expensive packages before stream start is a typical "pre-launch tightening" move.
 
 ## Links
 

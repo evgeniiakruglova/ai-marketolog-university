@@ -1,6 +1,6 @@
 ---
 id: n-vlad-hero-origin-superhuman
-title: «Я искал того, кто шарит в нейронках — пока не понял, что я должен сам им стать» — origin story Влада
+title: "I was looking for someone who gets neural networks, until I realized I had to become that person", Vlad's origin story
 tags: [brand, storytelling, vlad-origin, positioning]
 sources: [src-20260513-vlad-voice-product-pitch]
 confidence: H
@@ -9,11 +9,11 @@ supersedes: []
 superseded_by: null
 ---
 
-# «Я искал того, кто шарит в нейронках — пока не понял, что я должен сам им стать» — origin story Влада
+# "I was looking for someone who gets neural networks, until I realized I had to become that person", Vlad's origin story
 
-Из голосового 14 мин: «Когда я возвращался в маркетинг, в продюсирование, я в одно рыло начал закрывать на себе огромное количество задач… И мечтал о том, что вот я найду какого-то человека, который шарит в нейронках, и вот он мне все будет это делать. И так поэтапно я понял, что мне нужно самому стать этим человеком.» Это **более сильная формулировка** vs «был в жопе» с лендинга (n-personal-narrative-vlad) — она показывает **активный поиск решения**, а не пассивное выгорание. Прямо переходит в «я могу стать сверхчеловеком и просто увеличить свою продуктивность до такого уровня, что 10, 20, 30, 40 проектов мне вообще все равно».
+From the 14-minute voice memo: "When I was coming back into marketing, into producing, I started single-handedly closing a huge number of tasks on myself. And I dreamed of finding some person who gets neural networks, who would do all this for me. And step by step I understood that I had to become that person myself." This is a **stronger formulation** vs "was in a pit" on the landing (n-personal-narrative-vlad). It shows an **active search for a solution**, not passive burnout. Flows directly into "I can become a superhuman and simply scale my productivity to the level where 10, 20, 30, 40 projects do not bother me at all."
 
-**Импликация:** в продающих материалах можно использовать **обе версии origin** — «был в жопе» (для эмоциональной hook) + «искал и стал сам» (для рационального решения). Они работают на разные сегменты.
+**Implication:** in sales materials, use **both origin versions**: "was in a pit" (for emotional hook) + "searched and became it myself" (for rational decision). They work on different segments.
 
 ## Links
 

@@ -1,6 +1,6 @@
 ---
 id: n-web-9-skill-blocks
-title: Структура веба — 9 блоков = 9 AI-навыков, каждый с живым демо
+title: Webinar structure, 9 blocks = 9 AI skills, each with a live demo
 tags: [webinar, structure, landing]
 sources: [src-seed-landing-concept]
 confidence: M
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Структура веба — 9 блоков = 9 AI-навыков, каждый с живым демо
+# Webinar structure, 9 blocks = 9 AI skills, each with a live demo
 
-Концепция: «Вот 9 мета-навыков современного человека. Мы показываем, как за последний год внедрили каждый. В действии, не на слайдах.» Блоки: 1) Экосистема AI; 2) Метапромтинг; 3) Передача экспертизы (AI-сотрудники); 4) Ассистенты; 5) Deep Research; 6) Упаковка/сайты; 7) Агенты (OpenClaw); 8) Вайб-кодинг; 9) Контент-машина. После каждого: «Мы это детально разбираем на программе. Вот что даём.» Confidence M, потому что: финальный список 9 навыков — пока примерный, требует уточнения и адаптации под спикеров.
+Concept: "Here are 9 meta-skills of the modern person. We show how over the past year we implemented each. In action, not on slides." Blocks: 1) AI ecosystem; 2) Meta-prompting; 3) Expertise transfer (AI employees); 4) Assistants; 5) Deep Research; 6) Packaging/sites; 7) Agents (OpenClaw); 8) Vibe coding; 9) Content machine. After each: "We break this down in detail on the program. Here is what we give." Confidence M because the final 9-skill list is approximate, needs refinement and adaptation to speakers.
 
 ## Links
 

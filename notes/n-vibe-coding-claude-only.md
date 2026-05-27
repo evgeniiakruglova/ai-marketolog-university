@@ -1,6 +1,6 @@
 ---
 id: n-vibe-coding-claude-only
-title: Claude Code — единственный инструмент для вайб-кодинга в стеке курса
+title: Claude Code is the only vibe-coding tool in the course stack
 tags: [methodology, tools, vibe-coding]
 sources: [src-seed-program-structure, src-seed-workshops-potok1]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Claude Code — единственный инструмент для вайб-кодинга в стеке курса
+# Claude Code is the only vibe-coding tool in the course stack
 
-Прямая позиция Влада из воркшопа: «Claude Code — единственный инструмент для кода. Аналоги — жалкое подобие». Модели: Opus и Sonnet (Sonnet 4.6 / Opus 4.7). Цитата: «Opus и Sonnet — с ними имеет смысл работать. Всё остальное — шляпа деревянная». На уроке 8 продемонстрирован вайб-кодинг 193 строк кода **за 31 секунду**. Это **сильное заявление позиции**: курс не пытается быть нейтральным к инструментам, чёткая ставка на одну экосистему упрощает обучение и повышает скорость результата.
+Vlad's direct position from the workshop: "Claude Code is the only code tool. Analogs are weak imitations." Models: Opus and Sonnet (Sonnet 4.6 / Opus 4.7). Quote: "Opus and Sonnet, those are worth working with. Everything else is a wooden hat." Lesson 8 demonstrates vibe coding 193 lines of code **in 31 seconds**. This is a **strong position statement**: the course does not try to be tool-neutral. A clean bet on one ecosystem simplifies learning and speeds up results.
 
 ## Links
 

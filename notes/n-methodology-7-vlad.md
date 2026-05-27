@@ -1,6 +1,6 @@
 ---
 id: n-methodology-7-vlad
-title: Курс построен на 7 авторских методологиях Влада — это главный контент-актив
+title: The course is built on 7 of Vlad's proprietary methodologies, the main content asset
 tags: [methodology, content-asset, ip]
 sources: [src-seed-program-structure]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Курс построен на 7 авторских методологиях Влада — это главный контент-актив
+# The course is built on 7 of Vlad's proprietary methodologies, the main content asset
 
-Семь методологий, которые передаются ученикам: 1) **ДНК Бизнеса** — контекст о себе для нейросетей; 2) **Мультивселенная Deep Research** — параллельный запуск в 3–5 нейронках; 3) **ДНК Клиента** — глубинный анализ ЦА через ИИ-ассистента; 4) **Оффер по Хормози** — формула $100M Offers; 5) **Вайб-кодинг** — создание сайтов/приложений через Claude Code; 6) **Обратный инженеринг** — методологии из реальных данных (переписки, кейсы); 7) **Формула «Кнопка Бабло»** — 1 Аудитория + 1 Боль + 1 Продукт. Это **главный IP-актив** проекта — то, что нельзя скопировать, читая лендинг конкурента.
+Seven methodologies passed to students: 1) **Business DNA**, context about yourself for the neural networks; 2) **Multiverse Deep Research**, parallel launch in 3 to 5 neural networks; 3) **Client DNA**, deep audience analysis via an AI assistant; 4) **Hormozi-style Offer**, $100M Offers formula; 5) **Vibe coding**, building sites and apps through Claude Code; 6) **Reverse engineering**, methodologies from real data (chats, cases); 7) **"Money Button" formula**, 1 Audience + 1 Pain + 1 Product. This is the project's **main IP asset**, what cannot be copied by reading a competitor's landing.
 
 ## Links
 

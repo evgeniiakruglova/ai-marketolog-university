@@ -1,6 +1,6 @@
 ---
 id: n-metching-stacking-method
-title: Метод «metching / stacking» — спаривание маркетолога с экспертом на курсе для реального проекта
+title: "Metching / stacking" method, pairing a marketer with an expert on the course for a real project
 tags: [methodology, course-design, pedagogy]
 sources: [src-20260204-onboarding-stream]
 confidence: H
@@ -9,34 +9,34 @@ supersedes: []
 superseded_by: null
 ---
 
-# Метод «metching / stacking» — спаривание маркетолога с экспертом на курсе
+# "Metching / stacking" method, pairing a marketer with an expert on the course
 
-Из ONBOARDING-стрима Потока 1:
+From the Stream 1 ONBOARDING stream:
 
-> «У меня была такая штука, что я **метчил, стакал** маркетологов и экспертов — у каждого, кто у меня обучался, **он тренировался на реальном проекте**. И возможно в этот раз будет не исключение, и я придумаю определённый инструмент как можно вас метить-стакать вместе для того, чтобы вероятность денег во время вот этой вот всей штуки была чуть больше.»
+> "I had this thing where I **metched, stacked** marketers and experts. Everyone who studied with me **trained on a real project**. Maybe this time will not be an exception, and I will come up with a specific tool to met-stack you together so that the probability of money during this whole thing is a bit higher."
 
-**Это уникальная педагогическая методология** Влада. Существовала на его прошлых курсах (10+ лет назад), вернулась в Потоке 1, скорее всего повторится в Потоке 2.
+**This is a unique pedagogical methodology** by Vlad. It existed on his earlier courses (10+ years ago), returned in Stream 1, will most likely repeat in Stream 2.
 
-**Как работает:**
-- Маркетолог получает **реальный проект** (продукт эксперта) для тренировки
-- Эксперт получает **бесплатный/льготный маркетинг** от ученика-маркетолога курса
-- Оба заинтересованы в успехе → win-win
-- **Влад в роли свахи** — стакает их по совместимости
+**How it works:**
+- The marketer gets a **real project** (the expert's product) to train on
+- The expert gets **free/discounted marketing** from the course's marketer student
+- Both are interested in success, so it is win-win
+- **Vlad in the role of matchmaker**, stacking them by compatibility
 
-**Это работает на:**
-- KPI курса (деньги во время курса для обеих сторон)
-- Internal network (ученики помогают друг другу)
-- Кейсы для маркетинга (реальные проекты, реальные результаты)
+**It works on:**
+- Course KPI (money during the course for both sides)
+- Internal network (students help each other)
+- Marketing cases (real projects, real results)
 
-**Связь с другими нотами:**
-- `n-result-money-during-course` (KPI Влада)
-- `n-3-segments-ca` (3 сегмента ЦА — у каждого своя задача, метчинг между ними)
-- `n-graduation-cases-real-results` (часть кейсов — результат метчинга)
+**Connection with other notes:**
+- `n-result-money-during-course` (Vlad's KPI)
+- `n-3-segments-ca` (3 audience segments, each with its own task, metching between them)
+- `n-graduation-cases-real-results` (part of the cases are the result of metching)
 
-**Импликация:**
-- Это **отделимая методология** — может быть отдельным продуктом или модулем в Потоке 3
-- В лендинге — добавить как **уникальное преимущество** Потока 2 (мало кто из конкурентов так делает)
-- Для маркетологов-преемников: **система метчинга должна быть в Потоке 2 формально**, не на лету как в Потоке 1
+**Implication:**
+- This is a **separable methodology** that can be a separate product or a module in Stream 3
+- On the landing add as a **unique advantage** of Stream 2 (few competitors do this)
+- For successor marketers: **the metching system must be formal in Stream 2**, not on the fly like in Stream 1
 
 ## Links
 

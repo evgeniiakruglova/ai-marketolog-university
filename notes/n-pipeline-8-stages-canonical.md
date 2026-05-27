@@ -1,6 +1,6 @@
 ---
 id: n-pipeline-8-stages-canonical
-title: Каноничный AI-пайплайн Влада — 8 этапов от Research до Таргета
+title: Vlad's canonical AI pipeline, 8 stages from Research to Targeting
 tags: [pipeline, methodology, formula, ai-skills]
 sources: [src-20260518-conference-deck-ai-sotrudniki, src-20260401-webinar-ai-sotrudniki]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Каноничный AI-пайплайн Влада — 8 этапов от Research до Таргета
+# Vlad's canonical AI pipeline, 8 stages from Research to Targeting
 
-На конференц-презентации Влад впервые отполировал свою методологию в **8-этапную линейную схему**, которую можно нумеровать и презентовать залу: (01) Deep Research через 3 нейронки параллельно — 20 мин вместо 2 недель; (02) Упаковка через ДНК клиента + Hunt Ladder + Hormozi-оффер; (03) Цифровые сотрудники — 27 готовых AI-агентов в Claude; (04) Сайты и лендинги через vibe-coding + Vercel-деплой; (05) Квиз-воронки с персонализированным результатом — конверсия в 3-5 раз выше; (06) Веб-приложения и Telegram-боты через тот же vibe-coding; (07) Контент-конвейер — из 1 материала 16 единиц на все площадки в своём ToV; (08) AI-таргет — агент в рекламном кабинете, оптимизация под Andromeda. **Отличие от вебинара:** на live-демо 1 апреля было 11 ad-hoc шагов, но публично объявленная схема — именно 8 этапов. Каждый этап имеет демо-лендинг как «доказательство» (new.aimarketolog.site, lp.kovcheg.ai, neurosamurai.vercel.app, dopenomics.ru).
+At the conference deck Vlad first polished his methodology into an **8-stage linear schema** that can be numbered and presented to an audience: (01) Deep Research through 3 neural networks in parallel, 20 min instead of 2 weeks; (02) Packaging via Client DNA + Hunt Ladder + Hormozi offer; (03) Digital employees, 27 ready AI agents in Claude; (04) Sites and landings via vibe coding + Vercel deploy; (05) Quiz funnels with a personalized result, conversion 3 to 5x higher; (06) Web apps and Telegram bots via the same vibe coding; (07) Content conveyor, from 1 material 16 units across all platforms in your ToV; (08) AI targeting, an agent in the ad cabinet, optimization for Andromeda. **Difference from the webinar:** the April 1 live demo had 11 ad-hoc steps, but the publicly announced schema is exactly 8 stages. Each stage has a demo landing as "proof" (new.aimarketolog.site, lp.kovcheg.ai, neurosamurai.vercel.app, dopenomics.ru).
 
 ## Links
 

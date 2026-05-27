@@ -1,6 +1,6 @@
 ---
 id: n-h1-evolution-8-weeks-team
-title: H1 лендинга эволюционировал — «Собственная ИИ-команда за 8 недель» вместо «Из старой эры — в новую»
+title: Landing H1 evolved, "Your own AI team in 8 weeks" instead of "From the old era to the new"
 tags: [marketing, landing, h1, positioning]
 sources: [src-20260513-aimarketolog-site-new]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# H1 лендинга эволюционировал — «Собственная ИИ-команда за 8 недель» вместо «Из старой эры — в новую»
+# Landing H1 evolved: "Your own AI team in 8 weeks" instead of "From the old era to the new"
 
-H1 нового лендинга AI-Маркетолога Потока II: **«Собственная ИИ-команда за 8 недель»**. Подзаголовок: **«27+ готовых AI-ассистентов и полная система маркетинга — от стратегии до упакованного продукта, воронки и продаж. С нуля и без команды.»**. Это **продуктово-конкретная** формулировка vs **трансформационно-абстрактная** в seed («Из старой эры — в новую. За 2 месяца»). Сохраняется ядро «1 человек = команда из 12» (поддерживает c-0001), но добавляется **конкретный артефакт** («собственная ИИ-команда») и **дедлайн** (8 недель). H1 теперь говорит, ЧТО получит покупатель, а не КАК изменится его жизнь.
+H1 of the new Stream II AI-Marketolog landing: **"Your own AI team in 8 weeks"**. Subheader: **"27+ ready-made AI assistants and a full marketing system, from strategy through packaged product, funnel, and sales. From zero and without a team."** This is a **product-specific** wording vs **transformation-abstract** in the seed ("From the old era to the new. In 2 months"). The core "1 person = a team of 12" is preserved (supports c-0001), but a **specific artifact** is added ("your own AI team") and a **deadline** (8 weeks). H1 now says WHAT the buyer gets, not HOW their life will change.
 
 ## Links
 

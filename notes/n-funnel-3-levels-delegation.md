@@ -1,6 +1,6 @@
 ---
 id: n-funnel-3-levels-delegation
-title: 3 уровня делегирования AI — лестница навыков, по которой строится воронка
+title: 3 levels of AI delegation, the skills ladder that the funnel is built on
 tags: [funnel, marketing, ladder]
 sources: [src-seed-funnel]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# 3 уровня делегирования AI — лестница навыков, по которой строится воронка
+# 3 levels of AI delegation, the skills ladder that the funnel is built on
 
-Воронка устроена вокруг трёх уровней делегирования: **L1 Промптинг** (правильные запросы — все уже умеют, точка входа), **L2 AI-сотрудники** (ассистенты по инструкциям — **сюда бьём**, мало кто умеет), **L3 AI-агенты** (видят цель, сами выбирают инструменты — будущее). L4+ раскрывается на вебе. Глобальный посыл воронки: **«Делегируй рутину ИИ»** (слово «автоматизируй» убрано как менее эмоциональное). Лестница даёт воронке структуру и позволяет показать чёткий «следующий шаг» вместо хаоса возможностей.
+The funnel is built around three delegation levels: **L1 Prompting** (the right requests, everyone can do it, entry point), **L2 AI Employees** (assistants on instructions, **this is where we hit**, few can do it), **L3 AI Agents** (they see the goal and pick the tools themselves, the future). L4+ is revealed at the webinar. Funnel global message: **"Delegate routine to AI"** (the word "automate" was removed as less emotional). The ladder gives the funnel structure and lets us show a clear "next step" instead of a chaos of options.
 
 ## Links
 

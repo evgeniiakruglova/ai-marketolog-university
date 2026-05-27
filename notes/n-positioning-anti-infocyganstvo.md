@@ -1,6 +1,6 @@
 ---
 id: n-positioning-anti-infocyganstvo
-title: Анти-инфоцыганский формат веба — демо в действии, не презентация
+title: Anti-infogypsy webinar format, demo in action, not presentation
 tags: [marketing, webinar, positioning]
 sources: [src-seed-landing-concept]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Анти-инфоцыганский формат веба — демо в действии, не презентация
+# Anti-infogypsy webinar format, demo in action, not presentation
 
-Веб строится как **«открыл ноут и показываю что умею»**, а не «мир меняется, нужно идти в AI». Каждый блок = конкретный пример в действии (не слайды с буллетами). Интимно, онлайн, без прикрас. Дофамин от начала до конца. Два исхода: (а) захотят двигаться с нами → оплата; (б) «спасибо» → бесплатное комьюнити → наблюдают, ловят FOMO, приходят позже. **Принцип:** не рассказываем про нейронки — ПОКАЗЫВАЕМ в действии. Это **сильная отстройка** от типичных Zoom-вебинаров с PowerPoint-слайдами.
+The webinar is built as **"I open my laptop and show what I can do"**, not "the world is changing, you need to go into AI". Every block = a concrete example in action (not slides with bullets). Intimate, online, no polish. Dopamine from start to finish. Two outcomes: (a) want to move with us, payment; (b) "thanks", free community, they watch, catch FOMO, come later. **Principle:** we do not talk about neural networks, we SHOW them in action. This is a **strong differentiation** from typical Zoom webinars with PowerPoint slides.
 
 ## Links
 

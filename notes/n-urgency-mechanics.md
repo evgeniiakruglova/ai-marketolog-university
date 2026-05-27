@@ -1,6 +1,6 @@
 ---
 id: n-urgency-mechanics
-title: Urgency-стек на лендинге — рост цен через 5 дней + лимиты мест + дата старта + «следующий поток +3 мес»
+title: Landing urgency stack, price rise in 5 days + seat limits + start date + "next stream +3 months"
 tags: [marketing, urgency, scarcity, conversion]
 sources: [src-20260513-aimarketolog-site-new]
 confidence: H
@@ -9,15 +9,15 @@ supersedes: []
 superseded_by: null
 ---
 
-# Urgency-стек на лендинге — рост цен через 5 дней + лимиты мест + дата старта + «следующий поток +3 мес»
+# Landing urgency stack: price rise in 5 days + seat limits + start date + "next stream +3 months"
 
-Лендинг использует **4 одновременных urgency-механики**:
-1. **Динамика цен:** через 5 дней $297→$797, $797→$1197, $1197→$2900 (рост ~2× по каждой ступени)
-2. **Лимиты мест:** «Участник + Стратегия» — 13 мест (лимит Влада), «Фокус группа» — 6 мест, «Под ключ» — 3 (40–60 часов работы на клиента)
-3. **Дата старта:** 18.04.2026 — фиксирован, «живые стримы, подключиться позже нельзя»
-4. **Следующий поток через 3 месяца** — «или сейчас, или через 3 мес»
+The landing uses **4 simultaneous urgency mechanics**:
+1. **Price dynamics:** in 5 days $297 to $797, $797 to $1197, $1197 to $2900 (about 2x per step)
+2. **Seat limits:** "Participant + Strategy" 13 seats (Vlad's limit), "Focus Group" 6 seats, "Turnkey" 3 (40 to 60 hours per client)
+3. **Start date:** 2026-04-18 is fixed, "live streams, you cannot join later"
+4. **Next stream in 3 months**: "now, or in 3 months"
 
-Каждая механика работает **на разной аудитории**: динамика цен — на тех, кто колеблется по цене; лимиты — на статусных/премиум; дата — на тех, кто хочет «сразу»; «следующий поток» — на нерешительных. Стек **умеренно агрессивный** для рынка инфопродуктов, но не доходит до «3, 2, 1 — таймер» уровня. Калибровка по тону Влада — фактологический пресс без истеричности.
+Each mechanic works on **a different audience**: price dynamics for those hesitating on price; limits for status/premium buyers; date for those who want it "right now"; "next stream" for the undecided. The stack is **moderately aggressive** for the infoproduct market, but does not reach the "3, 2, 1, timer" level. Calibrated by Vlad's tone: factual pressure without hysterics.
 
 ## Links
 

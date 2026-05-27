@@ -1,6 +1,6 @@
 ---
 id: n-digital-employees-200h-2000-upsale
-title: 27 цифровых сотрудников — 200+ часов работы, планируются как stand-alone продукт за $2000+ в будущем
+title: 27 digital employees, 200+ hours of Vlad's work, planned as a standalone product at $2000+ in the future
 tags: [product, ip, roadmap, monetization]
 sources: [src-20260513-vlad-tg-sales-message, src-20260513-vlad-voice-product-pitch]
 confidence: H
@@ -9,22 +9,22 @@ supersedes: []
 superseded_by: null
 ---
 
-# 27 цифровых сотрудников — 200+ часов Влада, планируются как stand-alone продукт за $2000+ в будущем
+# 27 digital employees, 200+ hours of Vlad's work, planned as standalone product at $2000+ in the future
 
-Telegram-пост: «27 готовых AI-сотрудников (200+ часов моей работы, планирую продавать отдельно за $2000+)».
-Голосовое: «На каждое уходило от 5 до 10 часов просто трудового времени, не говоря уже об информации и об экспертизе. И я планирую это вообще в будущем отдельно продавать, как отдельно услугу копирования, клонирования моих цифровых сотрудников, но пока это идет как бы бонусом и доступным для тех, кто идет на обучение.»
+Telegram post: "27 ready AI employees (200+ hours of my work, I plan to sell separately at $2000+)".
+Voice memo: "Each one took 5 to 10 hours of pure work time, not to mention information and expertise. And in the future I plan to sell this separately as a service of copying, cloning my digital employees. For now it goes as a bonus and is available to those who join the training."
 
-**Это roadmap-объявление будущего продукта:**
-- 27 × (5–10 часов) = 135–270 часов работы → ~200+ часов (среднее ~7.4ч/сотрудник)
-- Заявленная будущая цена: $2000+
-- Сейчас даётся как бонус курса (входит в пакет «Участник» $647)
-- В будущем — отделится как самостоятельный продукт
+**This is a roadmap announcement of a future product:**
+- 27 × (5 to 10 hours) = 135 to 270 hours of work, about 200+ hours (average about 7.4h per employee)
+- Declared future price: $2000+
+- Currently provided as a course bonus (included in the "Participant" package at $647)
+- In the future, will be split off as a standalone product
 
-**Импликация для маркетинга и продукта:**
-- В value-stack лендинга 27 сотрудников оценены в $2 000 — соответствует будущей цене (см. n-bonuses-stack-4200)
-- **Не размывать этот будущий продукт** — Поток 2 = ранний доступ к тому, что потом будет дороже отдельно
-- В рилсах прогрева Потока 2: «получите 27 цифровых сотрудников за $647 (по $24 за каждого), которые я планирую продавать отдельно за $2 000+»
-- Маркетологам-преемникам: **держать этот roadmap в фокусе** — это потенциальный $200K ARR продукт ($2000 × 100 покупателей)
+**Implication for marketing and product:**
+- In the landing's value stack the 27 employees are valued at $2 000, matching the future price (see n-bonuses-stack-4200)
+- **Do not dilute this future product.** Stream 2 = early access to what will later cost more separately.
+- In Stream 2 warm-up reels: "get 27 digital employees for $647 ($24 each), which I plan to sell separately at $2 000+"
+- For successor marketers: **keep this roadmap in focus**. Potential $200K ARR product ($2000 × 100 buyers).
 
 ## Links
 

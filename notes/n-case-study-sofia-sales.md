@@ -1,6 +1,6 @@
 ---
 id: n-case-study-sofia-sales
-title: Кейс Софии Дробининой — 10 часов контента превратились в AI-ассистента продаж за курс
+title: Sofia Drobinina case, 10 hours of content turned into an AI sales assistant during the course
 tags: [cases, methodology, reverse-engineering]
 sources: [src-seed-stratsessions]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Кейс Софии Дробининой — 10 часов контента превратились в AI-ассистента продаж за курс
+# Sofia Drobinina case: 10 hours of content turned into an AI sales assistant during the course
 
-София Дробинина — эксперт по продажам в переписках, участница Потока 1. На стратсессии Влад применил методологию **обратного инженеринга**: 10 часов её контента → 80 скриншотов → методология → AI-ассистент → приложение (CRM). Результат: новый продукт у эксперта во время курса. Это **флагманский кейс для маркетинга** AI-Маркетолога — конкретное доказательство тезиса «упакуй экспертизу в AI и продай как новый продукт». Используется в продающих материалах.
+Sofia Drobinina is an expert in chat sales, Stream 1 participant. In the strategy session Vlad applied the **reverse engineering** methodology: 10 hours of her content, 80 screenshots, methodology, AI assistant, application (CRM). Result: a new product for the expert during the course. This is the **flagship marketing case** for AI-Marketolog, concrete proof of the thesis "pack expertise into AI and sell it as a new product". Used in sales materials.
 
 ## Links
 

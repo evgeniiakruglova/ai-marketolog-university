@@ -1,6 +1,6 @@
 ---
 id: n-ai-call-reactivation-base
-title: AI-обзвон базы голосом Влада — реактивация 3-6 тыс. лидов за $3 500 себестоимость
+title: AI cold calls of the base in Vlad's voice, reactivating 3 to 6K leads for $3 500 cost
 tags: [product, ai-agent, marketing, roadmap]
 sources: [src-20260513-team-zoom-architecture]
 confidence: H
@@ -9,32 +9,32 @@ supersedes: []
 superseded_by: null
 ---
 
-# AI-обзвон базы голосом Влада — реактивация 3-6 тыс. лидов за $3 500 себестоимость
+# AI cold calls of the base in Vlad's voice, reactivating 3 to 6K leads for $3 500 cost
 
-На зум-созвоне команды 2026-05-13 Влад представил проект:
-- **3-6 тыс. лидов** в старой базе номеров
-- AI-агент с **голосом Влада** обзванивает каждого
-- Сценарий: «помнишь меня? чем занимаешься? интересно тебе ИИ? бесплатно дам доступ к обучению на 2 недели»
-- Себестоимость: **10 центов/минута** × сибирская телефония
-- **Полная реализация: ~$3 500**
+On the team Zoom 2026-05-13 Vlad presented the project:
+- **3 to 6K leads** in the old base of numbers
+- AI agent with **Vlad's voice** calls each one
+- Scenario: "remember me? what are you up to? are you interested in AI? I will give you free access to training for 2 weeks"
+- Cost: **10 cents/minute** × Siberian telephony
+- **Full implementation: about $3 500**
 
-**Это два продукта одновременно:**
-1. **Продукт для самого Влада** — реактивация собственной базы перед запуском Потока 3 (можно конвертировать тёплых в покупателей)
-2. **Продукт для продажи студентам / клиентам** — методология AI-обзвона как сервис ($3 500 за реализацию × N клиентов = recurring revenue)
+**This is two products at the same time:**
+1. **Product for Vlad himself** reactivation of his own base before the Stream 3 launch (warm leads can be converted to buyers)
+2. **Product to sell to students / clients** AI cold call methodology as a service ($3 500 per implementation × N clients = recurring revenue)
 
-**Маркетинг-возможности:**
-- **Кейс для рилсов**: «Уволил колл-центр — AI звонит вместо меня» (уже есть карусель в TG)
-- Прозрачные цифры (10¢/мин, 3500$) — **готовый хук**
-- Виральный потенциал HIGH (по оценке команды)
+**Marketing opportunities:**
+- **Reel case:** "Fired the call center, AI calls instead of me" (already a carousel in TG)
+- Transparent numbers (10c/min, $3500) = **ready hook**
+- Viral potential HIGH (per team estimate)
 
-**Связь с другими нотами:**
-- `n-ai-agent-sells-stratsessions-1500` — AI продаёт стратсессии в переписках
-- AI-обзвон + AI-переписка = **полная sales automation pipeline** Влада
+**Connection with other notes:**
+- `n-ai-agent-sells-stratsessions-1500` AI sells strategy sessions in chats
+- AI cold call + AI chat = **Vlad's full sales automation pipeline**
 
-**Импликация:**
-- Маркетологам-преемникам: использовать этот кейс **в рилсах прогрева Потока 2** (готовая виральность)
-- Добавить в roadmap продукта (Поток 3 или отдельный B2B-сервис)
-- Связать с n-tech-co-expert (для реализации нужен технарь)
+**Implication:**
+- For successor marketers: use this case **in Stream 2 warm-up reels** (built-in virality)
+- Add to product roadmap (Stream 3 or a separate B2B service)
+- Link to n-tech-co-expert (a tech person is needed for implementation)
 
 ## Links
 

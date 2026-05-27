@@ -1,6 +1,6 @@
 ---
 id: n-vlad-son-14-yo-300-case
-title: Кейс сын Влада 14 лет — $300 за выходные через вайб-кодинг (флагман для маркетинга)
+title: Vlad's 14-year-old son case, $300 over the weekend via vibe coding (marketing flagship)
 tags: [cases, marketing, viral, vibe-coding]
 sources: [src-20260204-onboarding-stream, src-20260513-aimarketolog-site-new]
 confidence: H
@@ -9,33 +9,33 @@ supersedes: []
 superseded_by: null
 ---
 
-# Кейс сын Влада 14 лет — $300 за выходные через вайб-кодинг
+# Case: Vlad's 14-year-old son, $300 over the weekend via vibe coding
 
-Цитата из ONBOARDING-стрима:
+Quote from the ONBOARDING stream:
 
-> «У меня там пиздюк 14 лет, пару дней назад научились делать ленды вайбкодингом, и он уже **$300 принёс между прочим в кассу семейного предприятия**.»
+> "I have this 14-year-old kid, a couple of days ago we learned to make landings with vibe coding, and he already **brought in $300, by the way, to the family enterprise**."
 
-Тот же кейс закреплён на лендинге (n-personal-narrative-vlad, раздел «2025-Proof»): «Сын (14 лет) заработал $300 за выходные через AI».
+The same case is anchored on the landing (n-personal-narrative-vlad, "2025-Proof" section): "Son (14 years old) earned $300 over the weekend through AI."
 
-**Это флагман-кейс для:**
-- **Снятия страха «AI слишком сложен»** — если 14-летний справился, любой справится
-- **Доказательства методологии вайб-кодинга** (n-vibe-coding-claude-only) — это работает в выходные с нуля
-- **Эмоциональной hook** — личная история, не корпоративный кейс
+**This is a flagship case for:**
+- **Removing the fear "AI is too hard"**. If a 14-year-old pulled it off, anyone can.
+- **Proving the vibe coding methodology** (n-vibe-coding-claude-only). It works over a weekend from zero.
+- **Emotional hook.** Personal story, not a corporate case.
 
-**Где использовать:**
-- На лендинге **первый экран или раздел "Proof"** — уже там
-- В **рилсах прогрева** R3 или R4 (или собственный R11 — «14-летний сын vs ChatGPT-эксперт»)
-- В **продающих голосовых** Влада в личке (Sofia может включать как один из аргументов)
-- В **первой минуте веба** — мощный icebreaker
+**Where to use:**
+- On the landing **first screen or "Proof" section**, already there
+- In **warm-up reels** R3 or R4 (or its own R11: "14-year-old son vs ChatGPT expert")
+- In Vlad's **DM sales voice memos** (Sofia can include it as one of the arguments)
+- In the **first minute of the webinar** as a strong icebreaker
 
-**Не использовать:**
-- В B2B-материалах (несерьёзно для корпоративных клиентов)
-- Без контекста (нужно сказать что это сын Влада, не сторонний пример)
+**Do not use:**
+- In B2B materials (not serious for corporate clients)
+- Without context (must say it is Vlad's son, not a random example)
 
-**Связь:**
-- `n-vibe-coding-claude-only` — методология, через которую сделал
-- `n-personal-narrative-vlad` — общая часть Hero's Journey Влада
-- `n-result-money-during-course` — KPI «$ во время» подтверждается даже на 14-летнем
+**Connection:**
+- `n-vibe-coding-claude-only` methodology behind it
+- `n-personal-narrative-vlad` part of Vlad's overall Hero's Journey
+- `n-result-money-during-course` KPI "$ during" confirmed even on a 14-year-old
 
 ## Links
 

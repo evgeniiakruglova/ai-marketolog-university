@@ -1,6 +1,6 @@
 ---
 id: n-result-money-during-course
-title: KPI курса — деньги, заработанные учеником во время обучения, а не «после применения»
+title: Course KPI = money earned by the student during training, not "after application"
 tags: [product, philosophy, kpi]
 sources: [src-seed-program-structure, src-seed-overview]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# KPI курса — деньги, заработанные учеником во время обучения, а не «после применения»
+# Course KPI = money earned by the student during training, not "after application"
 
-Заявленная цель курса (из вводного стрима): **«Каждый участник должен заработать деньги во время обучения»**. Это сильно отличает AI-Маркетолога от обычных образовательных продуктов, где успех = «прошёл и понял». Доказательные кейсы из 1-го потока: запуск на $120K с AI, лендинги без верстальщика, ассистент продаж за 4 часа создания, бот персональных медитаций. Это конкретные **финансовые результаты во время курса**, не отложенные. Для маркетинга — это главный честный аргумент: программа измеряется деньгами учеников.
+Declared course goal (from the intro stream): **"Every participant should earn money during training."** This strongly differentiates AI-Marketolog from regular educational products where success = "completed and understood". Proof cases from Stream 1: $120K launch with AI, landings without a developer, sales assistant built in 4 hours, personal meditations bot. These are concrete **financial results during the course**, not delayed. For marketing this is the main honest argument: the program is measured by student earnings.
 
 ## Links
 

@@ -1,6 +1,6 @@
 ---
 id: n-tov-svoy-pacan
-title: ToV Влада — «свой пацан, взломавший систему», не гуру на пьедестале
+title: Vlad's ToV, "the buddy who hacked the system", not a guru on a pedestal
 tags: [tone-of-voice, brand, archetype]
 sources: [src-seed-tov]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# ToV Влада — «свой пацан, взломавший систему», не гуру на пьедестале
+# Vlad's ToV: "the buddy who hacked the system", not a guru on a pedestal
 
-Архетип бренда — **парень из окопов**, не гуру. Нарратив: «Был обычным работягой-маркетологом, решил проблему через нейронки, теперь пропускная способность = целый отдел». Четыре характеристики стиля: 1) разговорный «пацанский» (сленг, мат точечно для усиления), 2) прямолинейность без фильтра (не прячет провалы и сырость продукта — **уязвимость = доверие**), 3) энергичность и скорость (короткие импульсные сообщения), 4) антиперфекционизм («криво, но быстро»). Это **очень ниша-зависимый ToV** — работает на маркетологов/предпринимателей, **НЕ работает на психологов и зрелых экспертов** (см. project struchaev-yasko, c-0007).
+Brand archetype = **the guy from the trenches**, not a guru. Narrative: "Was a regular grinder marketer, solved the problem with neural networks, now my throughput = a whole department." Four style traits: 1) conversational "buddy" (slang, profanity used sparingly for emphasis), 2) directness without a filter (does not hide failures and product roughness, **vulnerability = trust**), 3) energy and speed (short, punchy messages), 4) anti-perfectionism ("messy but fast"). This is a **very niche-dependent ToV**. Works on marketers/entrepreneurs, does **NOT work on psychologists and mature experts** (see project struchaev-yasko, c-0007).
 
 ## Links
 

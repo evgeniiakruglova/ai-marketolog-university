@@ -1,6 +1,6 @@
 ---
 id: n-webinar-dopamine-rhythm-pattern
-title: Влад держит внимание на 3+ часах через цикл «обещание → пауза → подарок» каждые 30-40 минут
+title: Vlad holds attention for 3+ hours through the cycle "promise, pause, gift" every 30 to 40 minutes
 tags: [webinar, retention, dopamine, formula, adhd]
 sources: [src-20260401-webinar-ai-sotrudniki]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Влад держит внимание на 3+ часах через цикл «обещание → пауза → подарок» каждые 30-40 минут
+# Vlad holds attention for 3+ hours through the cycle "promise, pause, gift" every 30 to 40 minutes
 
-В первые 5 минут Влад **анонсирует подарок** через 30-40 минут («поделюсь AI-сотрудниками нажатием одной кнопки»). Это якорь. Пока агенты Claude Code обрабатывают долгие задачи (5-15 мин на этап), Влад заполняет паузу другим контентом: разговором с учеником-кейсом, ответами в Q&A, личной storyline, презентацией программы. Каждые ~30-40 минут даёт «прямо сейчас» доступный подарок: бесплатный скилл, кейс ученика, бонусную инфу. Сам называет это «навешивать дофамин» и говорит, что **конкурирует с TikTok**, где удержание 15s × 100 = такая же длина внимания. Pixel Friends на заднем плане — визуальная метафора «работники работают за меня», даёт ощущение прогресса без необходимости что-то показывать. **Принцип:** аудитория должна получать дофаминовый «пшик» чаще, чем у неё включается «надо закрыть вкладку».
+In the first 5 minutes Vlad **announces a gift** for 30 to 40 minutes later ("I will share AI employees with the press of one button"). That is the anchor. While Claude Code agents work on long tasks (5 to 15 min per stage) Vlad fills the pause with other content: chat with a case student, Q&A answers, personal storyline, program presentation. Every 30 to 40 minutes he gives an "available right now" gift: a free skill, a student case, bonus info. He calls this "loading on dopamine" and says he **competes with TikTok**, where retention 15s × 100 = the same attention length. Pixel Friends in the background = visual metaphor "workers working for me", gives a sense of progress without needing to show anything. **Principle:** the audience must get a dopamine "spritz" more often than the urge "I should close the tab" kicks in.
 
 ## Links
 

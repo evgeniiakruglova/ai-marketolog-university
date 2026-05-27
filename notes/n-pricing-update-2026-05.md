@@ -1,6 +1,6 @@
 ---
 id: n-pricing-update-2026-05
-title: Ценовая сетка Потока II — $297 / $647 / $997 / $2500 + Спецбронь $25; динамика «+5 дней → рост»
+title: Stream II price grid, $297 / $647 / $997 / $2500 + Special Reservation $25; "+5 days, rise" dynamics
 tags: [pricing, packaging, urgency]
 sources: [src-20260513-aimarketolog-site-new]
 confidence: H
@@ -9,16 +9,16 @@ supersedes: [n-pricing-tiers-and-anchor]
 superseded_by: n-pricing-update-2026-05-18
 ---
 
-# Ценовая сетка Потока II — $297 / $647 / $997 / $2500 + Спецбронь $25; динамика «+5 дней → рост»
+# Stream II price grid: $297 / $647 / $997 / $2500 + Special Reservation $25; "+5 days, rise" dynamics
 
-Действующая ценовая сетка лендинга https://new.aimarketolog.site/:
-- **«Куколд» $297** (SOLD OUT в Потоке II — психо-механика «закрытое = желанное»)
-- **«Участник» $647 ⭐** (70% покупателей выбирают этот пакет)
-- **«Участник + Стратегия» $997** (макс. 13 мест)
-- **«Фокус группа» $2 500** (макс. 6 мест, 2 эксперта: технарь + маркетолог)
-- **Спецбронь $25** (новая нижняя ступень воронки)
+Current landing price grid at https://new.aimarketolog.site/:
+- **"Kukold" $297** (SOLD OUT in Stream II, psycho mechanic "closed = desired")
+- **"Participant" $647 star** (70% of buyers pick this package)
+- **"Participant + Strategy" $997** (max 13 seats)
+- **"Focus Group" $2 500** (max 6 seats, 2 experts: tech + marketer)
+- **Special Reservation $25** (new lowest funnel step)
 
-**Динамика:** через 5 дней цены становятся $797 / $1197 / $2900 — urgency-механика. Старая сетка из seed ($250 / $500 / $800 / $3500 «Под ключ») **superseded** этим обновлением. Главное изменение vs seed: **топ-якорь снизился $3500 → $2500**, и **пакет под ключ исчез — заменён групповой фокус-сессией с 2 экспертами**. Это **противоречит c-0002** (см. `contr-001`).
+**Dynamics:** in 5 days prices become $797 / $1197 / $2900, an urgency mechanic. The old seed grid ($250 / $500 / $800 / $3500 "Turnkey") is **superseded** by this update. Main change vs seed: **top anchor dropped $3500 to $2500**, and **the turnkey package disappeared, replaced with a group focus session with 2 experts**. This **contradicts c-0002** (see `contr-001`).
 
 ## Links
 

@@ -1,6 +1,6 @@
 ---
 id: n-two-funnels-cold-vs-warm
-title: Воронки Потока 2 раздвоены — холодный канал (лендинг + WayForPay) vs тёплый (TG-пост + @yasko_robot)
+title: Stream 2 funnels split, cold channel (landing + WayForPay) vs warm (TG post + @yasko_robot)
 tags: [funnel, strategy, segmentation, channels]
 sources: [src-20260513-vlad-tg-sales-message, src-20260513-aimarketolog-site-new]
 confidence: H
@@ -9,34 +9,34 @@ supersedes: []
 superseded_by: null
 ---
 
-# Воронки Потока 2 раздвоены — холодный канал vs тёплый
+# Stream 2 funnels split, cold channel vs warm
 
-Сравнение двух одновременно работающих каналов продаж:
+Comparison of two sales channels running in parallel:
 
-| Параметр | Холодный (лендинг) | Тёплый (TG пост) |
+| Parameter | Cold (landing) | Warm (TG post) |
 |---|---|---|
-| **Канал** | new.aimarketolog.site | Telegram личка / чаты |
-| **Оплата** | Прямые WayForPay-кнопки | @yasko_robot (Telegram bot) |
-| **Пакеты** | 4 (Куколд + 3 основных) | 3 (без Куколда) |
-| **Спецбронь $25** | Есть | Нет |
-| **Urgency-механики** | 4 (динамика, лимиты, дата, +3 мес) | Минимальные (даты, лимиты) |
-| **Калькулятор потерь** | Есть | Нет |
-| **Личная история** | Есть (Hero's Journey) | Нет |
-| **FAQ** | Есть (8 вопросов) | Нет |
-| **Bonuses prelaunch** | $4200 явных бонусов | «200+ часов моей работы» |
-| **Структура программы** | 8 модулей | 7 навыков |
+| **Channel** | new.aimarketolog.site | Telegram DM / chats |
+| **Payment** | Direct WayForPay buttons | @yasko_robot (Telegram bot) |
+| **Packages** | 4 (Kukold + 3 main) | 3 (no Kukold) |
+| **Special Reservation $25** | Yes | No |
+| **Urgency mechanics** | 4 (dynamics, limits, date, +3 months) | Minimal (dates, limits) |
+| **Loss calculator** | Yes | No |
+| **Personal story** | Yes (Hero's Journey) | No |
+| **FAQ** | Yes (8 questions) | No |
+| **Prelaunch bonuses** | $4200 in explicit bonuses | "200+ hours of my work" |
+| **Program structure** | 8 modules | 7 skills |
 
-**Тёплый канал = упрощённая версия** для тех, кто уже знаком с Владом. Не нужны:
-- Историческая раскачка (они знают)
-- Развёрнутый калькулятор потерь (доверие выше)
-- Куколд $297 (тёплых не нужно «снижать порог» — они готовы к $647+)
+**Warm channel = simplified version** for those already familiar with Vlad. Not needed:
+- Historical warm-up (they know)
+- Detailed loss calculator (trust is higher)
+- Kukold $297 (warm leads do not need "lowering the bar". They are ready for $647+)
 
-**Импликация:**
-- **Сегментация по каналу** — не нужна одна универсальная воронка. Разная глубина для разных аудиторий.
-- На холодном лендинге — максимум продающего контента.
-- В тёплом Telegram — минимум, ставка на доверие.
-- **Метрика конверсии** замеряется раздельно — холодная база может конвертить хуже в %, но абсолют выше из-за охвата.
-- Для маркетологов-преемников: **не пытайтесь делать один канал «универсальным»** — это снижает эффект обоих.
+**Implication:**
+- **Channel segmentation** = one universal funnel is not needed. Different depth for different audiences.
+- On the cold landing, max sales content.
+- In warm Telegram, minimum, betting on trust.
+- **Conversion metric** measured separately. Cold base may convert worse in %, but the absolute is higher due to reach.
+- For successor marketers: **do not try to make one channel "universal"**. It dampens the effect of both.
 
 ## Links
 

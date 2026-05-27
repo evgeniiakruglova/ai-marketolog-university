@@ -1,6 +1,6 @@
 ---
 id: n-conference-vs-webinar-compression
-title: Конференц-формат vs вебинар — Влад продаёт разные артефакты в 30 мин и 3.5 ч
+title: Conference vs webinar, Vlad sells different artifacts in 30 min and 3.5 hours
 tags: [webinar, conference, formula, funnel]
 sources: [src-20260518-conference-deck-ai-sotrudniki, src-20260401-webinar-ai-sotrudniki]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Конференц-формат vs вебинар — Влад продаёт разные артефакты в 30 мин и 3.5 ч
+# Conference vs webinar, Vlad sells different artifacts in 30 min and 3.5 hours
 
-Один и тот же контентный костяк Влад показывает в двух радикально разных форматах. **Вебинар 1 апреля** (3.5 ч, online) продаёт **курс напрямую** — пакеты $250/$500/$800 + менторство, 10+ оплат в реальном времени через канал «Золотой дождь». **Конференц-преза** (30 мин, offline) продаёт **подписку в бот** `@Yasko_support` через кодовое слово КОНФЕРЕНЦИЯ — это lead capture, продажа курса откладывается на письма/контент в боте. При сжатии 7×: отбрасываются Q&A 40 мин, кейс Софии Дробининой, парад команды и детальный прайсинг; сохраняются — origin story «$1000/день», 8 этапов пайплайна, 3 бесплатных скилла, дисклеймер «без подготовки». Появляется новое: финальная цитата-мем («продаёт методологию, пока спит»), P.S.-переписки для гумора, виральный код-слово механизм. **Принцип:** для холодной аудитории (конференция) — захват в воронку, не закрытие; для тёплой (вебинар) — закрытие в моменте.
+Vlad shows the same content spine in two radically different formats. **The April 1 webinar** (3.5h, online) sells **the course directly**: packages $250/$500/$800 + mentorship, 10+ payments in real time through the "Golden Rain" channel. **The conference deck** (30 min, offline) sells **a subscription to the bot** `@Yasko_support` via the code word CONFERENCE. This is lead capture; the course sale is deferred to letters/content in the bot. With 7x compression: dropped are 40-min Q&A, Sofia Drobinina's case, team parade, and detailed pricing; kept are the origin story "$1000/day", 8-stage pipeline, 3 free skills, the "no prep" disclaimer. New additions: final meme quote ("sells the methodology while sleeping"), P.S. chat exchanges for humor, the viral code-word mechanic. **Principle:** for a cold audience (conference) capture into the funnel, not close; for warm (webinar) close in the moment.
 
 ## Links
 

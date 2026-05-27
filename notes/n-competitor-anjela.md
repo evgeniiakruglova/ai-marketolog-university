@@ -1,6 +1,6 @@
 ---
 id: n-competitor-anjela
-title: Главный прямой конкурент — Анжела Петкова (Фокус-группа 15.0, $150 воркшоп)
+title: Main direct competitor, Anjela Petkova (Focus Group 15.0, $150 workshop)
 tags: [competitors, market]
 sources: [src-seed-funnel]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Главный прямой конкурент — Анжела Петкова (Фокус-группа 15.0, $150 воркшоп)
+# Main direct competitor: Anjela Petkova (Focus Group 15.0, $150 workshop)
 
-Продукт конкурента: Фокус-группа 15.0 — 6 недель, live-зумы, 33+ GPT-ассистентов, агенты. Точка входа — воркшоп $150 / 3 часа. Сильные приёмы Анжелы: лестница ChatGPT→ассистенты→агенты, визуализация «3 кнопки» (простота), контраст до/после, фундамент-аргумент «без базы агент = дорогая игрушка», конкретные use-cases как хуки. **Наши преимущества:** 30+ нейронок vs 1 платформа, 2 месяца стримов на живом проекте vs 6 недель зумы, полный цикл бизнеса vs только контент/воронки, кейсы $120K + 20 проектов 1-го потока, **бесплатный веб vs её $150**. Позиция против Анжелы — фокус на глубине и широте, не на цене.
+Competitor product: Focus Group 15.0, 6 weeks, live Zooms, 33+ GPT assistants, agents. Entry point: workshop $150 / 3 hours. Anjela's strong moves: the ChatGPT, assistants, agents ladder; the "3 buttons" visualization (simplicity); before/after contrast; the foundation argument "without a base, an agent is an expensive toy"; concrete use-cases as hooks. **Our advantages:** 30+ neural networks vs 1 platform; 2 months of streams on a live project vs 6 weeks of Zooms; full business cycle vs content/funnels only; cases of $120K + 20 Stream 1 projects; **free webinar vs her $150**. Position against Anjela: focus on depth and breadth, not price.
 
 ## Links
 

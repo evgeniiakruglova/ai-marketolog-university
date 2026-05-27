@@ -1,6 +1,6 @@
 ---
 id: n-test-format-low-price
-title: «Программа тестовая → цены минимальные» — снятие риска восприятия первого потока
+title: "Program is in test mode, prices are minimal", removing perceived risk of the first stream
 tags: [product, packaging, risk-management]
 sources: [src-seed-offer]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# «Программа тестовая → цены минимальные» — снятие риска восприятия первого потока
+# "Program is in test mode, prices are minimal": removing perceived risk of the first stream
 
-Один из ключевых смыслов в продаже Потока 1 и предпродажи Потока 2: программа позиционируется как **тестовая**, и именно поэтому цены минимальные ($250–$800 вместо рынка $1500–5000). Гарантии: 100% возврат, группа ограничена 3–5 человек. Фраза: **«Самый неупакованный оффер, который вы когда-либо видели. Могут быть косяки — компенсирую гиперценностью»**. Это превращает потенциальный негатив (сырость продукта) в продающий аргумент, снимает риск и создаёт эксклюзив.
+One of the key sales meanings in Stream 1 and pre-sales of Stream 2: the program is positioned as **test mode**, and that is exactly why prices are minimal ($250 to $800 instead of the market $1500 to $5000). Guarantees: 100% refund, group limited to 3 to 5 people. The phrase: **"The most unpackaged offer you have ever seen. Bugs may happen, I compensate with hyper-value."** This turns potential negative (product roughness) into a selling argument, removes risk, and creates exclusivity.
 
 ## Links
 

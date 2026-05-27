@@ -1,6 +1,6 @@
 ---
 id: n-webinar-skeleton-14-blocks
-title: Вебинар Влада строится из 14 функциональных блоков по ~205 минут
+title: Vlad's webinar is built from 14 functional blocks across about 205 minutes
 tags: [webinar, funnel, structure, formula]
 sources: [src-20260401-webinar-ai-sotrudniki]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Вебинар Влада строится из 14 функциональных блоков по ~205 минут
+# Vlad's webinar is built from 14 functional blocks across about 205 minutes
 
-На вебинаре 2026-04-01 (Поток 2, AI-Маркетолог) Влад держит аудиторию 3.5 часа через 14 чередующихся блоков: (1) social-proof опенер ученицы — 2 мин; (2) self-positioning + контракт внимания — 3 мин; (3) дофаминовый якорь-обещание — 1 мин; (4) origin story «как нейронка заработала $1000/день» — 9 мин; (5) **главный блок** — live-демо на случайном зрителе из чата — 37 мин; (6) halfway-бонус (бесплатные скиллы + установка) — 9 мин; (7) кейс-флагман через ученика — 13 мин; (8) продуктовая презентация — 15 мин; (9) замыкание петли live-демо — 15 мин; (10) тех-партнёр расширяет оффер — 10 мин; (11) парад кейсов команды — 15 мин; (12) прайсинг + scarcity — 15 мин; (13) открытый Q&A — 40 мин; (14) финальный гифт-голосовое — 10 мин. **Ключевое:** продуктовая презентация в 75-й минуте, не раньше — аудитория к этому моменту уже эмоционально вовлечена через демо. Ритм держится за счёт переключений «демо ↔ кейс ↔ продукт ↔ Q&A» каждые 30-40 минут.
+At the 2026-04-01 webinar (Stream 2, AI-Marketolog) Vlad holds the audience for 3.5 hours through 14 alternating blocks: (1) social-proof opener by a student, 2 min; (2) self-positioning + attention contract, 3 min; (3) dopamine anchor-promise, 1 min; (4) origin story "how the neural network earned $1000/day", 9 min; (5) **main block**, live demo on a random viewer from the chat, 37 min; (6) halfway bonus (free skills + install), 9 min; (7) flagship case via a student, 13 min; (8) product presentation, 15 min; (9) closing the live-demo loop, 15 min; (10) tech partner expands the offer, 10 min; (11) team cases parade, 15 min; (12) pricing + scarcity, 15 min; (13) open Q&A, 40 min; (14) final gift voice memo, 10 min. **Key:** product presentation at minute 75, not earlier. The audience is already emotionally engaged through the demo. Rhythm held by switching "demo, case, product, Q&A" every 30 to 40 minutes.
 
 ## Links
 

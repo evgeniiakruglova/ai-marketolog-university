@@ -1,6 +1,6 @@
 ---
 id: n-tov-sales-mechanics-30min
-title: Механика продаж — голосовые (до 13 мин) + закрытие за ~30 минут от первого касания до согласия
+title: Sales mechanic, voice memos (up to 13 min) + close in about 30 minutes from first touch to yes
 tags: [sales, mechanics, sofia-skill]
 sources: [src-seed-tov, src-seed-team]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Механика продаж — голосовые (до 13 мин) + закрытие за ~30 минут от первого касания до согласия
+# Sales mechanic: voice memos (up to 13 min) + close in about 30 minutes from first touch to yes
 
-Продажи в личке Telegram идут не текстом, а голосовыми (до 13 минут одно сообщение). Цикл «первое сообщение → согласие» сжат в ~30 минут. Обработка возражений — техника **«Да, и...»** (не спорит, расширяет предложение). После согласия — ноль болтовни: «Машина» → «Пришли почту». Дробные импульсные сообщения: одно слово = один эмоциональный удар. Эту механику оцифровывают через AI-скилл **Sofia** (тон голоса, продуктовый оффер, скрипты + ElevenLabs для голоса). ~50 необработанных лидов уже сейчас.
+Sales in Telegram DMs run not by text but by voice memos (up to 13 minutes per message). Cycle "first message to yes" compressed to about 30 minutes. Objection handling: the **"Yes, and..."** technique (no arguing, expand the offer). After agreement: zero chit-chat: "Machine", "Send the email". Fragmented impulse messages: one word = one emotional hit. The mechanic is being digitized through the AI skill **Sofia** (voice tone, product offer, scripts + ElevenLabs for voice). About 50 unhandled leads right now.
 
 ## Links
 

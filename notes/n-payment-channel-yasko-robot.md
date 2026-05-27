@@ -1,6 +1,6 @@
 ---
 id: n-payment-channel-yasko-robot
-title: Новый платёжный канал — Telegram bot @yasko_robot (для тёплых продаж)
+title: New payment channel, Telegram bot @yasko_robot (for warm sales)
 tags: [funnel, payment, infrastructure]
 sources: [src-20260513-vlad-tg-sales-message]
 confidence: H
@@ -9,31 +9,31 @@ supersedes: []
 superseded_by: null
 ---
 
-# Новый платёжный канал — Telegram bot @yasko_robot (для тёплых продаж)
+# New payment channel: Telegram bot @yasko_robot (for warm sales)
 
-В Telegram продающем посте все CTA-ссылки оплаты идут через **@yasko_robot**, не через прямые WayForPay-кнопки:
+In the Telegram sales post, all payment CTA links go through **@yasko_robot**, not via direct WayForPay buttons:
 
-- $647 → https://t.me/yasko_robot?start=pay_88697b36-3
-- $997 → https://t.me/yasko_robot?start=pay_a8f59095-4
-- $2500 → https://t.me/yasko_robot?start=pay_f223e555-5
+- $647 -> https://t.me/yasko_robot?start=pay_88697b36-3
+- $997 -> https://t.me/yasko_robot?start=pay_a8f59095-4
+- $2500 -> https://t.me/yasko_robot?start=pay_f223e555-5
 
-На лендинге https://new.aimarketolog.site/ — прямые WayForPay-кнопки.
+On the landing https://new.aimarketolog.site/ are direct WayForPay buttons.
 
-**Это два параллельных платёжных канала:**
-- **Холодный** (лендинг + WayForPay): для новых пользователей, регистрация → оплата прямой ссылкой
-- **Тёплый** (Telegram + @yasko_robot): для уже знающих Влада, через бот = персонализированный flow + удержание пользователя в Telegram-экосистеме
+**These are two parallel payment channels:**
+- **Cold** (landing + WayForPay): for new users, registration, payment via direct link
+- **Warm** (Telegram + @yasko_robot): for those who already know Vlad, via bot = personalized flow + keeping the user in the Telegram ecosystem
 
-**Преимущества Telegram-бота:**
-- Пользователь не уходит из Telegram (где живёт сообщество)
-- Бот может up-sell / cross-sell после оплаты
-- Сбор UTM-данных и контактов без отдельной формы
-- Удобство для аудитории, привыкшей платить через TG
+**Telegram bot advantages:**
+- The user does not leave Telegram (where the community lives)
+- The bot can up-sell / cross-sell after payment
+- Collects UTM data and contacts without a separate form
+- Convenience for an audience used to paying through TG
 
-**Импликация:**
-- В Telegram-постах используем @yasko_robot
-- На лендинге — WayForPay (для холодных)
-- В письмах в email-цепочке — выбор обоих
-- Метрика конверсии измеряется **раздельно** по каналам
+**Implication:**
+- In Telegram posts we use @yasko_robot
+- On the landing, WayForPay (for cold)
+- In email sequences, choice of both
+- Conversion metric measured **separately** per channel
 
 ## Links
 

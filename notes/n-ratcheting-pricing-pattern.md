@@ -1,6 +1,6 @@
 ---
 id: n-ratcheting-pricing-pattern
-title: Влад использует ratcheting pricing — поднимает цены каждые ~5 дней до старта потока
+title: Vlad uses ratcheting pricing, raises prices every about 5 days before stream start
 tags: [pricing, urgency, formula, sales]
 sources: [src-20260518-aimarketolog-site-current, src-20260513-aimarketolog-site-new]
 confidence: H
@@ -9,22 +9,22 @@ supersedes: []
 superseded_by: null
 ---
 
-# Влад использует ratcheting pricing — поднимает цены каждые ~5 дней до старта потока
+# Vlad uses ratcheting pricing, raises prices every about 5 days before stream start
 
-Сравнение двух snapshot-ов лендинга (13 мая vs 18 мая, всего 5 дней):
+Comparison of two landing snapshots (May 13 vs May 18, only 5 days apart):
 
-| Пакет | 13 мая | 18 мая | Δ |
+| Package | May 13 | May 18 | Δ |
 |---|---|---|---|
-| Наблюдатель | $297 | $397 | +34% |
-| Участник | $647 | $647 (SOLD OUT) | 0% |
-| Стратсессия | $997 | $1 499 | +50% |
-| Фокус-группа | $2 500 | $2 999 | +20% |
+| Observer | $297 | $397 | +34% |
+| Participant | $647 | $647 (SOLD OUT) | 0% |
+| Strategy Session | $997 | $1 499 | +50% |
+| Focus Group | $2 500 | $2 999 | +20% |
 
-Один пакет (флагман $647) держится на цене, но переводится в SOLD OUT — это создаёт **давление вверх**: те, кто хотел флагман, теперь идут либо на дешевле ($397 без комьюнити), либо на дороже ($1499+ со стратсессией). Боковые пакеты подняты в цене.
+One package (flagship $647) holds the price but is switched to SOLD OUT. This creates **upward pressure**: those who wanted the flagship now go either cheaper ($397 without community) or more expensive ($1499+ with strategy session). Side packages were raised in price.
 
-**Механика:** scarcity-блок на лендинге («цена растёт через 5 дней») выполняется буквально — Влад действительно регулярно поднимает цены. Это создаёт у возвращающихся посетителей FOMO: «я мог взять дешевле 5 дней назад». Покупателей, которые сравнивают «было/стало», подталкивает к покупке сейчас.
+**Mechanic:** the landing scarcity block ("price rises in 5 days") executes literally. Vlad actually does raise prices regularly. This creates FOMO for returning visitors: "I could have taken it cheaper 5 days ago." Buyers comparing "before/now" are pushed to buy now.
 
-**Когда применяется:** перед стартом потока (старт 18.04, но pre-launch цены ratchet'ятся с апреля по середину мая). После старта потока цена замораживается на «следующий поток через 3 мес».
+**When applied:** before stream start (start 2026-04-18, but pre-launch prices ratchet from April to mid-May). After stream start the price freezes on "next stream in 3 months".
 
 ## Links
 

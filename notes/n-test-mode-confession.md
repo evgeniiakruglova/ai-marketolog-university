@@ -1,6 +1,6 @@
 ---
 id: n-test-mode-confession
-title: «Сейчас программу запускал в тестовом режиме» — открытое признание сырости как продающий ход
+title: "I was running the program in test mode", open admission of roughness as a selling move
 tags: [tov, vulnerability, sales, test-format]
 sources: [src-20260513-vlad-voice-product-pitch]
 confidence: H
@@ -9,20 +9,20 @@ supersedes: []
 superseded_by: null
 ---
 
-# «Сейчас программу запускал в тестовом режиме» — открытое признание сырости как продающий ход
+# "I was running the program in test mode": open admission of roughness as a selling move
 
-Прямая цитата: «Сейчас программу я запускал в тестовом режиме. А в тестовом режиме это значит, что я без такого напыщенности, без упаковки садился, и на протяжении двух месяцев… Мы с ребятами, я вел урок, я собирал обратную связь, у ребят есть результаты. <...> И пока я еще красиво все не упаковал, сделал сайт, VSL, вот вы смотрите это 14-минутное видео.»
+Direct quote: "Right now I was running the program in test mode. Test mode means I sat down without pomp, without packaging, and over two months... I taught with the participants, I collected feedback, the guys have results. <...> And while I have not yet packaged everything nicely and made a site and VSL, you are watching this 14-minute video."
 
-Это **сильный продающий ход** в ToV Влада «свой пацан, взломавший систему»:
-- Признаёт сырость продукта явно
-- Превращает потенциальный негатив в эксклюзив («ранний доступ за тестовую цену»)
-- Дополняет n-test-format-low-price (тестовая программа → минимальные цены)
-- Снимает риск восприятия для покупателя
+This is a **strong selling move** in Vlad's "buddy who hacked the system" ToV:
+- Openly admits product roughness
+- Turns the potential negative into exclusivity ("early access at the test price")
+- Complements n-test-format-low-price (test program, minimum prices)
+- Removes perceived risk for the buyer
 
-**Импликация:**
-- Эта формулировка работает только для **раннего предзапуска**. После 3-го потока её нужно заменить на «опробованная программа, накоплены кейсы».
-- В рилсах прогрева Потока 2 — переиспользовать дословно («вы смотрите 14-минутное видео без VSL»).
-- Не убирать «сырость» из продающего нарратива слишком рано — это часть аутентичности Влада.
+**Implication:**
+- This wording only works for **early pre-launch**. After Stream 3 it needs to be replaced with "proven program, cases accumulated".
+- In Stream 2 warm-up reels reuse verbatim ("you are watching a 14-minute video without VSL").
+- Do not strip "roughness" from the sales narrative too early. Part of Vlad's authenticity.
 
 ## Links
 

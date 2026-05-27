@@ -1,6 +1,6 @@
 ---
 id: n-spez-bron-25
-title: Спецбронь $25 — новая нижняя ступень воронки (микро-обязательство до основной покупки)
+title: Special Reservation $25, new lowest funnel step (micro-commitment before the main purchase)
 tags: [funnel, pricing, micro-commitment]
 sources: [src-20260513-aimarketolog-site-new]
 confidence: M
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Спецбронь $25 — новая нижняя ступень воронки (микро-обязательство до основной покупки)
+# Special Reservation $25, new lowest funnel step (micro-commitment before the main purchase)
 
-В новой ценовой сетке появился пункт **«Забронируй место в потоке — $25 спеццена»** с прямой ссылкой на WayForPay. Это **микро-обязательство**: цена ниже психологического барьера, но требует ввести карту и пройти оплату. Маркетинговая функция: (1) превращает «холодного» лида в платящего клиента (даже за $25 = огромный сдвиг по конверсии следующих покупок); (2) технически фиксирует место — снимает страх «пропустить»; (3) даёт возможность upsell на $647 ближе к старту. **Конфликтует с одним из принципов воронки** (бесплатный веб = главный конверсионный crank, c-0007): здесь платный шаг ставится ДО веба. Confidence M, потому что неясно, до или после веба он показывается — нужно проверить через user flow.
+The new price grid added the item **"Reserve a seat in the stream, $25 special price"** with a direct WayForPay link. This is a **micro-commitment**: price below the psychological barrier, but requires entering a card and going through payment. Marketing function: (1) converts a "cold" lead into a paying client (even at $25 = huge shift in subsequent purchase conversion); (2) technically locks the seat, removes the fear of "missing"; (3) creates upsell opportunity to $647 closer to start. **Conflicts with one of the funnel principles** (free webinar = the main conversion crank, c-0007): here a paid step comes BEFORE the webinar. Confidence M because it is unclear whether it shows before or after the webinar. Verify via user flow.
 
 ## Links
 

@@ -1,6 +1,6 @@
 ---
 id: n-tov-markers-vlad
-title: Фирменные маркеры ToV Влада — движ, залететь, машина, на коленке, гиперценность, стакать, завод в кармане
+title: Vlad's signature ToV markers, "movement, jump in, machine, on the knee, hyper-value, stack, factory in your pocket"
 tags: [tone-of-voice, lexicon]
 sources: [src-seed-tov]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Фирменные маркеры ToV Влада — движ, залететь, машина, на коленке, гиперценность, стакать, завод в кармане
+# Vlad's signature ToV markers: "movement, jump in, machine, on the knee, hyper-value, stack, factory in your pocket"
 
-Стабильный лексикон: **движ** (вселенная = движение), **залететь** (импульс, не «записаться»), **машина** (подтверждение, «погнали»), **на коленке** (антиперфекционизм, быстрый MVP), **гиперценность** (компенсация косяков избыточной пользой), **стакать/сметчить** (комбинировать — геймерская культура), **завод в кармане** (core-метафора). Эти маркеры можно (и нужно) воспроизводить в контенте от имени Влада — они узнаваемы аудиторией маркетологов/предпринимателей и работают как «свой/чужой»-фильтр.
+Stable lexicon: **movement** (universe = movement), **jump in** (impulse, not "sign up"), **machine** (confirmation, "let's go"), **on the knee** (anti-perfectionism, fast MVP), **hyper-value** (compensating screw-ups with excess value), **stack/metch** (combining, gamer culture), **factory in your pocket** (core metaphor). These markers can (and should) be reproduced in content from Vlad's name. They are recognizable to marketers/entrepreneurs and act as an "in-group / out-group" filter.
 
 ## Links
 

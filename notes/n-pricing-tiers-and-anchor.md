@@ -1,6 +1,6 @@
 ---
 id: n-pricing-tiers-and-anchor
-title: Ценовая сетка $250 / $500 / $800 / $3500 — три рабочих + один якорь сверху
+title: Price grid $250 / $500 / $800 / $3500, three working tiers + one top anchor
 tags: [product, packaging, pricing]
 sources: [src-seed-offer, src-seed-resources-potok2]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Ценовая сетка $250 / $500 / $800 / $3500 — три рабочих + один якорь сверху
+# Price grid $250 / $500 / $800 / $3500, three working tiers + one top anchor
 
-Пакеты AI-Маркетолога: Самостоятельный $250 (записи), Групповой $500 (стримы + Q&A + комьюнити), Групповой + Стратегия $800 (+ личная стратсессия Влада), Под ключ $3500 (Влад делает запуск своими руками). $3500 — **якорь сверху**: делает $800 «дешёвым» (стратсессии от $1500 у конкурентов). Дополнительный якорь — «бюджет запуска бренда $10 000» делает оффер экономией 10×. Якорь по факту почти не продаётся — он нужен только для смещения восприятия основных пакетов.
+AI-Marketolog packages: Self-paced $250 (recordings), Group $500 (streams + Q&A + community), Group + Strategy $800 (+ personal strategy session with Vlad), Turnkey $3500 (Vlad runs the launch with his own hands). $3500 is the **top anchor**: makes $800 look "cheap" (strategy sessions start at $1500 with competitors). Additional anchor: "brand launch budget $10 000" makes the offer a 10x saving. The anchor itself almost never sells. Its job is shifting perception of the main packages.
 
 ## Links
 

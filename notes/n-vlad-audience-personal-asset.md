@@ -1,6 +1,6 @@
 ---
 id: n-vlad-audience-personal-asset
-title: «Аудитория = личный актив Влада за 15 лет» — % с тёплых продаж не платится, только с новых направлений
+title: "Audience = Vlad's personal asset built over 15 years", no % paid on warm sales, only on new directions
 tags: [team, business-model, monetization, vlad-boundaries]
 sources: [src-20260306-team-meeting-protocol]
 confidence: H
@@ -9,32 +9,32 @@ supersedes: []
 superseded_by: null
 ---
 
-# «Аудитория = личный актив Влада за 15 лет»
+# "Audience = Vlad's personal asset built over 15 years"
 
-Из протокола 6 марта 2026:
+From the March 6, 2026 protocol:
 
-> Влад чётко обозначил: **аудитория — его личный актив**, сформированный за 15 лет.
-> Он **не хочет платить процент с продаж «тёплой» аудитории**, т.к. это его инвестиции и его труд.
-> Готов делиться долей **только с новых направлений**, которые создаются совместно.
-> Команде важно понимать: **деньги на счёте Влада ≠ прибыль**, это возврат предыдущих инвестиций.
+> Vlad clearly stated: **the audience is his personal asset**, built over 15 years.
+> He **does not want to pay a percentage on "warm" audience sales** because it is his investment and his labor.
+> Willing to share a share **only from new directions** built jointly.
+> The team must understand: **money in Vlad's account != profit**, it is the return on past investments.
 
-**Это критическая граница для команды и партнёров:**
-- **Не платится:** % с продаж AI-Маркетолога Потока 2, потому что аудитория = личный актив Влада
-- **Платится:** % с **новых продуктов и направлений**, созданных совместно с командой (например, магазин AI-сотрудников, AI-обзвон сервис как продукт, SaaS «ниша за 30 мин»)
+**This is a critical boundary for the team and partners:**
+- **No percentage paid:** on AI-Marketolog Stream 2 sales, because the audience = Vlad's personal asset
+- **Percentage paid:** on **new products and directions** built jointly with the team (for example, AI employees store, AI cold call service as a product, SaaS "niche in 30 min")
 
-**Маркетологам-преемникам** важно понимать:
-- **Партнёрская программа 20%** для учеников — это другое (ученики не часть команды)
-- **Зарплата команды** — фиксированная, не % с продаж тёплой базы
-- **Новые направления** (если ты делаешь свой агент в магазине AI-сотрудников) — да, доля возможна
+**For successor marketers** it is important to understand:
+- **Affiliate program 20%** for students is different (students are not part of the team)
+- **Team salary** is fixed, not % on warm-base sales
+- **New directions** (if you build your own agent in the AI employees store), yes, a share is possible
 
-**Связь:**
-- `n-store-of-ai-employees` — новое направление, % возможен
-- `n-saas-30min-vision` — новое направление, % возможен
-- `n-2-actions-equal-money` — тёплая аудитория получается из 2 действий Влада
+**Connection:**
+- `n-store-of-ai-employees` new direction, % possible
+- `n-saas-30min-vision` new direction, % possible
+- `n-2-actions-equal-money` warm audience comes from Vlad's 2 actions
 
-**Импликация:**
-- В team-документах **зафиксировать эту границу** — не нужно её каждый раз переоговаривать
-- Для новых сотрудников — **explainer при онбординге**
+**Implication:**
+- In team docs **lock this boundary in**, do not have to renegotiate every time
+- For new employees **explainer during onboarding**
 
 ## Links
 

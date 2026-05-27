@@ -1,6 +1,6 @@
 ---
 id: n-webinar-live-demo-on-stranger
-title: Live-демо на случайном зрителе из чата — главный продающий механизм вебинара
+title: Live demo on a random viewer from the chat, the main webinar sales mechanic
 tags: [webinar, demo, social-proof, formula]
 sources: [src-20260401-webinar-ai-sotrudniki]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Live-демо на случайном зрителе из чата — главный продающий механизм вебинара
+# Live demo on a random viewer from the chat, the main webinar sales mechanic
 
-Влад выбирает участницу (Аню Коцур, помощь украинцам в трудоустройстве в Германии) из чата вебинара и за **полтора часа** в режиме live прогоняет её продукт через 11-этапный мультиагентный workflow: ДНК клиента → лестница Ханта → Hormozi-оффер → лендинг → квиз-воронка → контент-план → креативы → авто-таргет → динамическая презентация для клиента. На выходе — готовый рабочий сайт. **Сила механики:** случайность зрителя исключает «подставу» (аудитория видит, что Аня не подготовлена), Влад не контролирует ввод, и результат всё равно превосходит то, что зритель сам делает неделями. Параллельно идёт сборка AI-ассистента и Telegram-бота — Влад демонстрирует, что **агенты работают, пока он говорит**, что снимает возражение «вы это руками делаете». В финале Аня валидирует результат в эфире, что замыкает социальное доказательство.
+Vlad picks a participant (Anya Kotsur, helping Ukrainians find work in Germany) from the webinar chat and over **an hour and a half** live runs her product through an 11-stage multi-agent workflow: Client DNA, Hunt Ladder, Hormozi offer, landing, quiz funnel, content plan, creatives, auto-targeting, dynamic presentation for the client. Output: a ready working site. **Strength of the mechanic:** randomness of the viewer rules out a "plant" (the audience sees Anya is not prepped), Vlad does not control the input, and the result still beats what the viewer would do themselves over weeks. In parallel he is building an AI assistant and a Telegram bot. Vlad demonstrates that **agents work while he is talking**, killing the objection "you do this by hand". In the finale Anya validates the result on air, closing the social proof loop.
 
 ## Links
 

@@ -1,6 +1,6 @@
 ---
 id: n-3-segments-ca
-title: Аудитория AI-Маркетолога делится на 3 сегмента — Эксперты, Маркетологи, Новаторы
+title: AI-Marketolog audience splits into 3 segments, Experts, Marketers, Innovators
 tags: [audience, segments]
 sources: [src-seed-offer, src-seed-overview]
 confidence: H
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# Аудитория AI-Маркетолога делится на 3 сегмента — Эксперты, Маркетологи, Новаторы
+# AI-Marketolog audience splits into 3 segments: Experts, Marketers, Innovators
 
-Три рабочих сегмента ЦА: (1) **Эксперты-одиночки** — устали платить команде, хотят автономность. Боль: $10K+ на запуск, зависимость от подрядчиков. (2) **Маркетологи/продюсеры** — хотят стать «AI-продюсерами», вести 10 проектов в одиночку. Боль: потолок дохода, конкуренция. (3) **Новаторы** — хотят микро-сервисы и приложения по подписке, не курсы. Боль: нет технических навыков. Каждому сегменту — свой первый месседж, но общая обещаемая трансформация: «завод в кармане».
+Three working target audience segments: (1) **Solo experts**, tired of paying a team, want autonomy. Pain: $10K+ on a launch, dependency on contractors. (2) **Marketers/producers**, want to become "AI producers", run 10 projects alone. Pain: income ceiling, competition. (3) **Innovators**, want micro-services and subscription apps, not courses. Pain: no technical skills. Each segment gets its own first message, but the shared promised transformation: "factory in your pocket".
 
 ## Links
 

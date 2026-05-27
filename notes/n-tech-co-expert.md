@@ -1,6 +1,6 @@
 ---
 id: n-tech-co-expert
-title: В пакете «Фокус группа» — 2 эксперта (технарь + маркетолог); расширение команды Влада
+title: In the "Focus Group" package, 2 experts (tech + marketer); Vlad team expansion
 tags: [team, operations, fokus-grupa]
 sources: [src-20260513-aimarketolog-site-new]
 confidence: M
@@ -9,9 +9,9 @@ supersedes: []
 superseded_by: null
 ---
 
-# В пакете «Фокус группа» — 2 эксперта (технарь + маркетолог); расширение команды Влада
+# In the "Focus Group" package, 2 experts (tech + marketer); Vlad team expansion
 
-В описании пакета «Фокус группа» ($2 500) явно указано: **«2 эксперта: технарь + маркетолог. 4 созвона × 2 часа · 8 недель. Команда до 2–3 человек. Максимум 6 мест.»** Это **указание на расширение команды**: помимо Влада-маркетолога, в продакшене теперь участвует **«технарь»**. Кандидат — Денис «Дэн» (программист, 18 лет опыта, упоминался в seed как помощник по технической части на курсе). **Импликация:** есть формально оформленная роль «технического партнёра» в продукте. Это нужно зафиксировать в `team/01_team_and_processes.md` — раньше Дэн упоминался как «помощник», теперь он — co-expert уровня. Confidence M, потому что точное имя не указано на лендинге.
+The "Focus Group" package ($2 500) description explicitly states: **"2 experts: tech + marketer. 4 calls × 2 hours · 8 weeks. Team of up to 2 to 3 people. Max 6 seats."** This is **team expansion**: in addition to Vlad-the-marketer, a **"tech person"** now participates in production. Candidate: Denis "Dan" (programmer, 18 years of experience, mentioned in seed as a technical helper on the course). **Implication:** there is a formally established "technical partner" role in the product. Lock this in `team/01_team_and_processes.md`. Previously Dan was mentioned as "helper", now he is co-expert level. Confidence M because the exact name is not stated on the landing.
 
 ## Links
 
