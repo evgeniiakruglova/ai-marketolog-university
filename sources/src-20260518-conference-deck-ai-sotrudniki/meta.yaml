@@ -1,9 +1,9 @@
 id: src-20260518-conference-deck-ai-sotrudniki
-source: Vercel-веб-презентация для конференц-выступления
+source: Vercel web deck for a conference talk
 canonical_url: https://conference-deck.vercel.app/
-title: "AI-сотрудники для личного бренда — 30-минутная конференц-преза Влада Яско"
+title: "AI employees for personal brand, 30-minute conference deck by Vlad Yasko"
 author: Vlad Yasko
-date_published: 2026-05 (точная дата не указана; обнаружено пользователем 2026-05-18)
+date_published: 2026-05 (exact date not stated; discovered by user 2026-05-18)
 duration_min: 30
 type: web-deck
 fetched_at: 2026-05-18
@@ -13,36 +13,36 @@ relevance: 5
 flags:
   bias.protocol_sponsored: false
   bias.marketing: true
-  bias.public_speaking: true   # формат «зал на конференции», не онлайн
+  bias.public_speaking: true   # "conference room" format, not online
 notes: |
-  Это **сжатая 30-минутная версия** того же материала, что и
-  [[src-20260401-webinar-ai-sotrudniki]] (3.5-часовой вебинар Потока 2).
-  Формат deck-страницы на Vercel, проходишь слайды → QR с конспектом.
-  Открывается заявкой «эту презу сделала нейронка за час, без меня».
+  This is the **compressed 30-minute version** of the same material as
+  [[src-20260401-webinar-ai-sotrudniki]] (the 3.5-hour Stream 2 webinar).
+  Format: deck page on Vercel, you go through slides, then QR with a summary.
+  Opens with the claim "this deck was made by a neural network in an hour, without me".
 
-  **Подтверждает разделение AI-Маркетолог vs AI-Ковчег** ([[kovcheg-vs-marketolog-different-products]]):
-  Влад в одной презентации показывает обе экосистемы как отдельные продукты:
-  - AI-Маркетолог: new.aimarketolog.site
-  - AI-Ковчег: lp.kovcheg.ai/main-program + lp.kovcheg.ai/analytics/dashboard + lp.kovcheg.ai/report
-  + дополнительные продукты: neurosamurai.vercel.app, dopenomics.ru
-  + ростер сотрудников: virtual-employees-personal.vercel.app
-  + бонус-страница: bonus.aimarketolog.site
+  **Confirms the split AI-Marketolog vs AI-Kovcheg** ([[kovcheg-vs-marketolog-different-products]]):
+  Vlad in one presentation shows both ecosystems as separate products:
+  - AI-Marketolog: new.aimarketolog.site
+  - AI-Kovcheg: lp.kovcheg.ai/main-program + lp.kovcheg.ai/analytics/dashboard + lp.kovcheg.ai/report
+  + additional products: neurosamurai.vercel.app, dopenomics.ru
+  + employees roster: virtual-employees-personal.vercel.app
+  + bonus page: bonus.aimarketolog.site
 
-  Что НОВОЕ vs вебинар:
-  - Жёстко структурированный **8-этапный пайплайн** (вместо ad-hoc 11 шагов на демо)
-  - Финальная виральная цитата: «Эксперт без AI продаёт свой час. Эксперт с AI
-    продаёт свою методологию, пока спит»
-  - Conference-механика виральности — кодовое слово КОНФЕРЕНЦИЯ → бот @Yasko_support
-  - P.S./P.S.² — 2 личные переписки на финальном слайде (приём «было/стало»)
+  What is NEW vs the webinar:
+  - Strictly structured **8-stage pipeline** (instead of ad-hoc 11 steps in the demo)
+  - Final viral quote: "An expert without AI sells their hour. An expert with AI
+    sells their methodology while sleeping"
+  - Conference virality mechanic, code word CONFERENCE, bot @Yasko_support
+  - P.S. / P.S.², 2 personal chat exchanges on the final slide ("before/after" move)
 
-  Что отбросилось из вебинара:
-  - Live-демо на случайном зрителе (но обещано «возьму из зала» — может варьироваться)
-  - Кейс Софии Дробининой в полном объёме
-  - Партнёр Сергей Евсюков и расширение оффера
-  - Открытый Q&A
-  - 14 блоков → 19 слайдов с другой логикой
+  Dropped from the webinar:
+  - Live demo on a random viewer (but promised "I will take from the room", may vary)
+  - Full Sofia Drobinina case
+  - Partner Sergey Evsyukov and offer expansion
+  - Open Q&A
+  - 14 blocks → 19 slides with different logic
 
-  **Подарки залу** — те же 3 скилла, что Влад дарил на вебинаре + 1:
-  - stories-yasko (S — Сторис-мейкер)
-  - philipenko-reels-method (R — Reels по Филипенко)
-  - sales-assistant (\$ — AI Sales Agent)
+  **Gifts for the room** the same 3 skills Vlad gave on the webinar + 1:
+  - stories-yasko (S Stories maker)
+  - philipenko-reels-method (R Reels per Filipenko)
+  - sales-assistant ($ AI Sales Agent)

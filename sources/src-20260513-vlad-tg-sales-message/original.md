@@ -1,67 +1,67 @@
-## AI-Маркетолог — второй поток
+## AI-Marketolog, Stream II
 
-С нуля до собственной ИИ-команды за 8 недель: 27+ готовых сотрудников + система AI-маркетинга от стратегии до упакованного продукта, воронки и продаж
+From zero to your own AI team in 8 weeks: 27+ ready employees + an AI marketing system from strategy through packaged product, funnel, and sales
 
-Старт: 18 апреля
-Длительность: 2 месяца
+Start: April 18
+Duration: 2 months
 
-### Для кого:
-— Экспертов, которые устали платить подрядчикам и хотят делать всё сами
-— Маркетологов, которые хотят вести 10+ проектов в одиночку
-— Предпринимателей, которые хотят внедрить AI во все процессы
-— Тех, кто готов использовать нейронки для x10 к эффективности
+### For whom:
+- Experts tired of paying contractors who want to do everything themselves
+- Marketers who want to run 10+ projects alone
+- Entrepreneurs who want to embed AI in every process
+- Those ready to use neural networks for a 10x lift in effectiveness
 
-### 7 навыков, которые ты освоишь:
+### 7 skills you will master:
 
-1️⃣ Инфраструктура AI — 30+ нейронок, метапромтинг, ассистенты
-2️⃣ Deep Research — полный анализ рынка и ЦА за 1 день
-3️⃣ Упаковка — ДНК Клиента + оффер по Хормози + позиционирование
-4️⃣ Вайб-кодинг — сайты, квизы, лид-магниты, ИИ-прилодения, дашборды
-5️⃣ Контент-завод — 16 форматов из одного материала за 30 минут
-6️⃣ Визуал — AI-фото, видео, аватары, клон голоса
-7️⃣ Автоматизация — AI-агенты, скиллы, плагины, менеджер по продажам, MCP, API, Open Claw
+1. AI Infrastructure, 30+ neural networks, meta-prompting, assistants
+2. Deep Research, full market and audience analysis in 1 day
+3. Packaging, Client DNA + Hormozi offer + positioning
+4. Vibe coding, sites, quizzes, lead magnets, AI apps, dashboards
+5. Content factory, 16 formats from one source in 30 minutes
+6. Visuals, AI photos, videos, avatars, voice clone
+7. Automation, AI agents, skills, plugins, sales manager, MCP, API, Open Claw
 
-### Что будет сделано во время обучения (на твоём проекте):
+### What will be built during training (on your project):
 
-✅ Маркетинг-стратегия через Deep Research
-✅ Упакованный оффер + позиционирование
-✅ Работающий сайт + квиз-воронка
-✅ Контент-план на месяц + 16 форматов
-✅ VSL-видео + визуальная упаковка
-✅ Воронка с автооплатами
-✅ AI-агенты, которые работают 24/7
+- Marketing strategy via Deep Research
+- Packaged offer + positioning
+- Working site + quiz funnel
+- Monthly content plan + 16 formats
+- VSL video + visual packaging
+- Funnel with auto-payments
+- AI agents working 24/7
 
-### Бонусом:
-🤖 27 готовых AI-сотрудников (200+ часов моей работы, планирую продавать отдельно за $2000+)
-📹 Все записи первого потока (16 уроков + 9 стратсессий)
-⚙️ Урок по Open Claw + установка VPS + токены
-🔄 Обновления на 12 месяцев
+### As bonuses:
+- 27 ready AI employees (200+ hours of my work, I plan to sell separately for $2000+)
+- All Stream 1 recordings (16 lessons + 9 strategy sessions)
+- Open Claw lesson + VPS install + tokens
+- Updates for 12 months
 
-Подробнее программа на сайте (еще черновик): https://new.aimarketolog.site/
-Посмотреть всех 27 сотрудников (самое ценное): https://virtual-employees-promo.vercel.app/
-Кейсы учеников первого потока: https://aimarketolog.site/cases.html
+More on the program at the site (still a draft): https://new.aimarketolog.site/
+View all 27 employees (most valuable): https://virtual-employees-promo.vercel.app/
+Stream 1 student cases: https://aimarketolog.site/cases.html
 
-———
+---
 
-### Пакеты:
+### Packages:
 
-🔹 $647 — доступ к 9 модулям + live workshop и Q&A каждую неделю + чат + обратная связь от меня + 27 сотрудников
-🔹 $997 — + личная стратсессия по маркетингу/запуску
-🔹 НОВЫЙ ПАКЕТ: $2.500 — помогаю внедрить все AI-инстументы конкретно под ваши задачи/маркетинг в закрытой фокус-группе
+- $647: access to 9 modules + live workshop and Q&A weekly + chat + feedback from me + 27 employees
+- $997: + personal marketing/launch strategy session
+- NEW PACKAGE: $2 500: I help embed all AI tools specifically for your tasks/marketing in a closed focus group
 
-Отпишись, как выберешь пакет, или если есть вопросы. Буду на связи
+Reply when you pick a package or if you have questions. Stay in touch.
 
-❤️ Рассрочка Mono до 9 платежей (от $33/мес)
-❤️ Бюджет на нейронки для обучения $20/мес
+- Mono installment up to 9 payments (from $33/mo)
+- Neural networks budget for training $20/mo
 
-🇺🇦 Для оплаты картой Visa/Mastercard + Рассрочки для Украины
+For Visa/Mastercard payment + Installments for Ukraine
 
-👥 Участник — $647: https://t.me/yasko_robot?start=pay_88697b36-3
-🎯 Участник + Стратегия — $997: https://t.me/yasko_robot?start=pay_a8f59095-4
-🔥 Фокус-группа — $2500: https://t.me/yasko_robot?start=pay_f223e555-5
+Participant, $647: https://t.me/yasko_robot?start=pay_88697b36-3
+Participant + Strategy, $997: https://t.me/yasko_robot?start=pay_a8f59095-4
+Focus Group, $2500: https://t.me/yasko_robot?start=pay_f223e555-5
 
-🌍 PayPal:
+PayPal:
 baliytka77@gmail.com
 
-🔐 Крипта (USDT TRC20):
+Crypto (USDT TRC20):
 TEibianDDVCcxfgWvEyTLP2NGB4Mjr6TrJ

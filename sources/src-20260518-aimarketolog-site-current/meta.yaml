@@ -1,9 +1,9 @@
 id: src-20260518-aimarketolog-site-current
-source: Production-лендинг AI-Маркетолог
+source: AI-Marketolog production landing
 canonical_url: https://new.aimarketolog.site/
-title: "AI-Маркетолог Поток II — лендинг (актуальное состояние 2026-05-18)"
+title: "AI-Marketolog Stream II landing (current state 2026-05-18)"
 author: Vlad Yasko
-date_published: 2026-05-18 (снапшот; лендинг обновляется live)
+date_published: 2026-05-18 (snapshot; landing updates live)
 type: web-landing
 fetched_at: 2026-05-18
 fetch_method: WebFetch (server-rendered HTML)
@@ -12,40 +12,40 @@ relevance: 5
 flags:
   bias.protocol_sponsored: false
   bias.marketing: true
-  bias.live_landing: true   # обновляется без версионирования, snapshot фиксирует состояние момента
+  bias.live_landing: true   # updates without versioning, snapshot captures the moment
 notes: |
-  **Версия лендинга на 5 дней позже** [[src-20260513-aimarketolog-site-new]].
-  За 5 дней произошли значимые изменения — лендинг активно итерируется:
+  **Landing version 5 days later than** [[src-20260513-aimarketolog-site-new]].
+  Significant changes happened in 5 days, the landing is actively iterated:
 
-  ### ИЗМЕНЕНИЯ vs снапшот 13 мая
-  | Параметр | 13 мая | 18 мая |
+  ### CHANGES vs the May 13 snapshot
+  | Parameter | May 13 | May 18 |
   |---|---|---|
-  | Длительность | 8 нед × 8 модулей × 8 продуктов | **9 нед** × 8 модулей × 8 продуктов |
-  | Количество AI-сотрудников | 27 | **26** |
-  | «Куколд» / Наблюдатель | $297 (SOLD OUT) | **$397** |
-  | «Участник» | $647 | $647 (**SOLD OUT для Потока II**) |
-  | Стратсессия | $997 (13 мест) | **$1 499** (9 мест) |
-  | Фокус-группа | $2 500 (6 мест) | **$2 999** (4 места) |
-  | Бонусы | 6 на $4 200 | **2** на $2 700 |
-  | Рассрочка | $33/мес | **$44/мес** (×9) |
-  | Спецбронь | $25 | $25 (сохранилась) |
+  | Duration | 8 weeks × 8 modules × 8 products | **9 weeks** × 8 modules × 8 products |
+  | Number of AI employees | 27 | **26** |
+  | "Kukold" / Observer | $297 (SOLD OUT) | **$397** |
+  | "Participant" | $647 | $647 (**SOLD OUT for Stream II**) |
+  | Strategy Session | $997 (13 seats) | **$1 499** (9 seats) |
+  | Focus Group | $2 500 (6 seats) | **$2 999** (4 seats) |
+  | Bonuses | 6 worth $4 200 | **2** worth $2 700 |
+  | Installment | $33/mo | **$44/mo** (×9) |
+  | Special Reservation | $25 | $25 (kept) |
 
-  ### ЧТО ОСТАЛОСЬ ТЕМ ЖЕ
-  - Старт потока: 18.04.26
-  - H1: «Собственная ИИ-команда за N недель»
-  - 8 модулей программы — те же названия и состав
-  - 5-компонентная структура каждой недели
-  - Гарантия 14 дней 100% возврат без вопросов
-  - Калькулятор промедления ($4 500+ за 3 мес vs $647)
-  - WayForPay-кнопки с теми же ID
-  - Контакт: @vlad_yasko_ai
+  ### WHAT STAYED THE SAME
+  - Stream start: 2026-04-18
+  - H1: "Your own AI team in N weeks"
+  - 8 program modules, same names and composition
+  - 5-component structure of each week
+  - 14-day 100% no-questions refund guarantee
+  - Delay calculator ($4 500+ over 3 months vs $647)
+  - WayForPay buttons with the same IDs
+  - Contact: @vlad_yasko_ai
 
-  ### НОВОЕ
-  - Пакет «Стратсессия» с допгарантией: «не соберёшь лендинг + оффер — Влад лично доделает с тобой бесплатно»
-  - 8 вопросов FAQ полностью развёрнуты с готовыми ответами
-  - Транзита кейса «Анна Шимко» (коучинг женской трансформации) — раньше не упоминалась
-  - Цитата-якорь: «Я не обучаю. Я ДЕЛАЮ в прямом эфире, а ты повторяешь»
-  - Статистика 1 потока: 60 учеников, 71 в чате, 12+ ниш
+  ### NEW
+  - "Strategy Session" package with an extra guarantee: "if you do not put together a landing + offer, Vlad personally finishes it with you for free"
+  - 8 FAQ questions fully expanded with prepared answers
+  - "Anna Shimko" case (women's transformation coaching) added, not previously mentioned
+  - Anchor quote: "I do not teach. I DO it live, and you repeat"
+  - Stream 1 stats: 60 students, 71 in chat, 12+ niches
 
-  Это **актуальная коммерческая правда** на момент изучения.
-  Превалирует над seed-документами product/01_offer_packages.md и product/02_program_structure.md.
+  This is the **current commercial truth** at the time of study.
+  Takes precedence over the seed documents product/01_offer_packages.md and product/02_program_structure.md.

@@ -1,9 +1,9 @@
 id: src-20260513-knowledge-base-archive
-source: БАЗА ЗНАНИЙ.zip (передан Владом 2026-05-13)
+source: KNOWLEDGE BASE.zip (provided by Vlad 2026-05-13)
 canonical_url: null
-title: AI-Маркетолог — полная база знаний 1+2 потока (транскрипции + Telegram-экспорты)
+title: AI-Marketolog, full Stream 1+2 knowledge base (transcripts + Telegram exports)
 author: Vlad Yasko
-date_published: 2026-02 — 2026-05
+date_published: 2026-02 to 2026-05
 type: archive
 fetched_at: 2026-05-13
 fetch_method: zip-extract
@@ -13,15 +13,16 @@ flags:
   bias.protocol_sponsored: false
   bias.marketing: false
 notes: |
-  Архивный source со СЛЕЖОНЫМИ материалами курса:
-  - 17 транскрипций уроков Потока 1 (ONBOARDING, Deep Research, NotebookLM, Маркетинг и упаковка, Создание лендингов, Vibe Coding, Визуальный контент, Контент-завод, Чат-боты, Workflow x3, Q&A x3, опен_кло)
-  - 7 материалов Потока 2 (ВШ№1-4 + Q&A №1-3)
-  - 2 JSON экспорта Telegram (чат + канал второго потока)
-  - 1 Notion-экспорт AI-Маркетолог 2.0
+  Archived source with TRACKED course materials:
+  - 17 lesson transcripts of Stream 1 (ONBOARDING, Deep Research, NotebookLM, Marketing and packaging, Building landings, Vibe Coding, Visual content, Content factory, Chatbots, Workflow x3, Q&A x3, opn_claw)
+  - 7 Stream 2 materials (WS#1 to #4 + Q&A #1 to #3)
+  - 2 JSON Telegram exports (chat + channel of the second stream)
+  - 1 Notion export AI-Marketolog 2.0
 
-  Из методологии §1.1 это **первичные внутренние источники**, повторно не конспектируются —
-  они САМИ конспекты дословной речи Влада на уроках. НО извлечение atomic notes и claims
-  из них разрешено и желательно. На текущей итерации НЕ обработано — добавлено в queue/inbox.md.
+  Per methodology §1.1 these are **primary internal sources**, not re-conspected.
+  They are THEMSELVES verbatim Vlad transcripts of the lessons. BUT extracting atomic
+  notes and claims from them is allowed and desired. In the current iteration NOT
+  processed, added to queue/inbox.md.
 
 inventory:
   potok_1_transkripcii:
@@ -51,5 +52,5 @@ inventory:
     - "Q&A_№2.txt.md"
     - "Q&A_№3._Skills.txt.md"
   telegram_eksport_potok_2:
-    - "експорт канала 12.05 Второй поток.json (165 KB)"
-    - "експорт чата 12.05 Второй поток.json (2.2 MB)"
+    - "channel export 12.05 Second stream.json (165 KB)"
+    - "chat export 12.05 Second stream.json (2.2 MB)"

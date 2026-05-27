@@ -1,9 +1,9 @@
 id: src-20260204-onboarding-stream
-source: ONBOARDING-стрим_.txt.md (из БАЗА ЗНАНИЙ.zip → Первый Поток_Транскрибации)
+source: ONBOARDING-стрим_.txt.md (from KNOWLEDGE BASE.zip / Stream 1 Transcripts)
 canonical_url: null
-title: ONBOARDING-стрим Потока 1 (вступительный урок, ~3.5 часа)
+title: ONBOARDING stream of Stream 1 (intro lesson, about 3.5 hours)
 author: Vlad Yasko
-date_published: 2026-02 (приблизительно)
+date_published: 2026-02 (approximate)
 type: voice-transcript
 fetched_at: 2026-05-13
 fetch_method: local-file-read
@@ -13,15 +13,15 @@ flags:
   bias.protocol_sponsored: false
   bias.marketing: false
 notes: |
-  Дословная транскрипция (~3.5 часа) вступительного онбординг-стрима Потока 1.
-  Содержит:
-  - Подачу формата Влада («без презентаций, в голове»)
-  - Сегментацию учеников на 3 группы (маркетологи / эксперты с продуктами / ищущие)
-  - Метод «metching»/«stacking»: спаривать маркетологов с экспертами
-  - Концепцию фокус-группы стратсессий: 20-30 минут × 1.5ч на каждого
-  - Технику «4 пальцев фрезеровщика» (упоминается)
-  - Главное обещание: результат во время курса в деньгах
+  Verbatim transcript (about 3.5 hours) of the Stream 1 onboarding stream.
+  Contains:
+  - Vlad's format pitch ("no slides, in the head")
+  - Student segmentation into 3 groups (marketers / experts with products / those still searching)
+  - The "metching" / "stacking" method: pairing marketers with experts
+  - Focus group of strategy sessions concept: 20 to 30 minutes × 1.5h per person
+  - The "4 fingers of a milling-machine operator" technique (mentioned)
+  - Main promise: result during the course measured in money
 
-  Прочитан **первый блок (~200 строк)** — продолжение в queue.
+  **First block (about 200 lines)** read; the rest is in the queue.
 
-  Это **флагман-документ методологии курса** — основа onboarding-методологии.
+  This is the **flagship document of the course methodology**, the basis of the onboarding methodology.

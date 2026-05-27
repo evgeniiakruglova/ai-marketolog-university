@@ -1,9 +1,9 @@
 id: src-20260513-vlad-voice-product-pitch
-source: Voice message in chat (≈14 min, Влад Яско, transcribed)
+source: Voice message in chat (about 14 min, Vlad Yasko, transcribed)
 canonical_url: null
-title: AI-Маркетолог — продуктовая визия от первого лица (голосовое 14 мин)
+title: AI-Marketolog, product vision in first person (14-min voice memo)
 author: Vlad Yasko
-date_published: 2026-05-13 (приблизительно, шёл предпродажный анонс Потока 2)
+date_published: 2026-05-13 (approximate, Stream 2 pre-sale announcement was running)
 type: voice-transcript
 fetched_at: 2026-05-13
 fetch_method: paste-from-user
@@ -13,14 +13,14 @@ flags:
   bias.protocol_sponsored: false
   bias.marketing: true
 notes: |
-  Это **продуктовая визия от первого лица** — Влад дословно проговаривает что,
-  для кого, как, по какой цене и в каком формате он продаёт AI-Маркетолога Потока 2.
-  Это **высший приоритет среди seed-документов** — содержит:
-  - Биографический контекст ("в одно рыло закрывал", "стал тем человеком, которого искал")
-  - Точную сегментацию ЦА (3 типа + 4 уровень распознавания)
-  - 7 блоков программы (vs 8 модулей на сайте — конфликт!)
-  - Формат: "каждую неделю выход модуля в записи + 1 воркшоп" (vs 2 стрима/нед в seed — конфликт!)
-  - Цены: $297 / $647 (контент+чат+куратор+Q&A) / $800 = $647 + $300 за стратсессию (vs $997 на сайте + конфликт!)
-  - Стратсессия отдельно $700, но "отказываюсь от продаж" — фокус на доплате $300
-  - 3 кейса прикольных продуктов: дофаминомика, агент автобзвона, гиперперсонализированные медитации
-  - Признание "сейчас тестовый режим, программу запускал в тестовом, в полторы недели делаю выпускной 1 потока"
+  This is a **product vision in first person**: Vlad verbatim states what,
+  for whom, how, at what price, and in what format he sells AI-Marketolog Stream 2.
+  This is **the top priority among seed documents**. Contains:
+  - Biographical context ("single-handedly closed everything", "became the person I was looking for")
+  - Precise audience segmentation (3 types + 4 recognition levels)
+  - 7 program blocks (vs 8 modules on the site, conflict!)
+  - Format: "every week a new module drops as recording + 1 workshop" (vs 2 streams/week in seed, conflict!)
+  - Prices: $297 / $647 (content + chat + curator + Q&A) / $800 = $647 + $300 for the strategy session (vs $997 on the site, conflict!)
+  - Strategy session standalone $700, but "I give up on sales", focus on the $300 upsell
+  - 3 fun product cases: dopamine economy, auto-call agent, hyper-personalized meditations
+  - Confession: "currently test mode, ran the program in test mode, in a week and a half I do the Stream 1 graduation"

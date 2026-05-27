@@ -1,11 +1,11 @@
-# AI-сотрудники вместо отдела маркетинга — вебинар-запуск Потока 2
+# AI employees instead of a marketing department, Stream 2 launch webinar
 
 **Source**: https://www.youtube.com/watch?v=E7CHHQOf_G0
-**Author**: Влад Яско (соведущий тех. блока — Сергей Евсюков)
-**Date**: 2026-04-01 (Поток 2)
-**Duration**: ≈3 ч 25 мин
-**Format**: Zoom-вебинар, live-демо, открытый Q&A
-**Audience**: пик 200+, финал ~73 человека
+**Author**: Vlad Yasko (technical block co-host: Sergey Evsyukov)
+**Date**: 2026-04-01 (Stream 2)
+**Duration**: about 3h 25m
+**Format**: Zoom webinar, live demo, open Q&A
+**Audience**: peak 200+, finale about 73 people
 **Quality**: 10/10
 **Relevance**: 5/5
 **Fetched**: 2026-05-18
@@ -14,154 +14,154 @@
 
 ## TL;DR
 
-Главный продающий артефакт Потока 2 — 3.5-часовой Zoom-вебинар, на котором Влад **в реальном времени** упаковывает продукт незнакомой участницы (Аня Коцур, помощь украинцам в трудоустройстве в Германии) через мультиагентный workflow в Claude Code. Параллельно демонстрирует Sofia-кейс, раскрывает оффер ($250/$500/$800 + менторство), снимает с продажи пакет «Куколд» и пакет «стратсессия за $300», анонсирует следующий продукт (AI-Таргетинг) и продаёт «программу Бабло» (no-code SaaS-конструктор от партнёра Сергея Евсюкова) **в составе курса без доплат**. Социальные доказательства — 4 ученика выходят с реальными кейсами. Финал — 10+ оплат за последний час.
+The main selling artifact of Stream 2, a 3.5-hour Zoom webinar where Vlad **in real time** packages the product of an unknown participant (Anya Kotsur, helping Ukrainians find work in Germany) through a multi-agent workflow in Claude Code. In parallel, demonstrates the Sofia case, reveals the offer ($250/$500/$800 + mentorship), removes the "Kukold" package and the "$300 strategy session" package from sale, announces the next product (AI Targeting) and sells "Babbo program" (a no-code SaaS constructor from partner Sergey Evsyukov) **as part of the course at no extra charge**. Social proofs: 4 students come on with real cases. Finale: 10+ payments in the last hour.
 
-Это primary source для извлечения «формулы вебинара Влада» (запрос 2026-05-18).
+This is a primary source for extracting "Vlad's webinar formula" (2026-05-18 request).
 
 ---
 
-## Структурный скелет вебинара (по таймкодам)
+## Structural skeleton of the webinar (by timestamps)
 
-| Блок | Время | Длит. | Что происходит | Психологическая функция |
+| Block | Time | Length | What happens | Psychological function |
 |---|---|---|---|---|
-| 1. Social-proof опенер | 00:00–02:00 | 2 мин | Виорика (текущая ученица) рассказывает кейс «закрыла кучу вопросов через NotebookLM, написала Владу с просьбой проапгрейдить программу» | Третье лицо хвалит — Влад не продаёт сам |
-| 2. Self-positioning | 02:00–05:00 | 3 мин | «Я конкурирую с TikTok», обещание «удержать 2 часа», philosophy — служить «за респект, а не за кэш» | Контракт внимания, противопоставление инфоцыганам |
-| 3. Дофаминовый якорь | 05:00–06:00 | 1 мин | «через 30-40 минут подарю AI-сотрудников нажатием одной кнопки» | Bait — обещание бесплатного в середине |
-| 4. Origin story (Тезис 1) | 06:00–15:30 | 9 мин | История 1 апреля: ехал за паспортом, попросил Claude заработать денег → нейронка предложила тестовый формат + AI-продавца → +1000$/день, отдельный TG-канал «Золотой дождь» | Эмоциональный hook + демонстрация результата |
-| 5. Live-демо (главный блок) | 15:30–53:00 | 37 мин | Сбор ниш из чата → выбор Ани → запуск 11-этапного мультиагентного pipeline + параллельная сборка AI-ассистента + Telegram-бота | Магия в реальном времени, неоспоримое доказательство |
-| 6. Halfway бонус | 53:00–62:00 | 9 мин | Дарит 2 скилла (stories + call-tracker), пошагово показывает установку в Claude Code | Закрепление дофамина, выполнение обещания, демонстрация product surface |
-| 7. Кейс-флагман Софии | 62:00–75:00 | 13 мин | София Дробинина в эфире: «не хвалю курс, но...», 2-часовая стратсессия → услуга превращена в AI-агента, физическое время освободилось | Глубинный кейс через ученика |
-| 8. Продуктовая презентация | 75:00–90:00 | 15 мин | Обновлённая программа Потока 2: 8 модулей, интерактивные конспекты, отказ от PDF, «парюсь для учеников» | Объяснение «что вы покупаете» |
-| 9. Возврат к Ане | 90:00–105:00 | 15 мин | Готовый лендинг + квиз + контент-план + динамическая презентация для клиента | Замыкание петли — «за полтора часа сделано то, что у меня заняло 8 месяцев» |
-| 10. Партнёр Сергей | 115:00–125:00 | 10 мин | Реклама «программы Бабло» (no-code SaaS), генерация креативов через Nano Banana Pro за 4¢ | Усиление техдоверия, расширение оффера |
-| 11. Команда-кейсы | 125:00–140:00 | 15 мин | Женя (visual), Рома (аватары), Даня (direct funnel), отец Влада (финансовый агент) | Команда = доверие к экосистеме |
-| 12. Прайсинг + закрытие | 140:00–155:00 | 15 мин | Пакеты, scarcity-механики, рассрочка 30$×9, гарантия 14 дней | Снятие финансовых возражений |
-| 13. Открытый Q&A | 155:00–195:00 | 40 мин | Возражения отрабатываются вживую: «куда монетизировать?», «как с CRM/1С?», «какую нишу выбрать?» | Снятие индивидуальных возражений |
-| 14. Финальный гифт | 195:00–205:00 | 10 мин | Минутное голосовое в личку каждому, кто напишет | Long tail продаж, building rapport после стрима |
+| 1. Social-proof opener | 00:00–02:00 | 2 min | Viorika (current student) tells the case "closed a pile of questions through NotebookLM, wrote to Vlad asking to upgrade the program" | Third person praises, Vlad does not sell himself |
+| 2. Self-positioning | 02:00–05:00 | 3 min | "I compete with TikTok", promise to "hold attention for 2 hours", philosophy "serve for respect, not for cash" | Attention contract, contrast with infogypsies |
+| 3. Dopamine anchor | 05:00–06:00 | 1 min | "In 30 to 40 minutes I will give AI employees with one button" | Bait, promise of free gift in the middle |
+| 4. Origin story (Thesis 1) | 06:00–15:30 | 9 min | April 1 story: was driving for a passport, asked Claude to make money, the neural network suggested the test format + AI seller, +$1000/day, separate TG channel "Golden Rain" | Emotional hook + result demo |
+| 5. Live demo (main block) | 15:30–53:00 | 37 min | Collect niches from chat, pick Anya, launch the 11-stage multi-agent pipeline + parallel build of an AI assistant + Telegram bot | Magic in real time, indisputable proof |
+| 6. Halfway bonus | 53:00–62:00 | 9 min | Gifts 2 skills (stories + call-tracker), step by step shows install in Claude Code | Reinforces dopamine, delivers on promise, demos product surface |
+| 7. Flagship Sofia case | 62:00–75:00 | 13 min | Sofia Drobinina on air: "I do not praise the course, but...", 2-hour strategy session, service turned into an AI agent, physical time freed | Deep case via a student |
+| 8. Product presentation | 75:00–90:00 | 15 min | Updated Stream 2 program: 8 modules, interactive summaries, no PDFs, "I sweat for the students" | Explanation of "what you are buying" |
+| 9. Return to Anya | 90:00–105:00 | 15 min | Ready landing + quiz + content plan + dynamic presentation for the client | Closing the loop, "in an hour and a half done what took me 8 months" |
+| 10. Partner Sergey | 115:00–125:00 | 10 min | Ad for "Babbo program" (no-code SaaS), creatives via Nano Banana Pro at 4 cents | Boosts technical trust, expands the offer |
+| 11. Team cases | 125:00–140:00 | 15 min | Zhenya (visual), Roma (avatars), Danya (direct funnel), Vlad's dad (financial agent) | Team = trust in the ecosystem |
+| 12. Pricing + close | 140:00–155:00 | 15 min | Packages, scarcity mechanics, $30/mo × 9 installment, 14-day guarantee | Lifts financial objections |
+| 13. Open Q&A | 155:00–195:00 | 40 min | Objections handled live: "where to monetize?", "what about CRM/1C?", "which niche to pick?" | Individual objections lifted |
+| 14. Final gift | 195:00–205:00 | 10 min | A 1-minute voice memo in DM to everyone who writes | Long-tail sales, building rapport after the stream |
 
-**Итого:** ~205 минут, ритм держится только за счёт 5-минутных «перебивок дофамином» — переключение задач (live demo ↔ кейс ↔ продукт ↔ Q&A).
-
----
-
-## Главные тезисы / месседжи
-
-### Тезис 1: «Бизнес теперь не отдел продаж, а AI-агент»
-Происходит в первые 10 минут через личную storyline. Это не абстрактный аргумент, а нарратив: «вчера я платил аренду через продажников → сегодня через AI-канал "Золотой дождь" поступают деньги без меня».
-
-### Тезис 2: «Не нужно учиться маркетингу — нужны готовые AI-сотрудники»
-Противопоставление «бабушка с компом» = другие курсы. Влад продаёт **результат** (27 готовых скиллов), а не **навык** (промтинг).
-
-### Тезис 3: «Маленький промежуток, когда технология ещё не массовая»
-«У меня есть год, я работаю 16 часов в день, не потому что трудоголик, а потому что нашёл вид дофамина, который меня драйвит». Создание urgency не через «дедлайн до пятницы», а через **философский** дефицит времени.
-
-### Тезис 4: «80% результата — правильное решение, не исполнение»
-Подтверждено в Q&A с Артуром (таргет): «у тебя кнопка-бабло в руке, не нужны saas-ки».
+**Total:** about 205 minutes, rhythm only holds via 5-minute "dopamine breaks", task switching (live demo, case, product, Q&A).
 
 ---
 
-## Социальные доказательства (по полу/функции)
+## Main theses / messages
 
-| Кто | Роль в вебинаре | Что демонстрирует |
+### Thesis 1: "Business now is not a sales department, but an AI agent"
+Happens in the first 10 minutes via personal storyline. Not an abstract argument, but a narrative: "yesterday I paid rent through salespeople, today through the AI channel 'Golden Rain' money comes in without me".
+
+### Thesis 2: "Do not learn marketing, get ready AI employees"
+Contrast with "grandma at the computer" = other courses. Vlad sells **the result** (27 ready skills), not the **skill** (prompting).
+
+### Thesis 3: "Small window when the tech is not yet mass"
+"I have a year, I work 16 hours a day, not because I am a workaholic, but because I found a kind of dopamine that drives me". Urgency created not via "deadline by Friday" but via **philosophical** scarcity of time.
+
+### Thesis 4: "80% of result is the right decision, not execution"
+Confirmed in Q&A with Artur (targeting): "you have a money button in your hand, no SaaS needed".
+
+---
+
+## Social proofs (by gender/function)
+
+| Who | Webinar role | What it demonstrates |
 |---|---|---|
-| Виорика | Опенер. Текущая ученица | «программа должна стоить намного больше» |
-| София Дробинина | Кейс-флагман | Услуга → AI-агент, физ. время освободилось |
-| Андрей Полозовский | Спонтанный демо | Vibe-кодинг приложения-задачника за 30 мин |
-| Аня Коцур | «Подопытный» live-демо | Сайт + квиз + контент-план за полтора часа |
-| Сергей Евсюков | Партнёр | Тех-надёжность, расширение оффера |
-| Макс Паникар | Друг в чате | «я просто залип в Инсте, но смотрю» |
-| Жора (17 лет) | Юный участник | «я уже скопировал твои ссылки и сделал свой офис» |
-| Даня Лорик | Партнёр кейтеринга | Параллельная demo-ниша для contrast'а |
-| Рома | Партнёр (аватары) | Контент-завод |
-| Женя | Партнёр (visual) | 1 ролик = $300-500 |
-| Отец Влада | Случайный кейс | «бати финансовый агент в Excel» |
+| Viorika | Opener. Current student | "the program should cost much more" |
+| Sofia Drobinina | Flagship case | Service into an AI agent, physical time freed |
+| Andrey Polozovsky | Spontaneous demo | Vibe coding an app for tasks in 30 min |
+| Anya Kotsur | "Test subject" of the live demo | Site + quiz + content plan in an hour and a half |
+| Sergey Evsyukov | Partner | Technical reliability, offer expansion |
+| Max Panikar | Friend in chat | "I just got stuck on Insta, but I am watching" |
+| Zhora (17 years) | Young participant | "I already copied your links and made my own office" |
+| Danya Lorik | Catering partner | Parallel demo niche for contrast |
+| Roma | Partner (avatars) | Content factory |
+| Zhenya | Partner (visual) | 1 video = $300 to $500 |
+| Vlad's father | Random case | "dad's financial agent in Excel" |
 
-Подбор разнообразный: M+F, возраст 17–60, ниши от B2G-кейтеринга до бьюти и недвижимости. Каждый = вход в один из сегментов аудитории.
+Diverse selection: M+F, age 17 to 60, niches from B2G catering to beauty and real estate. Each = entry into one of the audience segments.
 
 ---
 
-## Оффер на момент вебинара (1 апреля)
+## Offer at the time of the webinar (April 1)
 
-| Пакет | Цена | Что входит | Статус |
+| Package | Price | What is included | Status |
 |---|---|---|---|
-| «Куколд» | $250 | Только записи | **Закрыт навсегда после этого потока** |
-| «Участник» | $500 | Стримы + Q&A + комьюнити + AI-эксперты | С завтра $600+ |
-| «Участник + Стратсессия» | $800 (=$500 + $300) | + персональный разбор Влада | **Закрыт** («дёшево продавать жопу») |
-| «Менторство фокус-группа» | по запросу | 5 чел, Влад как стратег + команда внедряет | **Новое** |
+| "Kukold" | $250 | Recordings only | **Closed forever after this stream** |
+| "Participant" | $500 | Streams + Q&A + community + AI experts | From tomorrow $600+ |
+| "Participant + Strategy" | $800 (= $500 + $300) | + personal breakdown with Vlad | **Closed** ("selling cheap ass") |
+| "Mentorship Focus Group" | on request | 5 people, Vlad as strategist + team implements | **New** |
 
-Гарантия 14 дней, рассрочка $30/мес × 9 от Mono.
+14-day guarantee, $30/mo × 9 Mono installment.
 
-Scarcity-механики:
-1. Закрытие пакетов
-2. Повышение цен «с завтрашнего дня»
-3. «Окно продаж 5 дней»
-4. Ограниченные места в менторстве (5 чел)
-
----
-
-## Анонс будущего продукта
-
-«Программа AI-Таргетинг» — интеграция Claude Code с рекламными кабинетами Meta. Серёжа в Q&A с Артуром раскрывает: «это пересечение таргета, маркетинга и AI. Найди, кому это дать».
+Scarcity mechanics:
+1. Closing packages
+2. Price rises "from tomorrow"
+3. "Sales window 5 days"
+4. Limited seats in mentorship (5 people)
 
 ---
 
-## Поведенческие приёмы Влада (наблюдения)
+## Future product announcement
 
-### Удержание внимания
-- **Параллельные потоки** — пока агенты «работают» 5-10 минут, Влад заполняет паузу контентом или Q&A
-- **Микро-обещания** — каждые 30-40 минут даёт что-то «прямо сейчас» (демо, бонус, кейс)
-- **Самоирония** — «я устал», «я в ахуе», «я динозавр», «у вас уже 18 членов»
-- **Реплика-перебивка** — Серёжа выходит и закрывает тех. вопросы, давая Владу попить воды
-- **Pixel Friends** — визуальные «работники» на заднем плане, пока Claude генерирует
-
-### Снятие технического страха
-- «Это не обучение, ничего не запоминайте»
-- «Вам не нужно знать, что такое лестница Ханта»
-- «Вам нужно нажать одну кнопку»
-- «Я даю готовые решения, не методологии»
-
-### Воздействие через признание уязвимости
-- Постоянно показывает свои опечатки в режиме live
-- «У меня СДВГ, я не люблю работать»
-- «Я был самым непродуктивным человеком»
-- «У меня в коде куча ошибок»
-- «Я обосрусь, но тем не менее»
-
-### Социальная щедрость
-- 3 бесплатных подписки Claude ($60) для тех, у кого нет денег
-- Минутное голосовое в личку каждому
-- 2 бесплатных скилла всем участникам
-- Гарантия возврата без условий
+"AI Targeting program", integration of Claude Code with Meta ad cabinets. Sergey in the Q&A with Artur reveals: "this is the intersection of targeting, marketing, and AI. Find who to give it to".
 
 ---
 
-## Что отсутствует / на что обратить внимание
+## Vlad's behavioral techniques (observations)
 
-- **Нет слайдов** — Влад намеренно идёт через экран Claude Code, без PowerPoint
-- **Нет таймера обратного отсчёта** — urgency строится через нарратив, не через UI
-- **Нет холодного «введения» в продукт** — продуктовая презентация в 75-й минуте, когда аудитория уже эмоционально вовлечена
-- **Нет CTA-кнопки** — продаёт через ссылку в чате, оплата сразу видна через «Золотой дождь»
-- **Нет звонков с менеджером** — все оплаты происходят прямо во время эфира
+### Attention retention
+- **Parallel streams** while agents "work" 5 to 10 minutes, Vlad fills the pause with content or Q&A
+- **Micro-promises** every 30 to 40 minutes he gives something "right now" (demo, bonus, case)
+- **Self-irony** "I am tired", "I am stunned", "I am a dinosaur", "you already have 18 members"
+- **Cut-in line** Sergey comes in and closes technical questions, giving Vlad time to drink water
+- **Pixel Friends** visual "workers" in the background while Claude generates
+
+### Removing technical fear
+- "This is not training, do not memorize anything"
+- "You do not need to know what the Hunt Ladder is"
+- "You need to press one button"
+- "I give ready solutions, not methodologies"
+
+### Impact through admission of vulnerability
+- Constantly shows his typos live
+- "I have ADHD, I do not like to work"
+- "I was the least productive person"
+- "There are many errors in my code"
+- "I will mess up, but still"
+
+### Social generosity
+- 3 free Claude subscriptions ($60) for those without money
+- 1-minute voice memo in DM for everyone
+- 2 free skills for all participants
+- No-questions refund guarantee
 
 ---
 
-## Связи с другими источниками базы
+## What is missing / what to note
 
-- Подтверждает: [[src-20260513-vlad-voice-product-pitch]] — те же тезисы про 27 сотрудников, тестовый режим, цены $500/$800
-- Противоречит: [[src-20260513-aimarketolog-site-new]] — сайт говорит $647/$997, на вебинаре $500/$800 (старая сетка апреля)
-- Дополняет: [[src-20260513-vlad-tg-sales-message]] — это **полное** видео того, на что ссылается TG-пост
+- **No slides** Vlad intentionally goes through the Claude Code screen, no PowerPoint
+- **No countdown timer** urgency built through narrative, not UI
+- **No cold "intro" to the product** product presentation at minute 75, when the audience is already emotionally invested
+- **No CTA button** sells through a chat link, payment immediately visible through "Golden Rain"
+- **No calls with a manager** all payments happen live during the stream
 
 ---
 
-## Ключевые цитаты
+## Connections with other base sources
 
-> «Моя задача — удержать вас 2 часа, впихнуть мысли, и потом вы либо взращиваете, либо приходите внедрять со мной — без саморекламы, без продаж»
+- Confirms: [[src-20260513-vlad-voice-product-pitch]] the same theses about 27 employees, test mode, $500/$800 prices
+- Contradicts: [[src-20260513-aimarketolog-site-new]] the site says $647/$997; on the webinar $500/$800 (old April grid)
+- Complements: [[src-20260513-vlad-tg-sales-message]] this is the **full** video that the TG post refers to
 
-> «За один день я упаковал продукт, сделал пост, сделал AI-менеджера по продажам, настроил интеграции, и у меня идут продажи без моего участия»
+---
 
-> «У меня есть кнопка бабло в руке. Это пересечение таргета, маркетинга и AI»
+## Key quotes
 
-> «Не нужно учиться маркетингу, чтобы делать крутой маркетинг. У меня есть методология, я обучил сотрудников, ты копируешь и вставляешь себе»
+> "My job is to hold you for 2 hours, push the thoughts in, and then you either grow them yourself or come to implement with me, no self-promotion, no sales"
 
-> «Я не трудоголик. Я гиперфокусник. Я работаю не потому что должен, а потому что нашёл вид дофамина, который меня драйвит»
+> "In one day I packaged the product, made a post, made an AI sales manager, set up integrations, and sales are running without my participation"
 
-> «У меня окно продаж 5 дней. Я настолько не продавал свой продукт, что я собрал этот стрим с трёх историй»
+> "I have a money button in my hand. This is the intersection of targeting, marketing, and AI"
+
+> "You do not need to learn marketing to do cool marketing. I have the methodology, I trained employees, you copy and paste for yourself"
+
+> "I am not a workaholic. I am a hyperfocus person. I work not because I have to, but because I found a kind of dopamine that drives me"
+
+> "I have a 5-day sales window. I sold my product so badly that I assembled this stream from three stories"

@@ -1,181 +1,181 @@
-# AI-Маркетолог Поток II — лендинг (актуальное состояние 2026-05-18)
+# AI-Marketolog Stream II landing (current state 2026-05-18)
 
 **Source**: https://new.aimarketolog.site/
-**Author**: Влад Ясько
+**Author**: Vlad Yasko
 **Fetched**: 2026-05-18
-**Status**: SUPERSEDES [[src-20260513-aimarketolog-site-new]] (как актуальная коммерческая правда), но не заменяет его как историческую запись.
+**Status**: SUPERSEDES [[src-20260513-aimarketolog-site-new]] (as the current commercial truth), but does not replace it as a historical record.
 
 ---
 
 ## TL;DR
 
-Лендинг продолжает эволюционировать — за 5 дней с предыдущего снапшота **подняты цены** на 3 из 4 пакетов (+25-50%), **расширена длительность** до 9 недель, **сжаты бонусы** (6→2) при том же объёме ценности и пакет «Участник» помечен **SOLD OUT для Потока II**. Появились детальные FAQ и кейс Анны Шимко. Главный посыл и архитектура программы (8 модулей с теми же названиями) сохранены.
+The landing continues to evolve. Over 5 days from the previous snapshot, **prices were raised** on 3 of 4 packages (+25 to 50%), **duration expanded** to 9 weeks, **bonuses compressed** (6 to 2) at the same value volume, and the "Participant" package marked **SOLD OUT for Stream II**. Detailed FAQ and the Anna Shimko case appeared. The main message and program architecture (8 modules with the same names) are preserved.
 
 ---
 
-## H1 и hero-блок
+## H1 and hero block
 
-**H1:** «Собственная ИИ-команда за **9 недель**.»
-**Sub:** «26+ готовых AI-ассистентов и полная система маркетинга — от стратегии до упакованного продукта, воронки и продаж. С нуля и без команды.»
-**Ценовой якорь:** «от $397 · рассрочка от $44/мес · возврат 14 дней»
-**Старт:** 18.04.26 · Online · 9 недель
-
----
-
-## Pipeline-архитектура (механизм)
-
-6 блоков на главной (раньше были 8 модулей):
-1. ДНК Бизнеса — context vector
-2. Deep Research — multi-model parallel (3×5)
-3. ДНК Клиента — 5 attention heads
-4. Оффер Хормози — value ↑ 7.5× (по формуле $100M Offers)
-5. **Вайб-кодинг (CORE ★)** — Claude Code + voice → landing за ≈2ч, $0
-6. AI-ассистент — sales inference в переписках
-
-Финальный поток: **idea → money за 1 вечер**.
+**H1:** "Your own AI team in **9 weeks**."
+**Sub:** "26+ ready-made AI assistants and a full marketing system, from strategy through packaged product, funnel, and sales. From zero and without a team."
+**Price anchor:** "from $397, installment from $44/mo, 14-day refund"
+**Start:** 2026-04-18, Online, 9 weeks
 
 ---
 
-## 8 модулей программы (9 недель)
+## Pipeline architecture (mechanism)
 
-| # | Неделя | Модуль | На выходе |
+6 blocks on the homepage (previously there were 8 modules):
+1. Business DNA, context vector
+2. Deep Research, multi-model parallel (3×5)
+3. Client DNA, 5 attention heads
+4. Hormozi Offer, value up 7.5x (by the $100M Offers formula)
+5. **Vibe coding (CORE star)** Claude Code + voice, landing in about 2h, $0
+6. AI assistant, sales inference in chats
+
+Final flow: **idea, money in one evening**.
+
+---
+
+## 8 program modules (9 weeks)
+
+| # | Week | Module | Output |
 |---|---|---|---|
-| 01 | 1 | Инфраструктура AI | Stack 30+ нейронок + ДНК Бизнеса в NotebookLM |
-| 02 | 2 | Deep Research | Маркетинг-стратегия + GAP + связка продукт-аудитория |
-| 03 | 3 | Упаковка | Оффер + позиционирование + скрипты |
-| 04 | 4 | Сайты, квизы, лид-магниты | Сайт + квиз-воронка + лид-магнит |
-| 05 | 5 | Текстовый контент | Контент-система + план на месяц + 9 AI-ассистентов |
-| 06 | 6 | Визуальный контент | VSL + фото-банк + аватар + клон голоса |
-| 07 | 7 | Воронка + оплаты | Воронка с автооплатами + бот-цепочки |
-| 08 | 8 | Автоматизация (Open Claw) | Open Claw 24/7 + AI-менеджер продаж |
+| 01 | 1 | AI Infrastructure | Stack 30+ neural networks + Business DNA in NotebookLM |
+| 02 | 2 | Deep Research | Marketing strategy + GAP + product-audience match |
+| 03 | 3 | Packaging | Offer + positioning + scripts |
+| 04 | 4 | Sites, quizzes, lead magnets | Site + quiz funnel + lead magnet |
+| 05 | 5 | Text content | Content system + monthly plan + 9 AI assistants |
+| 06 | 6 | Visual content | VSL + photo bank + avatar + voice clone |
+| 07 | 7 | Funnel + payments | Funnel with auto-payments + bot sequences |
+| 08 | 8 | Automation (Open Claw) | Open Claw 24/7 + AI sales manager |
 
-9-я неделя — буферная (Q&A, доделки, выпускной) — на лендинге не детализирована.
+Week 9 is a buffer (Q&A, finishing, graduation), not detailed on the landing.
 
-### Структура каждой недели (5 компонентов)
-1. Контентный стрим 1.5-2 ч (Влад делает на живом проекте)
-2. Все материалы в записи навсегда
-3. Повторение на своём проекте 4-6 ч/нед
-4. Живой Q&A-разбор еженедельно
-5. Чат комьюнити 24/7 (71 чел на 1 потоке)
+### Each week structure (5 components)
+1. Content stream 1.5 to 2 h (Vlad does on a live project)
+2. All materials recorded forever
+3. Repeat on your project 4 to 6 h/week
+4. Live Q&A breakdown weekly
+5. Community chat 24/7 (71 people on Stream 1)
 
 ---
 
-## Пакеты (актуальная сетка)
+## Packages (current grid)
 
-| # | Пакет | Цена | Было | Лимит | Статус |
+| # | Package | Price | Was | Limit | Status |
 |---|---|---|---|---|---|
-| 01 | Наблюдатель | $397 | $297 | — | открыт |
-| 02 | **Участник** ⭐ | $647 | $1 200 | — | **SOLD OUT для Потока II** |
-| 03 | Стратсессия | $1 499 | $2 000 | 9 мест | открыт |
-| 04 | Фокус-группа | $2 999 | $3 408 | 4 места | открыт |
-| — | Спецбронь | $25 | — | — | открыт |
+| 01 | Observer | $397 | $297 | n/a | open |
+| 02 | **Participant** star | $647 | $1 200 | n/a | **SOLD OUT for Stream II** |
+| 03 | Strategy Session | $1 499 | $2 000 | 9 seats | open |
+| 04 | Focus Group | $2 999 | $3 408 | 4 seats | open |
+| | Special Reservation | $25 | n/a | n/a | open |
 
-Рассрочка: Mono ×9 ($44/мес), WayForPay, USDT TRC20, PayPal.
+Installments: Mono ×9 ($44/mo), WayForPay, USDT TRC20, PayPal.
 
-### WayForPay-ссылки (актуальные)
-- Участник: `https://secure.wayforpay.com/button/b7b2256b303d5`
-- Стратсессия: `https://secure.wayforpay.com/button/bff4a2bdba1b8`
-- Фокус-группа: `https://secure.wayforpay.com/button/b7e5468da468f`
-- Спецбронь $25: `https://secure.wayforpay.com/button/bcf4d6f792c35`
+### WayForPay links (current)
+- Participant: `https://secure.wayforpay.com/button/b7b2256b303d5`
+- Strategy Session: `https://secure.wayforpay.com/button/bff4a2bdba1b8`
+- Focus Group: `https://secure.wayforpay.com/button/b7e5468da468f`
+- Special Reservation $25: `https://secure.wayforpay.com/button/bcf4d6f792c35`
 
-### Дополнительная гарантия (Стратсессия)
-«Если выполнишь все задания 8 модулей и не соберёшь работающий лендинг + оффер — Влад лично доделает с тобой в индивидуальном формате. Бесплатно.»
+### Additional guarantee (Strategy Session)
+"If you complete all assignments of 8 modules and do not put together a working landing + offer, Vlad personally finishes it with you in an individual format. For free."
 
 ---
 
-## Бонусы (сжато до 2)
+## Bonuses (compressed to 2)
 
-| Бонус | Что | Ценность |
+| Bonus | What | Value |
 |---|---|---|
-| 01 | 26 AI-ассистентов | $2 000 |
-| 02 | 9 записей стратсессий (HR, психология, SAAS, стройка, TikTok) | $700 |
-| | **Итого** | **$2 700** |
+| 01 | 26 AI assistants | $2 000 |
+| 02 | 9 strategy session recordings (HR, psychology, SAAS, construction, TikTok) | $700 |
+| | **Total** | **$2 700** |
 
-Калькулятор: основная программа $2 000 + бонусы $2 700 = **$4 700 ценности vs $647 цена = 7.3×**
-
----
-
-## Кейсы 1 потока (6)
-
-1. **Jedi Monkey** (СДВГ-блоггер) — Дофаминомика, 2 288 пользователей · $0 реклама
-2. **Катерина Дегтярь** (SaaS автообзвона) — White Label · ×10
-3. **София Дробинина** (продажи в переписках) — AI-ассистент · 4 часа
-4. **Виктория Кова** (HR/рекрутинг) — 2 000+ резюме · 6 часов
-5. **Стас Шевчук** (стройка/Бали, $1M+) — AI заменил менеджера
-6. **Анна Шимко** (коучинг женской трансформации) — позиционирование · 1 день ★ НОВАЯ
-
-Статистика: **60 учеников** на 1 потоке, **12+ ниш**, **71** в чате.
+Calculator: main program $2 000 + bonuses $2 700 = **$4 700 in value vs $647 price = 7.3x**
 
 ---
 
-## Социальные доказательства (отзывы)
+## Stream 1 cases (6)
 
-- Виктория Кова (HR): «Сижу, делаю домашку и охереваю»
-- Татьяна Хавро (бизнес-психолог): «Это может решить 80% моих запросов»
-- Андрей Полозовский (предприниматель): «Нужно быть полным долбоёбом, чтобы не заработать сейчас»
-- Александра (1 поток): «Прям разработчиком себя чувствую»
+1. **Jedi Monkey** (ADHD blogger), Dopamine Economy, 2 288 users, $0 ads
+2. **Katerina Degtyar** (cold call SaaS), White Label, ×10
+3. **Sofia Drobinina** (chat sales), AI assistant, 4 hours
+4. **Viktoria Kova** (HR/recruiting), 2 000+ resumes, 6 hours
+5. **Stas Shevchuk** (construction/Bali, $1M+), AI replaced the manager
+6. **Anna Shimko** (women's transformation coaching), positioning, 1 day star NEW
 
----
-
-## FAQ (8 вопросов)
-
-1. «Я не технарь» → «Мамочка в декрете сделала лендинг голосом. 14-летний $300 на вайб-кодинге.»
-2. «Чем отличается от других AI-курсов?» → «Конкуренты учат промтить. Я учу зарабатывать. Я ДЕЛАЮ в прямом эфире, ты повторяешь.»
-3. «Нет продукта или ниши?» → «Deep Research за 1 день покажет нишу, аудиторию и GAP.»
-4. «$647 — это дорого» → «Рассрочка $44/мес. Дешевле, чем один пост от фрилансера. Один запуск с агентством — $5K+.»
-5. «AI — это временный хайп?» → «Инфраструктурный сдвиг. Как интернет в 2000-х.»
-6. «Уже проходила курсы — ничего нового» → «Ты проходила курсы по инструментам. Здесь — система от research до продажи. 12+ ниш сработало.»
-7. «Сколько времени уделять?» → «4-6 ч/нед. 2 стрима по 1.5-2 ч + работа над проектом.»
-8. «Отстану от группы?» → «Всё в записи. Q&A еженедельно. Темп — свой. Материалы — навсегда.»
+Stats: **60 students** on Stream 1, **12+ niches**, **71** in chat.
 
 ---
 
-## Scarcity-стек («Окно — сейчас»)
+## Social proofs (testimonials)
 
-1. Старт потока 18.04 — «формат живых стримов, подключиться позже нельзя»
-2. Цена растёт через 5 дней — уровни $397/$1200/$2000/$3408
-3. Стратсессий 9 мест — «физический лимит Влада»
-4. Фокус-группа 4 места — «40-60 часов работы на клиента»
-5. Следующий поток +3 мес — «за это время конкуренты уйдут дальше»
-
-### Калькулятор промедления
-- 40+ часов рутины/мес (AI делает за 15 мин)
-- $500-1 500/мес на подрядчиков
-- 3-5 ушедших клиентов
-- **Итого за 3 мес: $4 500+ vs курс $647**
+- Viktoria Kova (HR): "I sit, do homework, and I am stunned"
+- Tatyana Havro (business psychologist): "This can solve 80% of my requests"
+- Andrey Polozovsky (entrepreneur): "You have to be a complete idiot not to earn now"
+- Aleksandra (Stream 1): "I really feel like a developer"
 
 ---
 
-## Ключевые цитаты
+## FAQ (8 questions)
 
-> «Не промпты. А система. Промпт без контекста = фотоаппарат без фотографа.»
-
-> «Я не обучаю. Я ДЕЛАЮ в прямом эфире, а ты повторяешь.»
-
-> «Я не обучаю маркетингу. Я даю инструменты, которые делают маркетинг за тебя.»
-
-> «Мне важнее, чтобы ты попробовал, чем чтобы ты боялся.»
-
-> «Залетай. Погнали.»
+1. "I am not a tech person" → "A mom on maternity made a landing by voice. A 14-year-old earned $300 on vibe coding."
+2. "What is different from other AI courses?" → "Competitors teach prompting. I teach earning. I DO live, you repeat."
+3. "No product or niche?" → "Deep Research in 1 day shows the niche, audience, and GAP."
+4. "$647 is expensive" → "Installment $44/mo. Cheaper than one post by a freelancer. One launch with an agency is $5K+."
+5. "Is AI a temporary hype?" → "Infrastructure shift. Like the internet in the 2000s."
+6. "I already took courses, nothing new" → "You took courses on tools. Here it is a system from research to sale. 12+ niches worked."
+7. "How much time do I need?" → "4 to 6 h/week. 2 streams of 1.5 to 2 h + project work."
+8. "Will I fall behind the group?" → "Everything is recorded. Weekly Q&A. Pace is your own. Materials are forever."
 
 ---
 
-## Биография Влада (на лендинге)
+## Scarcity stack ("Window, now")
 
-| Год | Этап |
+1. Stream start 2026-04-18 "live streams format, you cannot join later"
+2. Price rises in 5 days, levels $397/$1200/$2000/$3408
+3. Strategy Session: 9 seats "Vlad's physical limit"
+4. Focus Group: 4 seats "40 to 60 hours per client"
+5. Next stream +3 months "competitors will move further ahead during that time"
+
+### Delay calculator
+- 40+ hours of routine/mo (AI does in 15 min)
+- $500 to 1 500/mo on contractors
+- 3 to 5 lost clients
+- **Total over 3 months: $4 500+ vs course $647**
+
+---
+
+## Key quotes
+
+> "Not prompts. A system. A prompt without context = a camera without a photographer."
+
+> "I do not teach. I DO it live, and you repeat."
+
+> "I do not teach marketing. I give tools that do marketing for you."
+
+> "It matters more to me that you try than that you fear."
+
+> "Jump in. Let's go."
+
+---
+
+## Vlad's biography (on the landing)
+
+| Year | Stage |
 |---|---|
-| 2012-2024 | 14 лет практики маркетинга, пик $20-50K/мес, команды/агентства |
-| 2024 | Выгорание, исчезновение из инфополя |
-| 2025 | Reset через AI-стек, «1 человек = 12 подрядчиков» |
-| 2025 | Запуск с AI на $120K + сын 14 лет заработал $300 |
-| 2026 | «10, 20, 40 проектов — без разницы», 280+ дней без выгорания |
+| 2012 to 2024 | 14 years of marketing practice, peak $20 to $50K/mo, teams/agencies |
+| 2024 | Burnout, disappearance from the info field |
+| 2025 | Reset through an AI stack, "1 person = 12 contractors" |
+| 2025 | Launch with AI at $120K + 14-year-old son earned $300 |
+| 2026 | "10, 20, 40 projects, no difference", 280+ days without burnout |
 
 ---
 
-## Что не упомянуто на лендинге (но есть в других источниках)
+## Not mentioned on the landing (but present in other sources)
 
-- Команда: Данил, Яна, Сергей, Света (упоминаются в [[src-20260513-vlad-voice-product-pitch]])
-- Партнёр Сергей Евсюков с «программой Бабло» ([[src-20260401-webinar-ai-sotrudniki]])
-- AI-Таргетинг как следующий продукт
-- Связь с экосистемой AI-Ковчега (lp.kovcheg.ai)
-- Менторство в формате «фокус-группа» с командой 2-3 человек упомянуто, но без детализации
+- Team: Danil, Yana, Sergey, Sveta (mentioned in [[src-20260513-vlad-voice-product-pitch]])
+- Partner Sergey Evsyukov with "Babbo program" ([[src-20260401-webinar-ai-sotrudniki]])
+- AI Targeting as the next product
+- Connection with the AI-Kovcheg ecosystem (lp.kovcheg.ai)
+- Mentorship as a "focus group" format with a team of 2 to 3 people mentioned, but without detail

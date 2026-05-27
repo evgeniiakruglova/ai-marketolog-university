@@ -1,7 +1,7 @@
-# Выпускная встреча курса AI-Маркетолог 1 поток — conspect
+# AI-Marketolog Stream 1 graduation meeting conspect
 
 **Source**: https://www.notion.so/33bea9843d778110b3fadccd4e6ff746
-**Author**: Влад Яско + участники 1 потока
+**Author**: Vlad Yasko + Stream 1 participants
 **Published**: 2026-04-07
 **Quality**: 10/10
 **Relevance**: 5/5
@@ -9,44 +9,44 @@
 
 ## TL;DR
 
-Финальная встреча Потока 1: 7 кейсов выпускников с конкретными финансовыми/продуктовыми результатами + 7 анонсов и инсайтов Влада (включая инвестиционный оффер $100K-$300K на холодный таргет от топ-3 продюсера, веб-приложение «ниша за 30 минут», AI-агент продаёт стратсессии на $1500/день пассивно). Это **флагман-документ** для всего маркетинга Потока 2 — реальные кейсы с цифрами.
+Stream 1 final meeting: 7 graduate cases with concrete financial/product results + 7 Vlad announcements and insights (including the $100K to $300K investment offer for cold targeting from a top-3 producer, the "niche in 30 minutes" web app, AI agent selling strategy sessions at $1500/day passively). This is the **flagship document** for all Stream 2 marketing, real cases with numbers.
 
-## Кейсы выпускников Потока 1
+## Stream 1 graduate cases
 
-| Выпускник | Ниша | Результат |
+| Graduate | Niche | Result |
 |---|---|---|
-| **Андрей Полозовский** | Эксперт по здоровью (клиника в Испании, $15K программы) | **~$5000 за месяц** на AI-знаниях. 2.5 месяца назад использовал ChatGPT только для рецептов ужина. Запускает продукт + оффер + воронку с нуля. **ROI максимальный за всю жизнь.** |
-| **Виктория Кова** | HR/рекрутинг для эмигрантов | AI-воронка от таргета до одобрения вакансии **без человека**: 13 вопросов → подбор → одобрение → адрес и время. Параллельно: Telegram-канал «Европейский клуб возможностей», прогрев на курс рекрутера (€450). |
-| **Владимир Репко** | Amazon-агентство | **AI в 70% задач**. Claude заменил аналитика (**$2K/мес экономия**). Сайт сам за 6 часов. Claude в Trello = операционный директор. Дашборд для 500 ASIN. Работает 16ч/день. |
-| **Sofi Drobinina** | Продажи в переписках | Методология Sofi заложена в AI-агента Влада. Автоматизирует обработку лидов. **База 2 года** → Claude собрал за **3 часа**. |
-| **Marina Drigola** | Телесность/сексуальность | Лендинг сам с нуля (через скилл VSL). **Вирусный квиз «Тип сексуальности»** — результат-картинка для сторис. 2-й набор группы. |
-| **Татьяна Хавро** | Бизнес-психология | Самая активная в чате. **Лайв-шоу «Метафизика денег»** — терапия в эфире + продажа программы. AI-ассистент на базе материалов лучших терапевтов. |
-| **Юра Довгань** | (новая ниша) | **4 дня от идеи до мероприятия с деньгами в кассе**. Продал консультацию просто показав что умеет. NotebookLM после встреч → структурированные презентации с нативными продажами. |
-| **Анастасия Мельник** | Бизнес-аналитика | **Диплом с отличием** за уникальный AI-продукт (тайм-трекинг против выгорания). **Первый контракт пришёл прямо во время финального созвона**. |
+| **Andrey Polozovsky** | Health expert (clinic in Spain, $15K programs) | **about $5000 per month** on AI knowledge. 2.5 months ago used ChatGPT only for dinner recipes. Launching product + offer + funnel from zero. **Highest ROI of his life.** |
+| **Viktoria Kova** | HR/recruiting for immigrants | AI funnel from ads to vacancy approval **without a human**: 13 questions, match, approval, address and time. In parallel: Telegram channel "European Opportunities Club", warming up to a recruiter course (€450). |
+| **Vladimir Repko** | Amazon agency | **AI in 70% of tasks**. Claude replaced the analyst (**$2K/mo savings**). Site himself in 6 hours. Claude in Trello = operations director. Dashboard for 500 ASINs. Works 16h/day. |
+| **Sofi Drobinina** | Chat sales | Sofi's methodology baked into Vlad's AI agent. Automates lead handling. **2 years of base** assembled by Claude in **3 hours**. |
+| **Marina Drigola** | Body practices/sexuality | Landing herself from scratch (via the VSL skill). **Viral quiz "Sexuality type"**, result-image for stories. 2nd cohort. |
+| **Tatyana Havro** | Business psychology | The most active in chat. **Live show "Money Metaphysics"**, therapy on air + program sale. AI assistant on the materials of the best therapists. |
+| **Yura Dovgan** | (new niche) | **4 days from idea to event with money in the till**. Sold a consultation just by showing what he can do. NotebookLM after meetings = structured presentations with native sales. |
+| **Anastasia Melnik** | Business analytics | **Honors diploma** for a unique AI product (time tracking against burnout). **First contract arrived right during the final call**. |
 
-## 7 ключевых анонсов и инсайтов Влада
+## 7 key Vlad announcements and insights
 
-1. **$100K-$300K инвестиционный оффер** от топ-3 продюсера на холодный таргет в AI-обучение. Влад рассматривает.
-2. **AI-агент продаёт стратсессии — $1500/день пассивно**. Люди не понимают, что общаются с агентом.
-3. **Веб-приложение в разработке:** вводишь нишу → **30 минут** → Deep Research + ДНК Клиента + Лестница Ханта + контент-план + воронка. **Весь путь курса за 30 минут**. Это **революционное repackaging** курса в SaaS-продукт.
-4. **Скиллы → плагины → веб-приложения** — эволюция продукта.
-5. **Следующий поток** — блок по **автоматизации продаж в Instagram**, **таргет через MCP-коннекторы**.
-6. **Философия:** AI-мышление = НЕ автоматизация ради автоматизации, а **AI-оптимизация и AI-инновация**.
-7. **«Как у тебя работает фантазия — так и будет реализация»** — финальная мантра.
-8. **«Всё что делает Высоцкий (консалтинг по бизнес-системности) — завтра переходит в цифровые мультиагентские компании»**.
-9. **Кейс из рынка:** компания сократила $120K костов за месяц — удалили аналитиков, заменили AI.
+1. **$100K to $300K investment offer** from a top-3 producer for cold AI-learning targeting. Vlad considers.
+2. **AI agent sells strategy sessions, $1500/day passively**. People do not understand they are talking to an agent.
+3. **Web app in development:** enter the niche, **30 minutes**, then Deep Research + Client DNA + Hunt Ladder + content plan + funnel. **The whole course path in 30 minutes.** This is **revolutionary repackaging** of the course into a SaaS product.
+4. **Skills, plugins, web apps**, product evolution.
+5. **Next stream** has a block on **Instagram sales automation**, **targeting via MCP connectors**.
+6. **Philosophy:** AI thinking = NOT automation for the sake of automation, but **AI optimization and AI innovation**.
+7. **"How your imagination works, that is how the implementation will be"**, final mantra.
+8. **"Everything Vysotsky (business systemization consulting) does will tomorrow move into digital multi-agent companies"**.
+9. **Case from the market:** a company cut $120K of costs per month by removing analysts and replacing them with AI.
 
 ## Methods / evidence
 
-Реальные финансовые/продуктовые результаты подтверждены публичной презентацией каждого выпускника в эфире. Это **высоконадёжная доказательная база** для маркетинга.
+Real financial/product results confirmed by each graduate's public presentation on air. **Highly reliable evidence base** for marketing.
 
 ## Relevance to project
 
-- **c-0005** (KPI = деньги во время курса) — **STRONGLY SUPPORTED**. 7 из 8 кейсов имеют конкретные финансовые/продуктовые результаты во время курса.
-- **c-0001** (Завод в кармане) — **SUPPORTED**. Каждый кейс = «один человек заменяет команду».
-- Новые продуктовые линии: **веб-приложение SaaS** + **AI-агент-продавец** — заслуживают отдельных нот.
+- **c-0005** (KPI = money during the course) **STRONGLY SUPPORTED**. 7 of 8 cases have concrete financial/product results during the course.
+- **c-0001** (Factory in your pocket) **SUPPORTED**. Each case = "one person replaces a team".
+- New product lines: **SaaS web app** + **AI sales agent**, deserve their own notes.
 
 ## Extracted artefacts
 
 - Notes: n-graduation-cases-real-results, n-saas-30min-vision, n-ai-agent-sells-stratsessions-1500, n-philosophy-ai-optimization-innovation
-- Claims: c-0012 (Кейсы Потока 1 как фундамент продающего нарратива Потока 2)
+- Claims: c-0012 (Stream 1 cases as foundation of the Stream 2 sales narrative)

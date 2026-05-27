@@ -1,77 +1,77 @@
-# ONBOARDING-стрим Поток 1 — conspect
+# ONBOARDING stream Stream 1 conspect
 
 **Source**: `БАЗА ЗНАНИЙ/Первый Поток_Транскрибации/ONBOARDING-стрим_.txt.md` (284 KB)
-**Author**: Влад Яско
-**Published**: ~2026-02 (стартовый стрим Потока 1)
+**Author**: Vlad Yasko
+**Published**: about 2026-02 (Stream 1 kickoff stream)
 **Quality**: 10/10
 **Relevance**: 5/5
-**Fetched**: 2026-05-13 (прочитан первый блок ~200 строк)
+**Fetched**: 2026-05-13 (first block of about 200 lines read)
 
 ## TL;DR
 
-Дословная запись вступительного стрима Потока 1 (~3.5 часа). Влад сразу задаёт **анти-инфоцыганский тон** («без презентаций, без здрасьте — масса допшин на регистрации»). Делит учеников на 3 сегмента (маркетологи / эксперты с продуктами / ищущие), объясняет метод **спаривания** маркетологов с экспертами для тренировки на реальном проекте, открывает фокус-группу стратсессий для тех кто доплатил $300 ($800 пакет). Главное обещание: **результат в деньгах в течение курса**.
+Verbatim recording of the Stream 1 kickoff stream (about 3.5 hours). Vlad immediately sets the **anti-infogypsy tone** ("no slides, no hello, lots of friction in registration"). Splits students into 3 segments (marketers / experts with products / those searching), explains the **pairing** method (marketers paired with experts for real-project training), opens a focus group of strategy sessions for those who paid the extra $300 ($800 package). Main promise: **result in money during the course**.
 
-## Ключевые тезисы первого блока (~200 строк = ~15% урока)
+## Key theses from the first block (about 200 lines = about 15% of the lesson)
 
-### Формат подачи Влада
-- **«Без презентаций, в голове»**: «На словах я Лев Толстой»
-- **Антиперфекционизм с порога**: «Сегодня будет масса допшин» (регистрации, установки) — открыто говорит о технических неудобствах
-- **Установка дистанции**: «Ненавижу обучаться в онлайне — люблю включить х1.5 в записи, мояся или лёжа в кровати»
-- Сразу включает звук всем участникам — «движ начинается»
+### Vlad's delivery format
+- **"No slides, in my head":** "On the words side I am Leo Tolstoy"
+- **Anti-perfectionism from the start:** "There will be a lot of friction today" (registrations, installs), openly admits technical inconveniences
+- **Setting distance:** "I hate learning online. I love playing it at 1.5x in recordings, while washing dishes or lying in bed"
+- Immediately enables sound for all participants, "the movement starts"
 
-### Сегментация Потока 1 (3 типа учеников)
+### Stream 1 segmentation (3 student types)
 
-1. **Маркетологи** — апгрейд скиллов, делать работу эффективнее, повышать чек
-2. **Эксперты / предприниматели с продуктом** — повлиять на денежный результат
-3. **Ищущие** — потеряшки, нужно найти где деньги
+1. **Marketers** skill upgrade, do work more effectively, raise rates
+2. **Experts / entrepreneurs with a product** affect the money result
+3. **Searchers** lost ones, need to find where the money is
 
-→ Это **проверка живой ЦА** — практически как кастдев в эфире, сразу видно проценты.
-→ Подтверждает `n-3-segments-ca`: 3 сегмента — действительно работающая разбивка.
+→ This is **a live audience check**, almost a chat-room customer-dev session. Percentages visible immediately.
+→ Confirms `n-3-segments-ca`: 3 segments is the actually working split.
 
-### Метод «спаривание / matching / stacking»
+### "Pairing / matching / stacking" method
 
-- **Цитата:** «У меня была такая штука что я метчил, стакал маркетологов и экспертов — у каждого кто у меня обучался, он тренировался на реальном проекте»
-- На Потоке 1 — повторил этот же метод
-- **Это уникальная методология обучения** Влада, отдельная от программы
+- **Quote:** "I had this thing where I metched, stacked marketers and experts. Each student of mine trained on a real project."
+- On Stream 1 he repeated this method
+- **This is Vlad's unique training methodology**, separate from the program
 
-### Фокус-группа стратсессий
+### Strategy sessions focus group
 
-- **10-11 человек** доплатили $300 разницу к $800 пакету «со страт-сессией»
-- **Влад выделяет 20-30 минут × 1.5 часа на каждого** = ~15 часов суммарно
-- В формате live разбор продукта/линейки в эфире — для всех остальных это **обучение на чужом примере**
-- Влад про это: «насколько мне хватит энергии — погружусь и поработаю на продуктом, прям жёстко сфокусируюсь на этом месяц»
+- **10 to 11 people** paid the extra $300 to upgrade to the $800 package "with strategy session"
+- **Vlad allocates 20 to 30 minutes × 1.5 hours per person** = about 15 hours total
+- Format: live product/line breakdown on air. For everyone else this is **learning from someone else's example**.
+- Vlad on this: "As long as I have energy, I will dive in and work on the product. Hard-focus for a month."
 
-### Главное обещание курса
+### Course main promise
 
-- **«Для меня будет круто если у нас будет результат, выраженный в деньгах»**
-- **Доказательство:** «У меня там пиздюк 14 лет — пару дней назад научились делать ленды вайбкодингом, и он уже $300 принёс в кассу семейного предприятия»
-- Концовка: «Делаем мини-запуск, новый продукт, новую услугу — прям про-тестим»
+- **"For me it will be cool if our result is expressed in money"**
+- **Proof:** "I have a 14-year-old kid, a couple of days ago we learned to make landings with vibe coding, and he already brought in $300 to the family enterprise"
+- Closing: "We do a mini-launch, a new product, a new service, we test it for real"
 
-### Цитируемые методологии
+### Cited methodologies
 
-- **Техника 4 пальцев фрезеровщика** — упоминается, но не раскрывается в первом блоке
-- Внебиржевый маркет внутри потока — ученики барыжат друг с другом, помогают
-- Влад готов «склеить трафик, помочь, заказать у студентов» — даёт первые клиенты
+- **"4 fingers of a milling-machine operator" technique** mentioned but not unpacked in the first block
+- Internal market inside the stream, students trade with each other, help
+- Vlad ready to "stick traffic, help, order from students", giving first clients
 
 ## Methods / evidence
 
-Поток 1 был экспериментальным — Влад открыто это признаёт. Цены минимальные потому что «программа тестовая → цены тестовые». Метод работы — **итеративная подстройка** в режиме live на основе обратной связи учеников.
+Stream 1 was experimental. Vlad openly admits it. Prices minimal because "the program is test mode, prices are test". Working method: **iterative tuning** live based on student feedback.
 
 ## Relevance to project
 
-- **c-0005** (KPI = деньги во время курса) — **REINFORCED**. Кейс с 14-летним сыном ($300 за лендинг) — публикуемый proof.
-- **n-3-segments-ca** — **REFINED**. 3 сегмента не теоретические, а проверенные в эфире.
-- **n-test-format-low-price** — **REINFORCED**. Тестовая программа = тестовые цены — открыто декларируется.
+- **c-0005** (KPI = money during the course) **REINFORCED**. The 14-year-old son case ($300 for a landing) is publishable proof.
+- **n-3-segments-ca** **REFINED**. 3 segments are not theoretical, verified live.
+- **n-test-format-low-price** **REINFORCED**. Test program = test prices. Openly declared.
 
 ## Outbound links (tracked)
 
-В первом блоке прямых outbound URL не упоминается. Внутри текста — ссылки на упомянутых учеников (Татьяна Хавро, Марина Дрыгалова, Андрей Полозовский) — все в кейсах графа.
+The first block has no direct outbound URLs. Inside the text there are references to mentioned students (Tatyana Havro, Marina Drigola, Andrey Polozovsky), all already in the case graph.
 
 ## Extracted artefacts
 
 - Notes: n-metching-stacking-method, n-anti-infocyganstvo-onboarding-style, n-vlad-son-14-yo-300-case
-- Claims: (используется как evidence существующих claims)
+- Claims: (used as evidence for existing claims)
 
-## Queue: дочитать оставшиеся 85% (1700 строк)
+## Queue: finish the remaining 85% (1700 lines)
 
-Файл `БАЗА ЗНАНИЙ/Первый Поток_Транскрибации/ONBOARDING-стрим_.txt.md` — 284 KB. Прочитан ~15%. Остальное — методология курса целиком, представление команды, технические детали онбординга. Это **высокоприоритетный материал** для извлечения дополнительных methodology-notes.
+The file `БАЗА ЗНАНИЙ/Первый Поток_Транскрибации/ONBOARDING-стрим_.txt.md` is 284 KB. Read about 15%. The rest is the full course methodology, team introduction, technical onboarding details. **High-priority material** for extracting additional methodology notes.

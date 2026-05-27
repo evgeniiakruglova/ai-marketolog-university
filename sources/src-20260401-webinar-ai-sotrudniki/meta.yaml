@@ -1,7 +1,7 @@
 id: src-20260401-webinar-ai-sotrudniki
-source: YouTube запись вебинара (≈3ч 25м, проводил Влад Яско)
+source: YouTube webinar recording (about 3h 25m, hosted by Vlad Yasko)
 canonical_url: https://www.youtube.com/watch?v=E7CHHQOf_G0
-title: "AI-сотрудники вместо отдела маркетинга — вебинар-запуск AI-Маркетолог Поток 2"
+title: "AI employees instead of a marketing department, AI-Marketolog Stream 2 launch webinar"
 author: Vlad Yasko
 date_published: 2026-04-01
 duration_min: 205
@@ -13,26 +13,26 @@ relevance: 5
 flags:
   bias.protocol_sponsored: false
   bias.marketing: true
-  bias.live_demo: true   # многое демонстрировалось вживую, текстовый транскрипт теряет визуальный слой
+  bias.live_demo: true   # much demonstrated live, text transcript loses the visual layer
 notes: |
-  Это **главный продающий артефакт Потока 2** — вебинар, который Влад провёл сам.
-  Пик 200+ онлайн-зрителей, в финале ~73 человека. На вебинаре в течение ~10 минут
-  поступило 10+ оплат — «золотой дождь» работает.
+  This is the **main selling artifact of Stream 2**, the webinar Vlad ran himself.
+  Peak 200+ live viewers, in the finale about 73 people. Over about 10 minutes on the webinar
+  10+ payments came in. The "Golden Rain" channel works.
 
-  Уникальная ценность источника — Влад **обнажает свою механику запуска**:
-  - как он удерживает внимание 2-3 часа («конкурирую с TikTok»)
-  - как делает live-демо на реальной участнице (Аня — трудоустройство в Германии)
-  - как раскрывает оффер и пакеты в реальном времени
-  - как использует партнёра-инженера (Сергей Евсюков) для усиления тех. доверия
-  - как подключает социальные доказательства (Виорика, София Дробинина, Андрей Полозовский, Макс Паникар, Артём)
+  Unique value of the source: Vlad **exposes his launch mechanic**:
+  - how he holds attention for 2 to 3 hours ("I compete with TikTok")
+  - how he does a live demo on a real participant (Anya, employment in Germany)
+  - how he reveals the offer and packages in real time
+  - how he uses the engineering partner (Sergey Evsyukov) to amplify technical trust
+  - how he connects social proofs (Viorika, Sofia Drobinina, Andrey Polozovsky, Max Panikar, Artem)
 
-  Этот файл — primary source для извлечения «формулы вебинара Влада» (пользовательский
-  запрос 2026-05-18). См. notes/n-webinar-formula-*.
+  This file is the primary source for extracting "Vlad's webinar formula" (user request
+  2026-05-18). See notes/n-webinar-formula-*.
 
-  Также фиксирует:
-  - Личная storyline: 1 апреля → нужны деньги на завтра → нейронка предложила анонсировать
-    тестовый формат + сделать AI-продавца → +1 000$/день уходом из ручной работы.
-  - Анонсирована новая программа «AI-Таргетинг» (следующий продукт)
-  - Канал оплаты «Золотой дождь» — отдельный TG-канал с уведомлениями о платежах
-  - Пакет «Куколд» $250 закрывается после потока, далее минимум $500/$600
-  - Анонсирован новый пакет «Менторство фокус-группа» (5 человек)
+  Also captures:
+  - Personal storyline: April 1, needed money for tomorrow, the neural network suggested announcing
+    a test format and building an AI seller, +$1 000/day from quitting manual work.
+  - New "AI Targeting" program announced (next product)
+  - Payment channel "Golden Rain", a separate TG channel with payment notifications
+  - "Kukold" $250 package closes after the stream, then minimum $500/$600
+  - New "Mentorship Focus Group" package announced (5 people)

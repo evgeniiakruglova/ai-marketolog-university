@@ -1,8 +1,8 @@
-# AI-сотрудники для личного бренда — конференц-преза 30 мин
+# AI employees for personal brand, 30-min conference deck
 
 **Source**: https://conference-deck.vercel.app/
-**Author**: Влад Яско
-**Format**: Web-deck на Vercel (19 слайдов), conference talk, 30 минут
+**Author**: Vlad Yasko
+**Format**: Vercel web deck (19 slides), conference talk, 30 minutes
 **Quality**: 9/10
 **Relevance**: 5/5
 **Fetched**: 2026-05-18
@@ -11,108 +11,108 @@
 
 ## TL;DR
 
-Сжатая 30-минутная конференц-версия материала из 3.5-часового вебинара 1 апреля. Структурно отличается: вместо 14 блоков с live-демо — **8-этапный пайплайн** (Research → Упаковка → Сотрудники → Сайты → Квизы → Vibe → Контент → Таргет). Финал — кодовое слово «КОНФЕРЕНЦИЯ» в бот `@Yasko_support` за материалы. Этот источник публично подтверждает, что **AI-Маркетолог и AI-Ковчег — два разных продукта** Влада с разными лендингами.
+Compressed 30-minute conference version of the material from the 3.5-hour April 1 webinar. Structurally different: instead of 14 blocks with a live demo, it is an **8-stage pipeline** (Research, Packaging, Employees, Sites, Quizzes, Vibe, Content, Targeting). Finale: code word "CONFERENCE" into the bot `@Yasko_support` for materials. This source publicly confirms that **AI-Marketolog and AI-Kovcheg are two different products** of Vlad with different landings.
 
 ---
 
-## 19 слайдов с их функцией
+## 19 slides with their function
 
-| # | Слайд | Функция в нарративе |
+| # | Slide | Function in the narrative |
 |---|---|---|
-| 1 | «Эту презу сделала нейронка за час, без меня» + QR | Hook + product proof one-liner |
-| 2 | «AI-сотрудники вместо тебя самого отдела маркетинга» + дисклеймер «без подготовки» | Заявление темы + анти-перфекционизм (тот же приём что на вебинаре) |
-| 3 | Кейс $1000/день — 5 шагов (17 дней назад) | Origin story в сжатой форме |
-| 4 | До/После — старая модель эксперта не работает | Большой сдвиг (positioning) |
-| 5 | Методология: 10 инструментов в пайплайне | Перечисление AI-сотрудников по имени |
-| 6 | «Сейчас live. Скинь проект в личку @vlad_yasko» | Анонс демо (но не обязан быть исполнен на каждой конф) |
-| 7–14 | 8 этапов пайплайна с примерами-лендингами | Главный контентный блок |
-| 15 | Подарки залу — 3 готовых скилла | Halfway bonus |
-| 16 | Кодовое слово КОНФЕРЕНЦИЯ в @Yasko_support | Виральная механика конфы → захват лидов в бот |
-| 17 | Все ссылки в одном месте | Резюме + якорь |
-| 18 | Финальная цитата | Memorable takeaway |
-| 19 | P.S. + P.S.² — 2 переписки | Гумор + личность + закрытие |
+| 1 | "This deck was made by a neural network in an hour, without me" + QR | Hook + product proof one-liner |
+| 2 | "AI employees instead of you, the whole marketing department" + disclaimer "no prep" | Topic statement + anti-perfectionism (same move as the webinar) |
+| 3 | $1000/day case, 5 steps (17 days ago) | Origin story in compressed form |
+| 4 | Before/After, the old expert model does not work | Big shift (positioning) |
+| 5 | Methodology: 10 tools in the pipeline | Listing AI employees by name |
+| 6 | "Now live. Drop the project in my DM @vlad_yasko" | Demo announcement (does not have to run at every conference) |
+| 7 to 14 | 8 pipeline stages with example landings | Main content block |
+| 15 | Gifts for the room, 3 ready skills | Halfway bonus |
+| 16 | Code word CONFERENCE in @Yasko_support | Viral conference mechanic, lead capture into the bot |
+| 17 | All links in one place | Recap + anchor |
+| 18 | Final quote | Memorable takeaway |
+| 19 | P.S. + P.S.², 2 chat exchanges | Humor + personality + close |
 
 ---
 
-## 8-этапный пайплайн (главное)
+## 8-stage pipeline (the main thing)
 
-| # | Этап | Инструменты | Демо-лендинг |
+| # | Stage | Tools | Demo landing |
 |---|---|---|---|
-| 01 | **Deep Research** | Claude + Perplexity + Parallel AI + NotebookLM (3 параллельно) | — |
-| 02 | **Упаковка** | ДНК клиента + Hunt Ladder + Hormozi $100M Offer | new.aimarketolog.site |
-| 03 | **Цифровые сотрудники** | 27 готовых AI-сотрудников в Claude | virtual-employees-personal.vercel.app |
-| 04 | **Сайты и лендинги** | Vibe Coding + Lead Magnets + CRO + Deploy | lp.kovcheg.ai/main-program |
-| 05 | **Квиз-воронки** | Интерактив + скоринг + персонализация | neurosamurai.vercel.app |
-| 06 | **Приложения и vibe-coding** | Веб-приложения, Telegram-боты, trackers | dopenomics.ru |
-| 07 | **Контент-конвейер** | Из 1 мысли → 16 единиц контента, на все площадки в своём ToV | Content System (внутр.) |
-| 08 | **AI-таргет** | Агент подключается к рек. кабинету, оптимизирует под Andromeda | lp.kovcheg.ai/analytics/dashboard |
+| 01 | **Deep Research** | Claude + Perplexity + Parallel AI + NotebookLM (3 in parallel) | n/a |
+| 02 | **Packaging** | Client DNA + Hunt Ladder + Hormozi $100M Offer | new.aimarketolog.site |
+| 03 | **Digital employees** | 27 ready AI employees in Claude | virtual-employees-personal.vercel.app |
+| 04 | **Sites and landings** | Vibe Coding + Lead Magnets + CRO + Deploy | lp.kovcheg.ai/main-program |
+| 05 | **Quiz funnels** | Interactive + scoring + personalization | neurosamurai.vercel.app |
+| 06 | **Apps and vibe coding** | Web apps, Telegram bots, trackers | dopenomics.ru |
+| 07 | **Content conveyor** | From 1 thought, 16 units of content, all platforms in your ToV | Content System (internal) |
+| 08 | **AI targeting** | Agent connects to the ad cabinet, optimizes for Andromeda | lp.kovcheg.ai/analytics/dashboard |
 
-«За 20 минут получаешь то, что аналитик собирал 2 недели» / «за 1 час лендинг» / «в 3-5 раз выше конверсия» — числа-якоря.
+"In 20 minutes you get what an analyst gathered in 2 weeks" / "in 1 hour a landing" / "3 to 5x higher conversion", anchor numbers.
 
 ---
 
-## Карта продуктов и активов Влада (через ссылки в презентации)
+## Vlad's product and asset map (via links in the deck)
 
-| Продукт | URL | Назначение |
+| Product | URL | Purpose |
 |---|---|---|
-| **AI-Маркетолог** | new.aimarketolog.site | Флагман-курс Влада соло |
-| **AI-Маркетолог бонусы** | bonus.aimarketolog.site | Бонус-страница |
-| **AI-Ковчег** | lp.kovcheg.ai/main-program | Партнёрский курс (Влад соэксперт) |
-| **AI-Ковчег дашборд** | lp.kovcheg.ai/analytics/dashboard | Аналитика воронки Ковчега |
-| **AI-Ковчег отчёт** | lp.kovcheg.ai/report | Отчёт по таргету Ковчега |
-| **Нейросамурай** | neurosamurai.vercel.app | Квиз-воронка (пример) |
-| **Дофаминомика** | dopenomics.ru | Веб-приложение (пример), кейс Jedi Monkey |
-| **Virtual Employees ростер** | virtual-employees-personal.vercel.app | Сайт-каталог 27 AI-сотрудников |
-| **Эта конференц-преза** | conference-deck.vercel.app | Web-deck |
-| **Контакт-бот** | @Yasko_support | Захват лидов с конференции |
-| **Личный TG** | @vlad_yasko | Прямой контакт для live-демо |
+| **AI-Marketolog** | new.aimarketolog.site | Vlad's flagship solo course |
+| **AI-Marketolog bonuses** | bonus.aimarketolog.site | Bonus page |
+| **AI-Kovcheg** | lp.kovcheg.ai/main-program | Partner course (Vlad as co-expert) |
+| **AI-Kovcheg dashboard** | lp.kovcheg.ai/analytics/dashboard | Kovcheg funnel analytics |
+| **AI-Kovcheg report** | lp.kovcheg.ai/report | Kovcheg targeting report |
+| **Neurosamurai** | neurosamurai.vercel.app | Quiz funnel (example) |
+| **Dopenomics** | dopenomics.ru | Web app (example), Jedi Monkey case |
+| **Virtual Employees roster** | virtual-employees-personal.vercel.app | Site/catalog of 27 AI employees |
+| **This conference deck** | conference-deck.vercel.app | Web deck |
+| **Contact bot** | @Yasko_support | Conference lead capture |
+| **Personal TG** | @vlad_yasko | Direct contact for live demo |
 
 ---
 
-## Подарки залу — 3 готовых скилла
+## Gifts for the room, 3 ready skills
 
-- **S — Сторис-мейкер** (stories-yasko skill) — Zoom/мысль → виральная линия сторис в стиле «свой пацан»
-- **R — Reels по Филипенко** (philipenko-reels-method skill) — формула «шок-хук + дофамин + продающий прогрев»
-- **$ — AI Sales Agent** (sales-assistant skill) — отвечает в Telegram голосом Влада, квалифицирует, ведёт к оплате
+- **S, Stories maker** (stories-yasko skill), Zoom/thought, viral stories line in "buddy" style
+- **R, Reels per Filipenko** (philipenko-reels-method skill), the "shock hook + dopamine + sales warm-up" formula
+- **$, AI Sales Agent** (sales-assistant skill), replies in Telegram in Vlad's voice, qualifies, leads to payment
 
-Все эти скиллы уже установлены в [Claude Code] локально (см. список доступных skills).
-
----
-
-## Что новое vs вебинар 1 апреля
-
-1. **Структурированный 8-этапный пайплайн** — на вебинаре было 11 ad-hoc этапов в live-демо. Здесь — отполированная нумерованная схема для запоминания залом.
-2. **Виральная конференц-механика** — кодовое слово в бот. На вебинаре аналога не было (там сразу платежи в «Золотой дождь»).
-3. **Карта продуктов** — впервые открыто показана и AI-Маркетолога, и AI-Ковчега, и побочных продуктов. На вебинаре говорилось только про AI-Маркетолога.
-4. **Финальная цитата-мем** — «Эксперт без AI продаёт свой час. Эксперт с AI продаёт свою методологию, пока спит». Это потенциально вирусный one-liner для соцсетей.
-5. **P.S./P.S.² финал** — 2 переписки с реальными именами (Юля Филипенко, Артём Визарт). Прикол + социальное доказательство «я в тусовке».
+All these skills are already installed in [Claude Code] locally (see the list of available skills).
 
 ---
 
-## Что отбросилось при сжатии (но скорее всего проигрывается живым голосом)
+## What is new vs the April 1 webinar
 
-- Кейс Софии Дробининой (был флагман-кейсом 13 мин на вебинаре)
-- Парад кейсов команды (Женя, Рома, Даня)
-- Партнёр Сергей Евсюков и расширение оффера
-- Q&A 40 минут
-- Самый длинный блок — детальный прайсинг с пакетами
-
-Это значит, что **конференц-формат не продаёт курс напрямую** — он продаёт **подписку на @Yasko_support** + знакомство с экосистемой. Курс продаётся уже в боте/последующих письмах.
+1. **Structured 8-stage pipeline.** The webinar had 11 ad-hoc steps in the live demo. Here it is a polished numbered schema for the room to remember.
+2. **Viral conference mechanic** code word into the bot. The webinar had no analog (there it was payments straight into "Golden Rain").
+3. **Product map** for the first time openly showing AI-Marketolog, AI-Kovcheg, and side products. The webinar only talked about AI-Marketolog.
+4. **Final meme quote** "An expert without AI sells their hour. An expert with AI sells their methodology while sleeping." Potential viral one-liner for social.
+5. **P.S./P.S.² finale** 2 chat exchanges with real names (Yulya Filipenko, Artem Vizart). Humor + social proof "I am in the crowd".
 
 ---
 
-## Ключевые цитаты
+## What was dropped in compression (but probably narrated live)
 
-> «Эту презентацию сделала нейронка. Без меня. За час. Сама.»
+- Sofia Drobinina case (was a 13-min flagship on the webinar)
+- Team cases parade (Zhenya, Roma, Danya)
+- Partner Sergey Evsyukov and offer expansion
+- 40-minute Q&A
+- The longest block, detailed pricing with packages
 
-> «Это не нейронка с промтом. Это твоя методология, обученная работать без тебя.»
-
-> «Эксперт без AI продаёт свой час. Эксперт с AI продаёт свою методологию, пока спит.»
+This means the **conference format does not sell the course directly**. It sells a **subscription to @Yasko_support** + introduction to the ecosystem. The course is sold later in the bot / subsequent letters.
 
 ---
 
-## Связи с другими источниками базы
+## Key quotes
 
-- Сжимает: [[src-20260401-webinar-ai-sotrudniki]] — тот же контент в 30 мин вместо 205 мин
-- Подтверждает: [[kovcheg-vs-marketolog-different-products]] — публичное разделение продуктов
-- Демонстрирует: [[n-product-stats-27-63-16]] — числа «27 сотрудников» воспроизведены
+> "This deck was made by a neural network. Without me. In an hour. Itself."
+
+> "Not a neural network with a prompt. It is your methodology, trained to work without you."
+
+> "An expert without AI sells their hour. An expert with AI sells their methodology while sleeping."
+
+---
+
+## Connections with other base sources
+
+- Compresses: [[src-20260401-webinar-ai-sotrudniki]] same content in 30 min instead of 205
+- Confirms: [[kovcheg-vs-marketolog-different-products]] public split of products
+- Demonstrates: [[n-product-stats-27-63-16]] "27 employees" numbers reproduced
